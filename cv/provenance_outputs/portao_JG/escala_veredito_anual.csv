@@ -1,0 +1,11 @@
+ano,razao_vs_prim,horas_pareadas_prim,avaliavel_prim,degraus_sem_causa_documentada,degraus_com_causa_na_referencia,postos_que_mudaram,veredito,norm_vs_62776580,norm_vs_62780700,bacia
+2016,0.8463905569775487,3617,True,0,0,,"reprova: razão anual fora de 0,85 a 1,15",,,JG
+2017,0.53242527800819,8113,True,0,1,62776780,aceito pela regra 2.1.12 (referência primária mudou (2.1.12)),0.9854736962666606,1.1230923219103714,JG
+2018,1.0777828965529366,8272,True,0,2,,aceito (2.1.10; degraus com causa documentada na referência),,,JG
+2019,0.6149673167356371,3508,False,0,0,,aceito pela regra 2.1.12 (primária não avaliável (2.1.6)),1.1220467248145078,0.9284005534094754,JG
+2020,0.9962335518123944,8075,True,0,0,,aceito (2.1.10),,,JG
+2021,0.9342391894096996,7770,True,0,2,,aceito (2.1.10; degraus com causa documentada na referência),,,JG
+2022,0.9982064460640381,8735,True,0,0,,aceito (2.1.10),,,JG
+2023,0.9918270974668674,7609,True,0,0,,aceito (2.1.10),,,JG
+2024,0.60387870605633,8333,True,1,0,62776780,"reprova: referência primária mudou (2.1.12), e o alvo sai da faixa contra a conferência",0.9310214743169078,0.8453720640486387,JG
+2025,0.5442644847272511,7507,True,1,0,"62776800,62776780,62776580,62780700",reprova: o alvo mudou de escala (2.1.11),,,JG

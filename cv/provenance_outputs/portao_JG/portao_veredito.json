@@ -1,0 +1,37 @@
+{
+ "BURI": {
+  "veredito": "não passa",
+  "anos_uteis_2017_2025": [],
+  "n_anos_uteis": 0,
+  "anos_cortados": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "JG": {
+  "veredito": "passa com condições",
+  "anos_uteis_2017_2025": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "n_anos_uteis": 7,
+  "anos_cortados": [
+   2016,
+   2024,
+   2025
+  ]
+ }
+}

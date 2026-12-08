@@ -1,0 +1,137 @@
+{
+ "media_horaria": {
+  "eventos": 93,
+  "eventos_sem_chuva_1mm": 24,
+  "eventos_sem_chuva_5mm": 34,
+  "horas_validas": 58958,
+  "horas_mascara": 385,
+  "horas_mascara_sem_chuva": 116,
+  "pct_horas_mascara": 0.653,
+  "pct_horas_mascara_sem_chuva": 0.197,
+  "classe": {
+   "manobra": 89,
+   "indefinido": 4
+  },
+  "classe_sem_chuva": {
+   "manobra": 24
+  },
+  "classe_v1": {
+   "manobra": 83,
+   "indefinido": 6,
+   "sensor": 4
+  },
+  "tipo": {
+   "vale": 38,
+   "pulso e vale": 31,
+   "pulso": 24
+  },
+  "confirma_62776780_v1": 60,
+  "razao_62776780_com_dado": 82,
+  "acompanha_62776780": 65,
+  "correlacao_62776780_com_dado": 82,
+  "volume_liquido_total_hm3": 0.3301,
+  "volume_acima_total_hm3": 4.7321,
+  "pct_eventos_7h_18h": 57.0,
+  "manobra_barramento": 67,
+  "barramento_com_dado": 71,
+  "evento_62776580_12h_antes": 0,
+  "evento_62780700_24h_depois": 0,
+  "evento_cgh_montante_48h_antes": {
+   "62776450": 0,
+   "62761250": 36,
+   "62760044": 26
+  },
+  "dq_dia_pct_abs_mediana": 2.35,
+  "dq_dia_pct_abs_p90": 5.49,
+  "dq_dia_pct_abs_max": 12.52,
+  "volume_liquido_mediano_m3": -13680.0,
+  "volume_acima_mediano_m3": 42502.0,
+  "nse_teto_sem_mascara": 0.9973,
+  "nse_teto_sem_mascara_so_sem_chuva": 0.9996,
+  "nse_teto_por_ano": {
+   "2017": 0.9999,
+   "2018": 0.9985,
+   "2019": 0.9951,
+   "2020": 0.9962,
+   "2021": 0.9894,
+   "2022": 0.9974,
+   "2023": 0.9975
+  }
+ },
+ "instantanea": {
+  "eventos": 321,
+  "eventos_sem_chuva_1mm": 57,
+  "eventos_sem_chuva_5mm": 121,
+  "horas_validas": 58809,
+  "horas_mascara": 1813,
+  "horas_mascara_sem_chuva": 288,
+  "pct_horas_mascara": 3.083,
+  "pct_horas_mascara_sem_chuva": 0.49,
+  "classe": {
+   "manobra": 284,
+   "indefinido": 30,
+   "sensor": 7
+  },
+  "classe_sem_chuva": {
+   "manobra": 43,
+   "indefinido": 13,
+   "sensor": 1
+  },
+  "classe_v1": {
+   "manobra": 277,
+   "indefinido": 32,
+   "sensor": 12
+  },
+  "tipo": {
+   "pulso e vale": 156,
+   "vale": 102,
+   "pulso": 63
+  },
+  "confirma_62776780_v1": 97,
+  "razao_62776780_com_dado": 301,
+  "acompanha_62776780": 84,
+  "correlacao_62776780_com_dado": 300,
+  "volume_liquido_total_hm3": -0.7459,
+  "volume_acima_total_hm3": 30.0131,
+  "pct_eventos_7h_18h": 59.5,
+  "manobra_barramento": 259,
+  "barramento_com_dado": 287,
+  "evento_62776580_12h_antes": 1,
+  "evento_62780700_24h_depois": 0,
+  "evento_cgh_montante_48h_antes": {
+   "62776450": 0,
+   "62761250": 122,
+   "62760044": 87
+  },
+  "dq_dia_pct_abs_mediana": 2.13,
+  "dq_dia_pct_abs_p90": 5.94,
+  "dq_dia_pct_abs_max": 12.56,
+  "volume_liquido_mediano_m3": -2520.0,
+  "volume_acima_mediano_m3": 59400.0,
+  "nse_teto_sem_mascara": 0.9781,
+  "nse_teto_sem_mascara_so_sem_chuva": 0.9987,
+  "nse_teto_por_ano": {
+   "2017": 0.9957,
+   "2018": 0.9924,
+   "2019": 0.9859,
+   "2020": 0.9873,
+   "2021": 0.9775,
+   "2022": 0.9783,
+   "2023": 0.9357
+  }
+ },
+ "quinze_min": {
+  "eventos": 510,
+  "por_ano": {
+   "2017": 51,
+   "2018": 71,
+   "2019": 78,
+   "2020": 103,
+   "2021": 58,
+   "2022": 67,
+   "2023": 82
+  },
+  "leituras_validas": 235040
+ },
+ "nse_instantanea_vs_media": 0.9698
+}

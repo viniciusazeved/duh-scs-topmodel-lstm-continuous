@@ -1,0 +1,12 @@
+nome,tipo_aneel,rio,potencia_kw_sigel,fase_sigel_2026_11_21,fase_siga_2026_11_21,inicio_operacao,na_max_normal_m,na_min_normal_m,area_na_max_km2_sigel,capacidade_total_hm3_snisb,posto_ana_barramento,faixa_anual_p05_p95_cm_mediana,amplitude_sazonal_cm_mediana,amplitude_diaria_cm_mediana,area_usada_km2,volume_sazonal_hm3,volume_sazonal_hm3_area_menor,operacao
+Candoca I,PCH,Rio Jacaré-guaçu,5400.0,Eixo Disponível,,,477.0,0.0,1.88,,,,,,1.88,,,não construída
+São José,PCH,Rio Jacaré-guaçu,7000.0,DRS,,,542.0,542.0,0.14,,,,,,0.14,,,não construída
+Candoca II,PCH,Rio Jacaré-guaçu,5500.0,Eixo Disponível,,,462.5,0.0,1.15,,,,,,1.15,,,não construída
+Salto Grande,CGH,Ribeirão das Cruzes,684.0,Operação,Operação,1951-12-10,0.0,0.0,0.0,0.194,,,,,,,,fio d'água (inferido pela capacidade; sem posto de nível)
+Santana,CGH,Rio Jacaré-guaçu,4320.0,Operação,Operação,1951-01-25,595.1,594.5,0.6,0.5,62761200,23.0,8.75,10.0,0.6,0.052,,fio d'água com lago de poucas horas (nível observado)
+Socorro,CGH,Rio Chibarro,999.0,Operação,Operação,1909-01-20,594.7,0.0,,0.028,,,,,,,,fio d'água (inferido pela capacidade; sem posto de nível)
+Major,CGH,Rio do Monjolinho,192.0,Operação,Operação,1985-01-01,559.0,0.0,5.2,,,,,,5.2,,,fio d'água (inferido pela capacidade; sem posto de nível)
+Chibarro,CGH,Ribeirão Chibarro,2592.0,Operação,Operação,1912-01-20,,,,0.039,62774500,26.0,13.1,9.0,,,,fio d'água com lago de poucas horas (nível observado)
+Lobo,CGH,Ribeirão do Lobo,1272.0,Cancelado,,1936-01-01,703.3,699.0,7.0,25.95,62760043,59.0,52.3,4.0,7.0,3.661,2.876,acumulação sazonal pequena (nível observado)
+Monjolinho,CGH,Rio do Monjolinho,600.0,Operação,Operação,1909-01-25,776.36,0.0,,0.017,,,,,,,,fio d'água (inferido pela capacidade; sem posto de nível)
+Gavião Peixoto,CGH,Rio Jacaré-Açú,4860.0,Operação,Operação,1913-01-01,447.15,,,0.12,62776750,22.0,14.55,10.0,0.224,0.033,,fio d'água com lago de poucas horas (nível observado)
