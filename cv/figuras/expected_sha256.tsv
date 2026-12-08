@@ -1,0 +1,40 @@
+# Expected SHA-256 of the figure files of the manuscript: Figures 1 to 7 and S1 to S5, PNG and PDF (24 files).
+# Read as tab-separated values, skipping the lines that start with "#" (pandas: read_csv(path, sep="\t", comment="#")).
+# The checksums are those of the files of the manuscript, which are the files written by the generators in the run that
+# built it. The figure files are not distributed in this package: column "file" is the path where the generator writes
+# the file, relative to the root of the repository, and the manuscript uses the same file names.
+# PDF: each PDF records its creation date (/CreationDate), so a new run gives a PDF with other bytes even when the drawing
+# is the same. Compare the PNG, the PDF with /CreationDate left out, or the rendered page.
+# Fonts: cv/figuras_resultados/gerar_figuras_cv.py (l. 151, also used by cv/texto_2026-12/si_reescrita/gerar_figuras_si.py)
+# and cv/texto_2026-12/figuras_texto/fig_arquitetura_sim_pos_p2.py (l. 43 and 44) ask for Times New Roman and fall back
+# to DejaVu Serif where it is not installed, which changes bytes and appearance. Figures 1 and 2 use DejaVu Sans, which
+# comes with matplotlib.
+# Versions: each file records the matplotlib version that wrote it (PNG text chunk "Software", PDF /Producer), given in
+# column "matplotlib". Pillow writes the PNG and fontTools subsets the fonts of the PDF. environment/analysis pins
+# matplotlib 3.11.2, Pillow 13.0.0 and fontTools 4.69.1; Figure 3 was drawn in the training environment, which pins
+# matplotlib 3.10.8. The checksums repeat only with the same fonts and the same versions.
+figure	file	bytes	sha256	generator	matplotlib
+1	cv/figuras/saida/fig_area_estudo.png	4106585	27d87b3f6c72fb8969c2bb9c3a81d37b945453b401803dee490fc97ea6d7080f	cv/figuras/scripts/fig1_area_estudo.py	3.11.2
+1	cv/figuras/saida/fig_area_estudo.pdf	1255763	c712632b2a582b75fe6fda23e6b36fc284050f8a148c27a7e668b54329a02ae4	cv/figuras/scripts/fig1_area_estudo.py	3.11.2
+2	cv/figuras/saida/fig_serie_vazao.png	614764	9d3461615fffda02b57b736a74cc97eabbc62de5676dade98cfe2f49cc973ffe	cv/figuras/scripts/fig2_serie_vazao.py	3.11.2
+2	cv/figuras/saida/fig_serie_vazao.pdf	273225	1da86aaf282ec3afde42839472a3088fab2542327e9f3c8eb8216894a76f4bd5	cv/figuras/scripts/fig2_serie_vazao.py	3.11.2
+3	cv/figuras/saida/fig_arquitetura.png	218432	19d34995b4a105e5a883ff0fa9e5ac5161b5d0bdb9643a175e34241fa978c8b7	cv/texto_2026-12/figuras_texto/fig_arquitetura_sim_pos_p2.py	3.10.8
+3	cv/figuras/saida/fig_arquitetura.pdf	84483	c7afc2ec9c75d6653675a990c1a211a0e337e37d0cc5e0b47553fde93afc6083	cv/texto_2026-12/figuras_texto/fig_arquitetura_sim_pos_p2.py	3.10.8
+4	cv/figuras_resultados/figuras_finais/fig_cadeia_cv.png	277119	1bf6c9a313f78bc886cf30fba4358b9ec6bba72306c7117d0e2ef4336891bc76	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+4	cv/figuras_resultados/figuras_finais/fig_cadeia_cv.pdf	114099	2b75b4f63bf67a81ea4daac24348c56771141be5e617ada444b924cd163393b9	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+5	cv/figuras_resultados/figuras_finais/fig_fdc_cv.png	173556	b4fff204efa9d37ef8db44932454a30f7266bd8d79300dedb632fa3be44ecf36	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+5	cv/figuras_resultados/figuras_finais/fig_fdc_cv.pdf	63631	c2b64a1a3a61d4154ce01172492b91d4b8678c05d196d80a85219f29fe04f23b	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+6	cv/figuras_resultados/figuras_finais/fig_serie_cv.png	206105	df05347b8e27a1e0a1f1f3916dbf41b67f3d07eaf106af72201e5f38ffa9f7d8	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+6	cv/figuras_resultados/figuras_finais/fig_serie_cv.pdf	79962	89915c35bc357ca72b3ba2ff45bc19fc590679b79da2631196450ffed2e95531	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+7	cv/figuras_resultados/figuras_finais/fig_parametros_cv.png	328871	742f727f7c578f79d87eb698abc7558be8872a85aece96241bc60172ad1ec227	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+7	cv/figuras_resultados/figuras_finais/fig_parametros_cv.pdf	73585	0d7a28f358834be372f0f3981bb3fe76745c26407db75da555d9140b17a727e4	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+S1	cv/figuras_resultados/figuras_finais/fig_abc_cv.png	143823	17e46800de8b249c69a1bc848d87cdaed6e6f6551ee5329a1ed8f40016dd31d9	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+S1	cv/figuras_resultados/figuras_finais/fig_abc_cv.pdf	71600	48eab7a86e0e26b02c48e550ddac4a14e90733eb889ba2fb9a9d39d560bedcd0	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+S2	cv/figuras_resultados/figuras_finais/fig_dispersao_cv.png	274726	e672b7efbd2ced54fcac2d250b85ba2a8d94d77ca98a93e6d3c10cab87107693	cv/texto_2026-12/si_reescrita/gerar_figuras_si.py	3.11.2
+S2	cv/figuras_resultados/figuras_finais/fig_dispersao_cv.pdf	88644	12fdfc94896b8463dddf250ddb2b9edd4b311508dee3b27aad069c0350812874	cv/texto_2026-12/si_reescrita/gerar_figuras_si.py	3.11.2
+S3	cv/figuras_resultados/figuras_finais/fig_recessao_cv.png	282861	30d5136c6f2cbaa35a59f21403454a622f55353074bc3c86e6f8d3e38e5d02c2	cv/texto_2026-12/si_reescrita/gerar_figuras_si.py	3.11.2
+S3	cv/figuras_resultados/figuras_finais/fig_recessao_cv.pdf	98023	f73445d65eb6e9b37bb84250dc578b9ace85dd38eac6e8be87d75ec71e4d6775	cv/texto_2026-12/si_reescrita/gerar_figuras_si.py	3.11.2
+S4	cv/figuras_resultados/figuras_finais/fig_fisica_cv.png	324513	8fed33396d85bd3494a9b411a4feaef24890d81e182f750888a2735e34eefab6	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+S4	cv/figuras_resultados/figuras_finais/fig_fisica_cv.pdf	128087	07ccab4ff388c84d34a9477dad39c8c91a299b1fc4b6592fb41709eb60c5dca2	cv/figuras_resultados/gerar_figuras_cv.py	3.11.2
+S5	cv/figuras_resultados/figuras_finais/fig_i0_cv.png	170826	04feeb35c9a3072caeba6c90aa0a0d2069ccb85f0f857c63e1c34e867654033d	cv/texto_2026-12/si_reescrita/gerar_figuras_si.py	3.11.2
+S5	cv/figuras_resultados/figuras_finais/fig_i0_cv.pdf	74465	8f76cbb3c67e0f394f26cda2efce1df8d867282c6b0c32f0d9bbe5c4d13aa187	cv/texto_2026-12/si_reescrita/gerar_figuras_si.py	3.11.2

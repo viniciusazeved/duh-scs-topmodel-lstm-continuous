@@ -1,7 +1,7 @@
 [project]
 name = "ttd-scs-lstm-continuous"
-version = "1.1.0"
-description = "Differentiable hybrid rainfall-runoff model (SCS-CN or TOPMODEL runoff generation, distributed unit hydrograph routing, LSTM) for hourly continuous streamflow simulation: reproducibility package"
+version = "2.0.0"
+description = "Differentiable hybrid rainfall-runoff model (SCS-CN or TOPMODEL runoff generation, distributed unit hydrograph routing, LSTM) for hourly continuous streamflow simulation in two Brazilian catchments: reproducibility package"
 readme = "README.md"
 requires-python = ">=3.12"
 license = {text = "MIT"}
@@ -13,6 +13,7 @@ authors = [
 keywords = [
     "hydrology", "deep-learning", "lstm", "continuous-simulation", "differentiable-physics",
     "distributed-unit-hydrograph", "scs-cn", "topmodel", "skill-attribution", "low-flows",
+    "cross-validation",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",

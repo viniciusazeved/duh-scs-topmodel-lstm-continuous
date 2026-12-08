@@ -2,17 +2,21 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the archived version you used (version DOI on Zenodo) and, once published, the accompanying article."
 title: "DUH-SCS-TOPMODEL-LSTM (Continuous Simulation): a differentiable hybrid rainfall-runoff model for hourly continuous streamflow simulation"
 abstract: >-
-  Source code, processed per-sub-catchment datasets, trained model weights, per-run results and
-  analysis scripts supporting the manuscript "Understanding the role of physics in differentiable
-  hydrological models for hourly streamflow prediction", submitted to the Journal of Hydrology
-  (2026). The package reproduces an attribution chain of 13 nested configurations of a
-  differentiable hybrid rainfall-runoff model (distributed unit hydrograph routing, SCS-CN and
-  TOPMODEL runoff generation, LSTM), trained with 10 random seeds (2 for the TOPMODEL physics-only
-  baseline), auxiliary contrasts, preparatory sweeps of network architectures and rainfall products,
-  and a GR4H benchmark, for hourly continuous streamflow simulation in the Preto River catchment
-  upstream of the Manuel Duarte gauge (ANA 58585000, 3,117 km², Brazilian Atlantic Forest). Code
-  under the MIT licence; data and model weights under CC BY 4.0 with the third-party attributions
-  listed in LICENSE-DATA.md.
+  Source code, processed per-sub-catchment datasets, per-run predictions and records, trained model
+  weights and analysis scripts for hourly continuous streamflow simulation with a differentiable
+  hybrid rainfall-runoff model (distributed unit hydrograph routing, SCS-CN and TOPMODEL runoff
+  generation, LSTM) in two Brazilian catchments: the Preto River upstream of the Manuel Duarte gauge
+  (ANA 58585000; 3,117 km²; 182 sub-catchments; test years 2021 to 2025) and the Jacaré-Guaçu River
+  upstream of the Gavião Peixoto gauge (ANA 62776800; 2,432 km²; 137 sub-catchments; test years
+  2017 to 2023). Version 2.0.0 replaces the single-catchment experiment of versions 1.x with a
+  calendar-year cross-validation, one held-out test year per fold and three seeds (42, 43 and 44)
+  per configuration and test year, except the purely physical TOPMODEL baseline and, in the
+  Jacaré-Guaçu, the PeDist control, trained with one seed (exceptions and failed runs are listed in
+  the README), of a 13-rung attribution chain, information controls, a 720 h input window, an
+  architecture sweep, a GR4H benchmark and an inference-only test of the initial TOPMODEL deficit.
+  The analysis plan is included with its SHA-256, which the consolidation script checks before
+  computing any number. Code under the MIT licence; data, weights and results under CC BY 4.0, with
+  the third-party attributions listed in LICENSE-DATA.md.
 type: software
 authors:
   - family-names: Azevedo
@@ -29,8 +33,8 @@ authors:
     given-names: Hugo de Oliveira
     orcid: "https://orcid.org/0000-0003-2121-3059"
     affiliation: "School of Civil Engineering, Architecture and Urban Design (FECFAU), University of Campinas (UNICAMP)"
-version: 1.1.0
-date-released: "2026-10-15"
+version: 2.0.0
+date-released: "2026-12-10"
 doi: 10.5281/zenodo.21016682
 identifiers:
   - type: doi
@@ -51,5 +55,10 @@ keywords:
   - skill attribution
   - TOPMODEL
   - low flows
+  - SCS curve number
+  - storage memory
   - differentiable hydrological modeling
   - hybrid hydrological modeling
+  - cross-validation
+  - hourly streamflow
+  - Brazil
