@@ -14,6 +14,9 @@ list index):
     ambiente                        Python and package versions and platform (consolida_cv, s7_alinhamento)
     fontes.*.arquivo                absolute paths of the files read (descritivos_dados)
     bacias.*.h5_lidos[*].caminho    absolute paths of the HDF5 files read (s7_alinhamento)
+    tempo_calibracao_s              GR4H calibration time in seconds (params.json of each fold, finaliza_gr4h_cv)
+The same calibration time is also left out of the CSV, TSV and Markdown table columns named in VOLATILE_COLUMNS
+(metricas_gr4h_cv.csv and RESUMO_GR4H.md) and of the "tempo_s=" line of params_r.txt (VOLATILE_LINE).
 Absolute paths are also left out elsewhere: a JSON string, CSV cell or TSV cell that is an absolute path on both sides
 is not compared, and absolute paths inside other text files are replaced by a marker before the comparison.
 
@@ -24,9 +27,9 @@ Usage:
     python compare_outputs.py --referencia REPO --teste WORKTREE --git-status
 PATH is relative to both folders; FILE lists one such path per line. With --git-status the paths are those that
 "git status --porcelain --ignored --untracked-files=all" reports as modified, added or new in the test folder, which
-must be the top of a git working tree; a new file without a counterpart in the reference folder is listed, not
-compared. JSON files are compared as parsed values, CSV and TSV cell by cell, other text files (.md, .tex, .txt and
-similar) line by line, and any other file byte by byte.
+must be the top of a git working tree, except files under .venv and __pycache__ folders; a new file without a
+counterpart in the reference folder is listed, not compared. JSON files are compared as parsed values, CSV and TSV
+cell by cell, other text files (.md, .tex, .txt and similar) line by line, and any other file byte by byte.
 Exit code: 0 if every compared file is equal, 1 if a file differs or is missing, 2 on a usage error.
 """
 from __future__ import annotations
@@ -50,7 +53,13 @@ VOLATILE_KEYS = (
     "ambiente",
     "fontes.*.arquivo",
     "bacias.*.h5_lidos[*].caminho",
+    "tempo_calibracao_s",
 )
+VOLATILE_COLUMNS = {"tempo_calibracao_s", "Tempo (s)"}     # metricas_gr4h_cv.csv and RESUMO_GR4H.md
+VOLATILE_LINE = re.compile(r"^(tempo_s=).*$")               # params_r.txt
+VOLATILE = "<VOLATILE>"
+MARKDOWN_RULE = re.compile(r"\|(?:\s*:?-+:?\s*\|)+\s*")     # the line under the header of a Markdown table
+SKIPPED_PARTS = {".venv", "__pycache__"}                    # never listed by --git-status
 TEXT_SUFFIXES = {".md", ".tex", ".txt", ".log", ".sha256", ".py", ".r", ".bib", ".cff", ".toml", ".yml", ".yaml"}
 TABLE_SUFFIXES = {".csv": ",", ".tsv": "\t"}
 ABSOLUTE = re.compile(r"^(?:[A-Za-z]:[\\/]|\\\\|/[^/\s]+/)")
@@ -157,20 +166,42 @@ def compare_table(ref: Path, test: Path, delimiter: str, rep: Report) -> None:
     a = list(csv.reader(io.StringIO(read_text(ref), newline=""), delimiter=delimiter))
     b = list(csv.reader(io.StringIO(read_text(test), newline=""), delimiter=delimiter))
     header = a[0] if a else []
+    skip = {j for j, h in enumerate(header) if h in VOLATILE_COLUMNS}
     if len(a) != len(b):
         rep.add(f"{len(a)} rows in the reference, {len(b)} in the test")
     for i, (ra, rb) in enumerate(zip(a, b), 1):
         if len(ra) != len(rb):
             rep.add(f"row {i}: {len(ra)} cells in the reference, {len(rb)} in the test")
         for j, (x, y) in enumerate(zip(ra, rb)):
+            if i > 1 and j in skip:
+                continue
             if x != y and not (is_absolute(x) and is_absolute(y)):
                 col = header[j] if j < len(header) and i > 1 else f"column {j + 1}"
                 rep.add(f"row {i}, {col}: reference {short(x)}, test {short(y)}")
 
 
+def mask_text(text: str) -> list[str]:
+    """Lines of a text file with absolute paths, the volatile line and volatile Markdown table columns masked."""
+    lines = ABSOLUTE_IN_TEXT.sub(MARKER, text).split("\n")
+    out: list[str] = []
+    skip: set[int] = set()
+    for n, line in enumerate(lines):
+        line = VOLATILE_LINE.sub(r"\g<1>" + VOLATILE, line)
+        if line.lstrip().startswith("|"):
+            cells = line.split("|")
+            if n + 1 < len(lines) and MARKDOWN_RULE.fullmatch(lines[n + 1].strip()):
+                skip = {j for j, c in enumerate(cells) if c.strip() in VOLATILE_COLUMNS}
+            elif skip:
+                line = "|".join(VOLATILE if j in skip else c for j, c in enumerate(cells))
+        else:
+            skip = set()
+        out.append(line)
+    return out
+
+
 def compare_text(ref: Path, test: Path, rep: Report) -> None:
-    a = ABSOLUTE_IN_TEXT.sub(MARKER, read_text(ref)).split("\n")
-    b = ABSOLUTE_IN_TEXT.sub(MARKER, read_text(test)).split("\n")
+    a = mask_text(read_text(ref))
+    b = mask_text(read_text(test))
     if len(a) != len(b):
         rep.add(f"{len(a)} lines in the reference, {len(b)} in the test")
     for i, (x, y) in enumerate(zip(a, b), 1):
@@ -215,6 +246,8 @@ def git_status(test_root: Path) -> list[tuple[str, str]]:
         xy, rel = e[:2], e[3:]
         if xy[0] in "RC":
             i += 1                      # the original name of a rename or copy follows
+        if SKIPPED_PARTS.intersection(rel.rstrip("/").split("/")):
+            continue
         if xy == "??":
             out.append(("new, untracked", rel))
         elif xy == "!!":

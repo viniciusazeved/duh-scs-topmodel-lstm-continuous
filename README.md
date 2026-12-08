@@ -225,14 +225,15 @@ The order of [cv/MANUSCRIPT_MAP.md](cv/MANUSCRIPT_MAP.md), from the root of the 
   The JSON records the versions of Python, numpy, scipy and h5py under the key `ambiente`, so with
   other versions compare the two files by content with `cv/compare_outputs.py`, which leaves out
   the keys that change on every run (`gerado_em`, `script`, `script_sha256`, `fonte_ref`,
-  `ambiente` and absolute paths). From the root:
+  `ambiente`, the GR4H calibration time and absolute paths). From the root:
   `python -B cv/compare_outputs.py --referencia cv/grade_cv_p1/resultados --teste cv/grade_cv_p1/resultados_check --arquivos numeros_artigo.json painel_por_ano.csv`
 - The commands above write only to folders and file names listed in `.gitignore`. Other scripts
   rewrite tracked files in place, with the volatile keys above: `descritivos_dados.py`
   (`cv/texto_2026-12/numeros_dados.json`), `conta_parametros.py` (`numeros_parametros.json`),
   `confere_gr4h_si.py` (`numeros_si_gr4h.json`), `s7_alinhamento.py` (the three output files of
-  `cv/si_s7/`), `t2b_iuh.py` (`cv/grade_cv_p1/resultados/t2b/`) and the GR4H chain. `git status`
-  lists the rewritten files; compare them by content with `cv/compare_outputs.py` and an untouched
+  `cv/si_s7/`), `t2b_iuh.py` (`cv/grade_cv_p1/resultados/t2b/`) and the GR4H chain, whose
+  `resumo_gr4h_cv.py` also rewrites four lines of instructions in `RESUMO_GR4H.md` (see
+  [Records](#records)). `git status` lists the rewritten files; compare them by content with `cv/compare_outputs.py` and an untouched
   copy of the repository.
 - Figure 1 needs the layers listed in [cv/figuras/README.md](cv/figuras/README.md) and the variable
   `GDAL_PAM_ENABLED=NO` (Linux: `GDAL_PAM_ENABLED=NO python -B ...`; PowerShell:
@@ -269,9 +270,11 @@ the data path of this copy and a new output folder. The other arguments default 
 `../jg_dados/dataset_v2c3/folds/fold_<year>.h5`. The ABC runs use `abc/treinar_abc.py` with the same
 arguments and `--model lstm`, `gru`, `transformer`, `mlp` or `dlinear` (batch 1024 by default). The
 I0 test runs on the published checkpoints with
-`python -B i0/rodar_i0_portavel.py --bacia preto --ano 2021 --seed 42 --saida i0/saida_clone`
-(exit code 0 when the run is complete, 4 when code, environment or data do not match, 5 when the
-checkpoint is incomplete).
+`python -B i0/rodar_i0_portavel.py --bacia preto --ano 2021 --seed 42 --saida i0/saida_clone`.
+Exit codes: 0 when the run is complete, or when its `i0.json` already exists and `--refazer` is not
+given; 1 on any other error; 2 when the gate fails (the evaluation of the trainer does not
+reproduce the predictions of the checkpoint) or on a usage error; 3 when a proof or control of the
+I0 fails; 4 when code, environment or data do not match; 5 when the checkpoint is incomplete.
 
 Configurations, with the median wall-clock time and the median peak GPU memory of the published
 runs. The memory is `vram_pico_mb` of `results.json`, the peak allocated by PyTorch, without the
@@ -411,10 +414,13 @@ them F1 to F5 and uses C1 to C3 for the information controls (see the map).
   two copies under `cv/` keep the bytes with which they ran.
 - Fifteen scripts differ from those that produced the results only in fixed paths, made relative to
   the repository; commit `5f5733e` of this repository holds these edits, and
-  [CHANGELOG.md](CHANGELOG.md) lists the files. Two more files,
-  `cv/grade_cv_p1/gr4h/resumo_gr4h_cv.py` and `cv/grade_cv_p1/gr4h/RESUMO_GR4H.md`, entered the
-  repository with the same kind of edit already applied, because their original paths named a user
-  folder.
+  [CHANGELOG.md](CHANGELOG.md) lists the files. Two more files entered the repository already
+  edited, because their original text named a user folder: `cv/grade_cv_p1/gr4h/resumo_gr4h_cv.py`,
+  whose instructions for `RESUMO_GR4H.md` give paths relative to the repository and take the path of
+  Rscript from the variable `RSCRIPT` (default `Rscript`, read with a new `import os`), and
+  `cv/grade_cv_p1/gr4h/RESUMO_GR4H.md`, in which only the path of Rscript was replaced by
+  `<RSCRIPT>`. Run again, `resumo_gr4h_cv.py` writes these instructions with relative paths, so four
+  lines of `RESUMO_GR4H.md` change.
 - The reference for the figures is the manuscript: `cv/figuras/expected_sha256.tsv` gives the
   SHA-256 of its 24 figure files (PNG and PDF of Figures 1 to 7 and S1 to S5). The PDF files embed
   their creation date, and the generators ask for Times New Roman and fall back to DejaVu Serif,
@@ -486,3 +492,5 @@ trained in this study are predictive models that constitute its method, describe
 of the article. The first author tested all code. Comments in the code that name a tool record its
 use, not authorship. The authors take full responsibility for the content of this repository; the
 AI tools are not authors. This summary follows the declaration of generative AI use in the article.
+In addition, Claude Code, with Claude Opus 5.5, assembled version 2.0.0 of this repository from the
+files of the study and drafted its documentation.

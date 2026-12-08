@@ -96,9 +96,15 @@ doi:10.5281/zenodo.23404030 and in the git tag `v1.1.0`.
   `cv/texto_2026-12/si_reescrita/_abc_por_ano.py`,
   `cv/texto_2026-12/figuras_texto/fig_arquitetura_sim_pos_p2.py`,
   `cv/figuras_resultados/gerar_figuras_cv.py`, `cv/figuras/scripts/fig1_area_estudo.py`,
-  `cv/figuras/scripts/fig2_serie_vazao.py` and `cv/si_s7/s7_alinhamento.py`. Two more files,
-  `cv/grade_cv_p1/gr4h/resumo_gr4h_cv.py` and `cv/grade_cv_p1/gr4h/RESUMO_GR4H.md`, were committed
-  with the same kind of edit already applied, so that no personal path enters the git history.
+  `cv/figuras/scripts/fig2_serie_vazao.py` and `cv/si_s7/s7_alinhamento.py`. In
+  `confere_tc_si.py` and `confere_pulsos_si.py` the path of the Python interpreter in the usage line
+  of the docstring also changed, although the message of that commit says that comments are
+  unchanged.
+- Two more files were committed already edited, so that no personal path enters the git history:
+  `cv/grade_cv_p1/gr4h/resumo_gr4h_cv.py`, whose instructions for `RESUMO_GR4H.md` give paths
+  relative to the repository and take the path of Rscript from the variable `RSCRIPT` (default
+  `Rscript`, with a new `import os`), and `cv/grade_cv_p1/gr4h/RESUMO_GR4H.md`, in which only the
+  path of Rscript was replaced by `<RSCRIPT>`.
 
 ### Correction to versions 1.0.0 and 1.1.0
 

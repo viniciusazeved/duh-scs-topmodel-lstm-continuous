@@ -12,7 +12,10 @@ Usage (from cv/grade_cv_p1, training environment):
     python -B i0/rodar_i0_portavel.py --so-caminhos [--bacia preto --ano 2021 --seed 42] [--runs runs]
 With --so-caminhos the script hides the GPU, prints the resolved paths and runs only the file checks (SHA-256 of the
 code, data_path of the checkpoint, SHA-256 of the fold); it loads no model and runs no inference.
-Exit codes are those of rodar_i0.py: 0 ok, 4 code, environment or data do not match, 5 incomplete checkpoint.
+Exit codes are those of rodar_i0.py: 0 ok, or i0.json already present and --refazer not given; 1 any other error
+(recorded in i0_falhou.json); 2 the gate failed, that is, the evaluation of the trainer did not reproduce the
+predictions of the checkpoint (portao_falhou.json), or a usage error of the command line; 3 a proof or control of
+the I0 failed; 4 code, environment or data do not match; 5 incomplete checkpoint. With --so-caminhos: 0, 4 or 5.
 """
 from __future__ import annotations
 
