@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, r"D:\Artigo_JOH\artigo_simulacao\nova_versao\figuras_resultados")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "figuras_resultados"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import gerar_figuras_cv as G  # noqa: E402

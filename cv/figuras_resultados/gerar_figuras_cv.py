@@ -1234,9 +1234,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--figuras", default=",".join(FIGURAS), help=f"lista separada por vírgula de {FIGURAS}")
     ap.add_argument("--fdc-configs", default=",".join(FDC_PADRAO), help="configurações da curva de permanência e do hidrograma")
     ap.add_argument("--janela-dias", type=int, default=10, help="meia janela do hidrograma do evento (dias)")
-    ap.add_argument("--folds-preto", default=r"D:\Artigo_JOH\artigo_simulacao\nova_versao\preto_dados\dataset_v2c\folds",
+    ap.add_argument("--folds-preto", default=str(Path(__file__).resolve().parents[1] / "preto_dados" / "dataset_v2c" / "folds"),
                     help="pasta dos h5 do Preto (só para o hietograma, leitura)")
-    ap.add_argument("--folds-jg", default=r"D:\Artigo_JOH\artigo_simulacao\nova_versao\jg_dados\dataset_v2c3\folds",
+    ap.add_argument("--folds-jg", default=str(Path(__file__).resolve().parents[1] / "jg_dados" / "dataset_v2c3" / "folds"),
                     help="pasta dos h5 da JG (só para o hietograma, leitura)")
     ap.add_argument("--dpi", type=int, default=300)
     a = ap.parse_args(argv)

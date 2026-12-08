@@ -36,7 +36,7 @@ import h5py
 import numpy as np
 import pandas as pd
 
-NV = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao")
+NV = Path(__file__).resolve().parents[1]
 SAIDA = NV / "si_s7"
 SPLITS = ("train", "val", "test")  # ordem cronologica dentro do h5 base
 LAG_PEDIDO = 96  # defasagem maxima pedida (h)

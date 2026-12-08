@@ -10,7 +10,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-LISTAS = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\listas")
+LISTAS = Path(__file__).resolve().parents[2] / "grade_cv_p1" / "listas"
 
 
 def rodadas(nome):

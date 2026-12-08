@@ -169,7 +169,7 @@ seta(X_RAIL, y_cat, CXS + BW/2, y_cat, GRAY)
 
 # pos-P2: sem a nota da varredura de arquiteturas (P14 de 15/09) nem a linha tracejada ate o LSTM
 
-out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(r"D:\Artigo_JOH\artigo_simulacao\revisao_paulo\rodada7_2026-10-09\staging\figuras\fig_arquitetura")  # rodada 7
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2] / "figuras" / "saida" / "fig_arquitetura"  # rodada 7
 fig.savefig(out.with_suffix(".png"), dpi=300, bbox_inches="tight", pad_inches=0.02)
 fig.savefig(out.with_suffix(".pdf"), bbox_inches="tight", pad_inches=0.02)
 bb = fig.get_tightbbox(fig.canvas.get_renderer())

@@ -8,14 +8,14 @@ como em AblationDataset (21_train.py l. 81) e dataset.py (l. 67), dt = 1 h.
 import os
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
 import sys
-sys.path.insert(0, r"D:\Artigo_JOH\artigo_simulacao\nova_versao\jg_dados\codigo\vendor")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.realpath(__file__)), "vendor"))
 import h5py
 import numpy as np
 import pandas as pd
 import torch
 from ttd_scs_lstm.models.models import DUHLayer
 
-BASE = r"D:\Artigo_JOH\artigo_simulacao\nova_versao"
+BASE = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 FOLDS = {
     "Preto": BASE + r"\preto_dados\dataset_v2c\folds\fold_2021.h5",
     "Jacare-Guacu": BASE + r"\jg_dados\dataset_v2c3\folds\fold_2017.h5",

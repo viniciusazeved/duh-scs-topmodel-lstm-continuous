@@ -1,13 +1,13 @@
 """Confere no h5 base de cada bacia as médias ponderadas pela área do Tc topográfico e do Tc de Manning (S1 do SI).
 
-Uso (de texto_2026-12): D:/TTD_SCS_LSTM/.venv/Scripts/python.exe -I -B scripts/confere_tc_si.py
+Uso (de texto_2026-12): ../../.venv/Scripts/python.exe -I -B scripts/confere_tc_si.py
 """
 import h5py
 import numpy as np
 
 H5 = {
-    "Preto": r"D:\Artigo_JOH\artigo_simulacao\nova_versao\preto_dados\dataset_v2c\dataset_58585000_v2.h5",
-    "JG": r"D:\Artigo_JOH\artigo_simulacao\nova_versao\jg_dados\dataset_v2c3\dataset_62776800_v2.h5",
+    "Preto": "../preto_dados/dataset_v2c/dataset_58585000_v2.h5",
+    "JG": "../jg_dados/dataset_v2c3/dataset_62776800_v2.h5",
 }
 
 for bacia, caminho in H5.items():

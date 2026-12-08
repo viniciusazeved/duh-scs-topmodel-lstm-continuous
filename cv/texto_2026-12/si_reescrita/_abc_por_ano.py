@@ -1,6 +1,6 @@
 import pandas as pd, sys
 sys.stdout.reconfigure(encoding="utf-8")
-df = pd.read_csv(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\resultados\painel_por_ano.csv")
+df = pd.read_csv(__import__("pathlib").Path(__file__).resolve().parents[2] / "grade_cv_p1" / "resultados" / "painel_por_ano.csv")
 print(df.columns.tolist()[:20])
 cfgcol = [c for c in df.columns if c.lower() in ("config","nome","configuracao")][0]
 df = df[df["semente"].astype(str) == "media"]; abc = df[df[cfgcol].astype(str).str.startswith("ABC_")]

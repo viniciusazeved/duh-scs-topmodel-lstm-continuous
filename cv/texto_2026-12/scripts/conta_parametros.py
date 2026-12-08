@@ -8,7 +8,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-GRADE = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1")
+GRADE = Path(__file__).resolve().parents[2] / "grade_cv_p1"
 sys.path.insert(0, str(GRADE / "vendor"))
 sys.path.insert(1, str(GRADE))
 import h5py  # noqa: E402
@@ -16,7 +16,7 @@ import torch  # noqa: E402
 from models_ext import create_model_ext  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
-NV = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao")
+NV = Path(__file__).resolve().parents[2]
 H5 = {"preto": NV / "preto_dados/dataset_v2c/folds/fold_2021.h5", "jg": NV / "jg_dados/dataset_v2c3/folds/fold_2017.h5"}
 CONFIGS = {
     "LSTM_Lumped_CalOnly": "lstm_lumped_calonly", "LSTM_Lumped_RainOnly": "lstm_lumped_rainonly",

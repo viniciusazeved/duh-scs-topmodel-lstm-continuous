@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, r"D:\Artigo_JOH\artigo_simulacao\nova_versao\figuras_resultados")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "figuras_resultados"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import gerar_figuras_cv as G  # noqa: E402
@@ -24,8 +24,8 @@ from matplotlib.lines import Line2D  # noqa: E402
 from si_comum import FIGURAS_FINAIS, GRADE, JSON_PATH, ORDEM, PASTA_SI, RUNS  # noqa: E402
 
 BACIAS = G.BACIAS
-FOLDS = {"preto": Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\preto_dados\dataset_v2c\folds"),
-         "jg": Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\jg_dados\dataset_v2c3\folds")}
+FOLDS = {"preto": Path(__file__).resolve().parents[2] / "preto_dados" / "dataset_v2c" / "folds",
+         "jg": Path(__file__).resolve().parents[2] / "jg_dados" / "dataset_v2c3" / "folds"}
 REC_CONFIGS = ("LSTM", "LSTM_DUH_SCS_PeOnly", "LSTM_DUH_Topmodel_PeOnly")
 JANELA_DIAS = 90
 

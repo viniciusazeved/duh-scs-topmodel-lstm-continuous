@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-NV = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao")
+NV = Path(__file__).resolve().parents[2]
 SAIDA = NV / "figuras" / "saida"
 SAIDA.mkdir(parents=True, exist_ok=True)
 FONTES = {

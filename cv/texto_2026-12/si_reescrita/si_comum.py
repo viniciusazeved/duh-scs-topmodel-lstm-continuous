@@ -11,13 +11,13 @@ from pathlib import Path
 
 import pandas as pd
 
-GRADE = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1")
+GRADE = Path(__file__).resolve().parents[2] / "grade_cv_p1"
 JSON_PATH = GRADE / "resultados" / "numeros_artigo.json"
 PAINEL_PATH = GRADE / "resultados" / "painel_por_ano.csv"
 RUNS = GRADE / "runs"
 SHA_ESPERADO = "8338db0d4c2d4845f3ae52f01c9b2517680010d860b0d2917e7a273257738bb8"
-PASTA_SI = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\texto_2026-12\si_reescrita")
-FIGURAS_FINAIS = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao\figuras_resultados\figuras_finais")
+PASTA_SI = Path(__file__).resolve().parent
+FIGURAS_FINAIS = Path(__file__).resolve().parents[2] / "figuras_resultados" / "figuras_finais"
 
 BACIAS = ("preto", "jg")
 NOME_BACIA = {"preto": "Preto", "jg": "Jacar\\'e-Gua\\c{c}u"}

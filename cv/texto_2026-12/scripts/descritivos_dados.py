@@ -35,10 +35,10 @@ import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-NV = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao")
+NV = Path(__file__).resolve().parents[2]
 H5_PRETO = NV / "preto_dados" / "dataset_v2c" / "dataset_58585000_v2.h5"
 H5_JG = NV / "jg_dados" / "dataset_v2c3" / "dataset_62776800_v2.h5"
-H5_P1 = Path(r"D:\TTD_SCS_LSTM\ablacao_skill\data\dataset_58585000_telem.h5")
+H5_P1 = Path(__file__).resolve().parents[3] / "data" / "dataset_58585000_telem.h5"
 FOLDS_PRETO = NV / "preto_dados" / "dataset_v2c" / "folds" / "folds.json"
 FOLDS_JG = NV / "jg_dados" / "dataset_v2c3" / "folds" / "folds.json"
 SAIDA = NV / "texto_2026-12" / "numeros_dados.json"

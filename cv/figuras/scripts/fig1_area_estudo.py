@@ -41,13 +41,13 @@ from rasterio.transform import Affine
 warnings.filterwarnings("ignore")
 matplotlib.rcParams["lines.scale_dashes"] = False
 
-NV = Path(r"D:\Artigo_JOH\artigo_simulacao\nova_versao")
+NV = Path(__file__).resolve().parents[2]
 SAIDA = NV / "figuras" / "saida"
 SAIDA.mkdir(parents=True, exist_ok=True)
-RODADA7_ROOT = Path(r"D:\TTD_SCS_LSTM")  # so leitura: limites estaduais e contornos de pais
-UF = RODADA7_ROOT / "data/raw/mapa_localizacao/BR_UF_2025/BR_UF_2025.shp"
+RODADA7_ROOT = NV / "figuras" / "camadas"  # so leitura: limites estaduais e contornos de pais
+UF = RODADA7_ROOT / "externas/BR_UF_2025.shp"
 NE_CANDIDATOS = [
-    RODADA7_ROOT / ".venv/Lib/site-packages/pyogrio/tests/fixtures/naturalearth_lowres/naturalearth_lowres.shp",
+    RODADA7_ROOT / "naturalearth_lowres/naturalearth_lowres.shp",
 ]
 
 CRS_UTM = 31983  # SIRGAS 2000 / UTM 23S, a zona dos rasters das duas bacias
@@ -57,22 +57,22 @@ BACIAS = {
     "preto": dict(
         codigo="58585000",
         gpkg=NV / "preto_dados/estaticos/ottobacias_58585000.gpkg",
-        dem=NV / "jg_dados/insumos/58585000_dem_cabrah.tif",
-        facc=NV / "jg_dados/insumos/58585000_facc_cabrah.tif",
-        pntr=NV / "jg_dados/insumos/58585000_pntr_cabrah.tif",
+        dem=NV / "figuras/camadas/externas/58585000_dem_cabrah.tif",
+        facc=NV / "figuras/camadas/externas/58585000_facc_cabrah.tif",
+        pntr=NV / "figuras/camadas/externas/58585000_pntr_cabrah.tif",
         est=(-43.5589, -22.0844),  # estacao fluviometrica 58585000 (mesma da rodada 7)
-        rede=NV / "preto_dados/chuva_v2c/rede_final_v2c_58585000.parquet",
-        meta=NV / "preto_dados/chuva_v2c/fonte_universo_58585000.csv",
+        rede=NV / "figuras/camadas/externas/rede_final_v2c_58585000.parquet",
+        meta=NV / "figuras/camadas/externas/fonte_universo_58585000.csv",
     ),
     "jg": dict(
         codigo="62776800",
         gpkg=NV / "jg_dados/estaticos/ottobacias_62776800.gpkg",
-        dem=NV / "jg_dados/insumos/62776800_dem_cabrah.tif",
-        facc=NV / "jg_dados/insumos/62776800_facc_cabrah.tif",
-        pntr=NV / "jg_dados/insumos/62776800_pntr_cabrah.tif",
+        dem=NV / "figuras/camadas/externas/62776800_dem_cabrah.tif",
+        facc=NV / "figuras/camadas/externas/62776800_facc_cabrah.tif",
+        pntr=NV / "figuras/camadas/externas/62776800_pntr_cabrah.tif",
         est=(-48.4917, -21.8494),  # inventario da ANA (j04_terreno_jg.py, EST_ANA)
-        rede=NV / "jg_dados/chuva/v2c3/rede_final_v2c3_62776800.parquet",
-        meta=NV / "jg_dados/chuva/v2c3/meta_rede_v2c_62776800.parquet",
+        rede=NV / "figuras/camadas/externas/rede_final_v2c3_62776800.parquet",
+        meta=NV / "figuras/camadas/externas/meta_rede_v2c_62776800.parquet",
     ),
 }
 AREA_DREN_MIN_KM2 = 60.0  # mesmo corte da rodada 7 (nuareamont >= 60)

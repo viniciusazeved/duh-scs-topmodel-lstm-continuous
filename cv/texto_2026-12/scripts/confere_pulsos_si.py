@@ -2,13 +2,13 @@
 
 Eventos e horas por ano (pela máscara), mínimo horário anual dentro ou fora da máscara e o peso das horas
 mascaradas no NSE (série com as horas mascaradas trocadas pela interpolação linear, contra a observada).
-Uso (de texto_2026-12): D:/TTD_SCS_LSTM/.venv/Scripts/python.exe -I -B scripts/confere_pulsos_si.py
+Uso (de texto_2026-12): ../../.venv/Scripts/python.exe -I -B scripts/confere_pulsos_si.py
 """
 import h5py
 import numpy as np
 import pandas as pd
 
-H5 = r"D:\Artigo_JOH\artigo_simulacao\nova_versao\jg_dados\dataset_v2c3\dataset_62776800_v2.h5"
+H5 = "../jg_dados/dataset_v2c3/dataset_62776800_v2.h5"
 
 with h5py.File(H5, "r") as h:
     # o h5 base guarda a grade repartida em train, val e test, cada hora uma vez
