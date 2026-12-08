@@ -1,0 +1,19 @@
+serie: 2016-01-01 a 2023-12-31 23:00:00 | 70128 h | Qcal valida: 42299 h
+Mensagens de aviso:
+1: In CreateIniStates(FUN_MOD = FUN_MOD, InputsModel = InputsModel,  :
+  'RunModel_GR4H' does not require 'ExpStore'. Value set to NA
+2: In CreateIniStates(FUN_MOD = FUN_MOD, InputsModel = InputsModel,  :
+  'RunModel_GR4H' does not require 'IntStore'. Values set to NA
+3: In CreateIniStates(FUN_MOD = FUN_MOD, InputsModel = InputsModel,  :
+  'RunModel_GR4H' does not require 'GCemaNeigeLayers' 'GCemaNeigeLayers', 'GthrCemaNeigeLayers' and 'GlocmaxCemaNeigeLayers'. Values set to NA
+Grid-Screening in progress (0% 20% 40% 60% 80% 100%)
+	 Screening completed (81 runs)
+	     Param =  407.483,   -0.404,  170.716,   27.379
+	     Crit. NSE[Q]       = -5.5601
+Steepest-descent local search in progress
+	 Calibration completed (37 iterations, 363 runs)
+	     Param = 8955.293,    0.347,  149.905,   88.336
+	     Crit. NSE[Q]       = 0.8340
+Parametros X1 a X4:
+[1] 8955.2927035    0.3465886  149.9047361   88.3363363
+NSE calibracao: 0.834005 | tempo 14.4 s

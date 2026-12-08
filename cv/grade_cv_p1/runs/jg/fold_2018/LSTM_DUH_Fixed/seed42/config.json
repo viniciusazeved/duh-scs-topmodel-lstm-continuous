@@ -1,0 +1,22 @@
+{
+  "config": {
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 512,
+    "epochs": 150,
+    "patience": 25,
+    "grad_clip": 1.0,
+    "lookback": 240,
+    "horizon": 1
+  },
+  "model_types": [
+    "lstm_duh_base_fixed"
+  ],
+  "timestamp": "20261203_092946",
+  "seed": 42,
+  "data_path": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\jg_dados\\dataset_v2c3\\folds\\fold_2018.h5",
+  "pacote": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\vendor\\ttd_scs_lstm\\__init__.py"
+}

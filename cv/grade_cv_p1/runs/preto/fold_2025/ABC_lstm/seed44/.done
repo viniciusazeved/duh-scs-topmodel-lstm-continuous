@@ -1,0 +1,14 @@
+{
+  "id": "preto/fold_2025/ABC_lstm/seed44",
+  "quando": "2026-12-05T16:31:08-03:00",
+  "segundos": 102.5,
+  "nse": 0.8044447898864746,
+  "gpu": "NVIDIA RTX 3000 Ada Generation Laptop GPU",
+  "epochs_trained": 54,
+  "model_type": "lstm",
+  "seed": 44,
+  "lookback": 240,
+  "data_path": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\preto_dados\\dataset_v2c\\folds\\fold_2025.h5",
+  "fold_sha256": "5008f6b85024f4e5fcff5db8124328b0a974e5d5ef1d5e22e859e852bb1fc762",
+  "saida": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\runs\\preto\\fold_2025\\ABC_lstm\\seed44"
+}

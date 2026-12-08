@@ -1,0 +1,19 @@
+{
+ "nome": "teste_t0b",
+ "paralelo": 1,
+ "vram_padrao_mb": 4000,
+ "rodadas": [
+  {
+   "id": "t0b/LSTM/seed42",
+   "camada": "T0b",
+   "bacia": "p1",
+   "fold": 0,
+   "config": "LSTM",
+   "model_type": "lstm",
+   "seed": 42,
+   "lookback": 240,
+   "data_path": "D:\\TTD_SCS_LSTM\\ablacao_skill\\data\\dataset_58585000_telem.h5",
+   "saida": "runs_teste/t0b/LSTM/seed42"
+  }
+ ]
+}

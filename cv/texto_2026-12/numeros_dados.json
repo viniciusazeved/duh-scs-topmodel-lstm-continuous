@@ -1,0 +1,1520 @@
+{
+ "gerado_em": "2026-12-02T19:46:20-03:00",
+ "script": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\texto_2026-12\\scripts\\descritivos_dados.py",
+ "fontes": {
+  "h5_P1_submetido": {
+   "arquivo": "D:\\TTD_SCS_LSTM\\ablacao_skill\\data\\dataset_58585000_telem.h5",
+   "sha256": "e0024964f97a33a307dc9d051d9205bf6fccb7a42527f49eb03813648dec39bb"
+  },
+  "h5_preto_v2c": {
+   "arquivo": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\preto_dados\\dataset_v2c\\dataset_58585000_v2.h5",
+   "sha256": "af02fa7d1b40305c11d3d2c09a92e561a4763e477ef60b1db57482a2c160ded5"
+  },
+  "h5_jg_v2c3": {
+   "arquivo": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\jg_dados\\dataset_v2c3\\dataset_62776800_v2.h5",
+   "sha256": "916bca0ae0525e75315f6588aa38c53ddfe6595fbb1a5274319a6c39b50defb7"
+  },
+  "folds_preto": {
+   "arquivo": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\preto_dados\\dataset_v2c\\folds\\folds.json",
+   "sha256": "698b4f70d2dd7017a4fb2a506a3ed4d9c1d2c0333a89c1a8ca06a0c4b3b5faa5"
+  },
+  "folds_jg": {
+   "arquivo": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\jg_dados\\dataset_v2c3\\folds\\folds.json",
+   "sha256": "b12d52ad7c7eed0c6aceb17bc2e6e15dde2a7bdfd24e70e28878f7d2059d357a"
+  }
+ },
+ "nota": "Na JG, as horas da mascara de pulsos de manobra (pulse_mask) ficam fora de todas as estatisticas de vazao; no Preto a mascara e vazia em 2021 a 2025. Chuva e ETP usam todas as horas.",
+ "reproducao_P1_submetido": {
+  "anos_de_estudo": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "grade_horaria_continua": true,
+  "grade_inicio_utc": "2021-01-01 00:00:00+00:00",
+  "grade_fim_utc": "2025-12-31 00:00:00+00:00",
+  "estaticos": {
+   "area_total_km2_atributo": {
+    "valor": 3117.131901958919,
+    "origem": "dataset_58585000_telem.h5 (P1): atributo area_total_km2"
+   },
+   "area_soma_unidades_km2": {
+    "valor": 3117.13,
+    "origem": "dataset_58585000_telem.h5 (P1): soma de ottobacia/area_km2"
+   },
+   "n_unidades": {
+    "valor": 245,
+    "origem": "dataset_58585000_telem.h5 (P1): comprimento de ottobacia/area_km2"
+   },
+   "area_media_unidade_km2": {
+    "valor": 12.72,
+    "origem": "dataset_58585000_telem.h5 (P1): soma/n de ottobacia/area_km2"
+   },
+   "area_unidade_min_max_km2": {
+    "valor": [
+     0.0,
+     87.68
+    ],
+    "origem": "dataset_58585000_telem.h5 (P1): ottobacia/area_km2"
+   },
+   "cn_medio_ponderado": {
+    "valor": 62.95,
+    "origem": "dataset_58585000_telem.h5 (P1): ottobacia/cn_2022 ponderado pela area"
+   },
+   "S_do_cn_medio_mm": {
+    "valor": 149.5,
+    "origem": "25400/CN medio - 254"
+   },
+   "tc_medio_ponderado_h": {
+    "valor": 9.55,
+    "origem": "dataset_58585000_telem.h5 (P1): ottobacia/tc_base_h ponderado pela area"
+   },
+   "tc_min_max_h": {
+    "valor": [
+     0.93,
+     22.9
+    ],
+    "origem": "dataset_58585000_telem.h5 (P1): ottobacia/tc_base_h"
+   }
+  },
+  "vazao": {
+   "horas_calendario": {
+    "valor": 43824,
+    "origem": "horas dos anos civis de estudo"
+   },
+   "horas_com_vazao": {
+    "valor": 40331,
+    "origem": "dataset_58585000_telem.h5 (P1): streamflow finita nos anos de estudo"
+   },
+   "horas_pulso_com_vazao": {
+    "valor": 0,
+    "origem": "dataset_58585000_telem.h5 (P1): pulse_mask = 1 com vazao finita"
+   },
+   "eventos_de_pulso": {
+    "valor": 0,
+    "origem": "dataset_58585000_telem.h5 (P1): blocos contiguos de pulse_mask = 1 nos anos de estudo"
+   },
+   "horas_usadas": {
+    "valor": 40331,
+    "origem": "vazao finita e fora da mascara de pulsos"
+   },
+   "disponibilidade_global": {
+    "valor": 0.92,
+    "origem": "horas com vazao / horas do calendario"
+   },
+   "disponibilidade_media_anual": {
+    "valor": 0.92,
+    "origem": "media das coberturas anuais"
+   },
+   "media_m3s": {
+    "valor": 66.55,
+    "origem": "media das horas usadas"
+   },
+   "mediana_m3s": {
+    "valor": 48.82,
+    "origem": "mediana das horas usadas"
+   },
+   "q95_m3s": {
+    "valor": 22.89,
+    "origem": "percentil 5 das horas usadas (vazao excedida em 95% do tempo)"
+   },
+   "q90_m3s": {
+    "valor": 26.07,
+    "origem": "percentil 10 das horas usadas"
+   },
+   "especifica_L_s_km2": {
+    "valor": 21.4,
+    "origem": "media / soma das areas x 1000"
+   },
+   "maxima_m3s": {
+    "valor": 440.1,
+    "origem": "maior vazao horaria usada"
+   },
+   "por_ano": {
+    "2021": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8068,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.921,
+     "q_media_m3s": 65.48,
+     "q95_m3s": 22.3,
+     "q_media_jul_out_m3s": 35.19
+    },
+    "2022": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8432,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.963,
+     "q_media_m3s": 81.12,
+     "q95_m3s": 29.66,
+     "q_media_jul_out_m3s": 35.48
+    },
+    "2023": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 6694,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.764,
+     "q_media_m3s": 66.86,
+     "q95_m3s": 31.56,
+     "q_media_jul_out_m3s": 39.94
+    },
+    "2024": {
+     "horas_calendario": 8784,
+     "horas_na_grade": 8784,
+     "horas_com_vazao": 8752,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.996,
+     "q_media_m3s": 65.28,
+     "q95_m3s": 19.49,
+     "q_media_jul_out_m3s": 28.63
+    },
+    "2025": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8737,
+     "horas_com_vazao": 8385,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.957,
+     "q_media_m3s": 54.02,
+     "q95_m3s": 22.45,
+     "q_media_jul_out_m3s": 29.52
+    }
+   },
+   "q7_minima_anual_m3s": {
+    "valor": {
+     "2021": 20.6,
+     "2022": 27.79,
+     "2023": 28.8,
+     "2024": 18.24,
+     "2025": 21.02
+    },
+    "origem": "minimo anual da media movel de 7 dias das medias diarias (dias com >= 20 h usadas)"
+   },
+   "tempo_de_resposta_maior_cheia": {
+    "valor": {
+     "pico_m3s": 440.1000061035156,
+     "pico_utc": "2021-11-02 20:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2021-11-02 17:00:00+00:00",
+     "chuva_pico_mm_h": 14.88864669344895,
+     "chuva_pico_utc": "2021-11-01 13:00:00+00:00",
+     "pulso_inicio_utc": "2021-10-31 17:00:00+00:00",
+     "pulso_fim_utc": "2021-11-01 19:00:00+00:00",
+     "pulso_total_mm": 128.96782803459104,
+     "q_no_inicio_m3s": 61.099998474121094,
+     "q_no_pico_de_chuva_m3s": 131.3249969482422,
+     "h_dobra_desde_inicio": 20,
+     "h_dobra_desde_pico_de_chuva": 8,
+     "h_pico_desde_inicio": 51,
+     "h_pico_desde_pico_de_chuva": 31,
+     "h_pico_desde_centroide": 37.0,
+     "parametros": {
+      "janela_h": 72,
+      "limiar_mm_h": 0.1,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): limiar de chuva 0,1 mm/h"
+   },
+   "tempo_de_resposta_maior_cheia_lim05": {
+    "valor": {
+     "pico_m3s": 440.1000061035156,
+     "pico_utc": "2021-11-02 20:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2021-11-02 17:00:00+00:00",
+     "chuva_pico_mm_h": 14.88864669344895,
+     "chuva_pico_utc": "2021-11-01 13:00:00+00:00",
+     "pulso_inicio_utc": "2021-10-31 18:00:00+00:00",
+     "pulso_fim_utc": "2021-11-01 17:00:00+00:00",
+     "pulso_total_mm": 127.9994120495167,
+     "q_no_inicio_m3s": 61.099998474121094,
+     "q_no_pico_de_chuva_m3s": 131.3249969482422,
+     "h_dobra_desde_inicio": 19,
+     "h_dobra_desde_pico_de_chuva": 8,
+     "h_pico_desde_inicio": 50,
+     "h_pico_desde_pico_de_chuva": 31,
+     "h_pico_desde_centroide": 37.0,
+     "parametros": {
+      "janela_h": 72,
+      "limiar_mm_h": 0.5,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): limiar de chuva 0,5 mm/h"
+   },
+   "tempo_de_resposta_maior_cheia_janela240": {
+    "valor": {
+     "pico_m3s": 440.1000061035156,
+     "pico_utc": "2021-11-02 20:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2021-11-02 17:00:00+00:00",
+     "chuva_pico_mm_h": 14.88864669344895,
+     "chuva_pico_utc": "2021-11-01 13:00:00+00:00",
+     "pulso_inicio_utc": "2021-10-31 17:00:00+00:00",
+     "pulso_fim_utc": "2021-11-01 19:00:00+00:00",
+     "pulso_total_mm": 128.96782803459104,
+     "q_no_inicio_m3s": 61.099998474121094,
+     "q_no_pico_de_chuva_m3s": 131.3249969482422,
+     "h_dobra_desde_inicio": 20,
+     "h_dobra_desde_pico_de_chuva": 8,
+     "h_pico_desde_inicio": 51,
+     "h_pico_desde_pico_de_chuva": 31,
+     "h_pico_desde_centroide": 37.0,
+     "parametros": {
+      "janela_h": 240,
+      "limiar_mm_h": 0.1,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): janela de 240 h antes do pico"
+   },
+   "defasagem_correlacao_h": {
+    "valor": {
+     "lag_h": 29,
+     "r": 0.254
+    },
+    "origem": "lag de maior correlacao entre chuva da bacia (t) e vazao (t + lag), horas usadas, 0 a 240 h"
+   },
+   "richards_baker_diario": {
+    "valor": 0.155,
+    "origem": "indice de Richards-Baker nas medias diarias (dia local UTC-3, dias com >= 20 h usadas; pares de dias consecutivos)"
+   }
+  },
+  "chuva": {
+   "totais_anuais": {
+    "valor": {
+     "2021": {
+      "total_mm": 1782.7,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.866
+     },
+     "2022": {
+      "total_mm": 1628.2,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.83
+     },
+     "2023": {
+      "total_mm": 1394.9,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.825
+     },
+     "2024": {
+      "total_mm": 1827.4,
+      "horas": 8784,
+      "horas_com_chuva_finita": 8784,
+      "completo": true,
+      "frac_out_mar": 0.649
+     },
+     "2025": {
+      "total_mm": 994.8,
+      "horas": 8737,
+      "horas_com_chuva_finita": 8737,
+      "completo": false,
+      "frac_out_mar": 0.733
+     }
+    },
+    "origem": "dataset_58585000_telem.h5 (P1): soma anual (UTC) da chuva da bacia ponderada pela area"
+   },
+   "media_anual_mm": {
+    "valor": 1525.6,
+    "origem": "media dos totais dos anos de estudo"
+   },
+   "min_mm_ano": {
+    "valor": [
+     994.8,
+     2025
+    ],
+    "origem": "menor total anual dos anos de estudo"
+   },
+   "max_mm_ano": {
+    "valor": [
+     1827.4,
+     2024
+    ],
+    "origem": "maior total anual dos anos de estudo"
+   },
+   "frac_out_mar_agregada": {
+    "valor": 0.781,
+    "origem": "soma out-mar / soma dos totais, anos de estudo"
+   },
+   "max_horaria_bacia_mm_h": {
+    "valor": 25.2,
+    "origem": "maior chuva horaria da bacia (ponderada) nos anos de estudo"
+   },
+   "max_horaria_unidade_mm_h": {
+    "valor": 211.0,
+    "origem": "maior chuva horaria de uma unidade nos anos de estudo"
+   }
+  },
+  "etp": {
+   "media_mm_dia": {
+    "valor": 3.61,
+    "origem": "dataset_58585000_telem.h5 (P1): pet ponderada pela area, media das horas dos anos de estudo x 24"
+   },
+   "media_horaria_bruta": 0.1503
+  },
+  "texto_submetido": {
+   "disponibilidade": "approximately 92%",
+   "media": 66.6,
+   "especifica": 21.4,
+   "mediana": 48.8,
+   "q95": 22.9,
+   "pico": "440.1 em 2 Nov 2021",
+   "resposta": "more than doubling within approximately eight hours",
+   "chuva": "approximately 1,500 mm/yr; 995 mm (2025) a 1,827 mm; nearly 80% out-mar",
+   "etp": "approximately 3.6 mm/day",
+   "cn": "63, S = 149 mm",
+   "tc": "9.5 h",
+   "unidades": "245, 12.7 km2"
+  }
+ },
+ "preto": {
+  "anos_de_estudo": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "grade_horaria_continua": true,
+  "grade_inicio_utc": "2020-01-01 00:00:00+00:00",
+  "grade_fim_utc": "2025-12-31 23:00:00+00:00",
+  "estaticos": {
+   "area_total_km2_atributo": {
+    "valor": 3117.1319019589178,
+    "origem": "dataset_58585000_v2.h5: atributo area_total_km2"
+   },
+   "area_soma_unidades_km2": {
+    "valor": 3117.13,
+    "origem": "dataset_58585000_v2.h5: soma de ottobacia/area_km2"
+   },
+   "n_unidades": {
+    "valor": 182,
+    "origem": "dataset_58585000_v2.h5: comprimento de ottobacia/area_km2"
+   },
+   "area_media_unidade_km2": {
+    "valor": 17.13,
+    "origem": "dataset_58585000_v2.h5: soma/n de ottobacia/area_km2"
+   },
+   "area_unidade_min_max_km2": {
+    "valor": [
+     0.01,
+     87.89
+    ],
+    "origem": "dataset_58585000_v2.h5: ottobacia/area_km2"
+   },
+   "cn_medio_ponderado": {
+    "valor": 62.95,
+    "origem": "dataset_58585000_v2.h5: ottobacia/cn_2022 ponderado pela area"
+   },
+   "S_do_cn_medio_mm": {
+    "valor": 149.5,
+    "origem": "25400/CN medio - 254"
+   },
+   "tc_medio_ponderado_h": {
+    "valor": 9.18,
+    "origem": "dataset_58585000_v2.h5: ottobacia/tc_base_h ponderado pela area"
+   },
+   "tc_min_max_h": {
+    "valor": [
+     0.88,
+     21.37
+    ],
+    "origem": "dataset_58585000_v2.h5: ottobacia/tc_base_h"
+   },
+   "twi_medio_ponderado": {
+    "valor": 6.27,
+    "origem": "dataset_58585000_v2.h5: ottobacia/twi_mean ponderado pela area"
+   },
+   "twi_medio_pelo_histograma": {
+    "valor": 6.26,
+    "origem": "dataset_58585000_v2.h5: ottobacia/twi_dist x twi_centers, ponderado pela area (conferencia)"
+   },
+   "twi_centros_min_max": {
+    "valor": [
+     -4.25,
+     24.25
+    ],
+    "origem": "dataset_58585000_v2.h5: ottobacia/twi_centers"
+   }
+  },
+  "vazao": {
+   "horas_calendario": {
+    "valor": 43824,
+    "origem": "horas dos anos civis de estudo"
+   },
+   "horas_com_vazao": {
+    "valor": 40334,
+    "origem": "dataset_58585000_v2.h5: streamflow finita nos anos de estudo"
+   },
+   "horas_pulso_com_vazao": {
+    "valor": 0,
+    "origem": "dataset_58585000_v2.h5: pulse_mask = 1 com vazao finita"
+   },
+   "eventos_de_pulso": {
+    "valor": 0,
+    "origem": "dataset_58585000_v2.h5: blocos contiguos de pulse_mask = 1 nos anos de estudo"
+   },
+   "horas_usadas": {
+    "valor": 40334,
+    "origem": "vazao finita e fora da mascara de pulsos"
+   },
+   "disponibilidade_global": {
+    "valor": 0.92,
+    "origem": "horas com vazao / horas do calendario"
+   },
+   "disponibilidade_media_anual": {
+    "valor": 0.92,
+    "origem": "media das coberturas anuais"
+   },
+   "media_m3s": {
+    "valor": 66.56,
+    "origem": "media das horas usadas"
+   },
+   "mediana_m3s": {
+    "valor": 48.82,
+    "origem": "mediana das horas usadas"
+   },
+   "q95_m3s": {
+    "valor": 22.89,
+    "origem": "percentil 5 das horas usadas (vazao excedida em 95% do tempo)"
+   },
+   "q90_m3s": {
+    "valor": 26.07,
+    "origem": "percentil 10 das horas usadas"
+   },
+   "especifica_L_s_km2": {
+    "valor": 21.4,
+    "origem": "media / soma das areas x 1000"
+   },
+   "maxima_m3s": {
+    "valor": 440.1,
+    "origem": "maior vazao horaria usada"
+   },
+   "por_ano": {
+    "2021": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8068,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.921,
+     "q_media_m3s": 65.47,
+     "q95_m3s": 22.3,
+     "q_media_jul_out_m3s": 35.15
+    },
+    "2022": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8432,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.963,
+     "q_media_m3s": 81.08,
+     "q95_m3s": 29.66,
+     "q_media_jul_out_m3s": 35.49
+    },
+    "2023": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 6694,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.764,
+     "q_media_m3s": 66.98,
+     "q95_m3s": 31.56,
+     "q_media_jul_out_m3s": 39.95
+    },
+    "2024": {
+     "horas_calendario": 8784,
+     "horas_na_grade": 8784,
+     "horas_com_vazao": 8752,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.996,
+     "q_media_m3s": 65.21,
+     "q95_m3s": 19.49,
+     "q_media_jul_out_m3s": 28.63
+    },
+    "2025": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8388,
+     "horas_pulso_com_vazao": 0,
+     "cobertura": 0.958,
+     "q_media_m3s": 54.08,
+     "q95_m3s": 22.45,
+     "q_media_jul_out_m3s": 29.53
+    }
+   },
+   "q7_minima_anual_m3s": {
+    "valor": {
+     "2021": 20.5,
+     "2022": 27.82,
+     "2023": 28.89,
+     "2024": 18.24,
+     "2025": 21.05
+    },
+    "origem": "minimo anual da media movel de 7 dias das medias diarias (dias com >= 20 h usadas)"
+   },
+   "tempo_de_resposta_maior_cheia": {
+    "valor": {
+     "pico_m3s": 440.1000061035156,
+     "pico_utc": "2021-11-02 23:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2021-11-02 20:00:00+00:00",
+     "chuva_pico_mm_h": 6.601956896693774,
+     "chuva_pico_utc": "2021-11-01 14:00:00+00:00",
+     "pulso_inicio_utc": "2021-10-31 17:00:00+00:00",
+     "pulso_fim_utc": "2021-11-01 18:00:00+00:00",
+     "pulso_total_mm": 72.77520421483852,
+     "q_no_inicio_m3s": 63.474998474121094,
+     "q_no_pico_de_chuva_m3s": 110.82499694824219,
+     "h_dobra_desde_inicio": 23,
+     "h_dobra_desde_pico_de_chuva": 7,
+     "h_pico_desde_inicio": 54,
+     "h_pico_desde_pico_de_chuva": 33,
+     "h_pico_desde_centroide": 40.2,
+     "parametros": {
+      "janela_h": 72,
+      "limiar_mm_h": 0.1,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): limiar de chuva 0,1 mm/h"
+   },
+   "tempo_de_resposta_maior_cheia_lim05": {
+    "valor": {
+     "pico_m3s": 440.1000061035156,
+     "pico_utc": "2021-11-02 23:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2021-11-02 20:00:00+00:00",
+     "chuva_pico_mm_h": 6.601956896693774,
+     "chuva_pico_utc": "2021-11-01 14:00:00+00:00",
+     "pulso_inicio_utc": "2021-10-31 18:00:00+00:00",
+     "pulso_fim_utc": "2021-11-01 17:00:00+00:00",
+     "pulso_total_mm": 72.2704814810495,
+     "q_no_inicio_m3s": 63.20000076293945,
+     "q_no_pico_de_chuva_m3s": 110.82499694824219,
+     "h_dobra_desde_inicio": 22,
+     "h_dobra_desde_pico_de_chuva": 7,
+     "h_pico_desde_inicio": 53,
+     "h_pico_desde_pico_de_chuva": 33,
+     "h_pico_desde_centroide": 40.2,
+     "parametros": {
+      "janela_h": 72,
+      "limiar_mm_h": 0.5,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): limiar de chuva 0,5 mm/h"
+   },
+   "tempo_de_resposta_maior_cheia_janela240": {
+    "valor": {
+     "pico_m3s": 440.1000061035156,
+     "pico_utc": "2021-11-02 23:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2021-11-02 20:00:00+00:00",
+     "chuva_pico_mm_h": 6.601956896693774,
+     "chuva_pico_utc": "2021-11-01 14:00:00+00:00",
+     "pulso_inicio_utc": "2021-10-31 17:00:00+00:00",
+     "pulso_fim_utc": "2021-11-01 18:00:00+00:00",
+     "pulso_total_mm": 72.77520421483852,
+     "q_no_inicio_m3s": 63.474998474121094,
+     "q_no_pico_de_chuva_m3s": 110.82499694824219,
+     "h_dobra_desde_inicio": 23,
+     "h_dobra_desde_pico_de_chuva": 7,
+     "h_pico_desde_inicio": 54,
+     "h_pico_desde_pico_de_chuva": 33,
+     "h_pico_desde_centroide": 40.2,
+     "parametros": {
+      "janela_h": 240,
+      "limiar_mm_h": 0.1,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): janela de 240 h antes do pico"
+   },
+   "defasagem_correlacao_h": {
+    "valor": {
+     "lag_h": 34,
+     "r": 0.328
+    },
+    "origem": "lag de maior correlacao entre chuva da bacia (t) e vazao (t + lag), horas usadas, 0 a 240 h"
+   },
+   "richards_baker_diario": {
+    "valor": 0.153,
+    "origem": "indice de Richards-Baker nas medias diarias (dia local UTC-3, dias com >= 20 h usadas; pares de dias consecutivos)"
+   }
+  },
+  "chuva": {
+   "totais_anuais": {
+    "valor": {
+     "2020": {
+      "total_mm": 1937.4,
+      "horas": 8784,
+      "horas_com_chuva_finita": 8784,
+      "completo": true,
+      "frac_out_mar": 0.895
+     },
+     "2021": {
+      "total_mm": 1561.2,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.865
+     },
+     "2022": {
+      "total_mm": 1726.4,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.842
+     },
+     "2023": {
+      "total_mm": 1705.9,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.85
+     },
+     "2024": {
+      "total_mm": 1740.8,
+      "horas": 8784,
+      "horas_com_chuva_finita": 8784,
+      "completo": true,
+      "frac_out_mar": 0.925
+     },
+     "2025": {
+      "total_mm": 1339.7,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8746,
+      "completo": false,
+      "frac_out_mar": 0.748
+     }
+    },
+    "origem": "dataset_58585000_v2.h5: soma anual (UTC) da chuva da bacia ponderada pela area"
+   },
+   "media_anual_mm": {
+    "valor": 1614.8,
+    "origem": "media dos totais dos anos de estudo"
+   },
+   "min_mm_ano": {
+    "valor": [
+     1339.7,
+     2025
+    ],
+    "origem": "menor total anual dos anos de estudo"
+   },
+   "max_mm_ano": {
+    "valor": [
+     1740.8,
+     2024
+    ],
+    "origem": "maior total anual dos anos de estudo"
+   },
+   "frac_out_mar_agregada": {
+    "valor": 0.85,
+    "origem": "soma out-mar / soma dos totais, anos de estudo"
+   },
+   "max_horaria_bacia_mm_h": {
+    "valor": 11.8,
+    "origem": "maior chuva horaria da bacia (ponderada) nos anos de estudo"
+   },
+   "max_horaria_unidade_mm_h": {
+    "valor": 137.6,
+    "origem": "maior chuva horaria de uma unidade nos anos de estudo"
+   },
+   "lead_in_2020_mm": {
+    "total_mm": 1937.4,
+    "horas": 8784,
+    "horas_com_chuva_finita": 8784,
+    "completo": true,
+    "frac_out_mar": 0.895
+   }
+  },
+  "etp": {
+   "media_mm_dia": {
+    "valor": 3.61,
+    "origem": "dataset_58585000_v2.h5: pet ponderada pela area, media das horas dos anos de estudo x 24"
+   },
+   "media_horaria_bruta": 0.1504
+  }
+ },
+ "jg": {
+  "anos_de_estudo": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "grade_horaria_continua": true,
+  "grade_inicio_utc": "2016-01-01 00:00:00+00:00",
+  "grade_fim_utc": "2025-12-31 23:00:00+00:00",
+  "estaticos": {
+   "area_total_km2_atributo": {
+    "valor": 2431.647760089487,
+    "origem": "dataset_62776800_v2.h5: atributo area_total_km2"
+   },
+   "area_soma_unidades_km2": {
+    "valor": 2431.65,
+    "origem": "dataset_62776800_v2.h5: soma de ottobacia/area_km2"
+   },
+   "n_unidades": {
+    "valor": 137,
+    "origem": "dataset_62776800_v2.h5: comprimento de ottobacia/area_km2"
+   },
+   "area_media_unidade_km2": {
+    "valor": 17.75,
+    "origem": "dataset_62776800_v2.h5: soma/n de ottobacia/area_km2"
+   },
+   "area_unidade_min_max_km2": {
+    "valor": [
+     0.0,
+     78.47
+    ],
+    "origem": "dataset_62776800_v2.h5: ottobacia/area_km2"
+   },
+   "cn_medio_ponderado": {
+    "valor": 52.42,
+    "origem": "dataset_62776800_v2.h5: ottobacia/cn_2022 ponderado pela area"
+   },
+   "S_do_cn_medio_mm": {
+    "valor": 230.5,
+    "origem": "25400/CN medio - 254"
+   },
+   "tc_medio_ponderado_h": {
+    "valor": 16.91,
+    "origem": "dataset_62776800_v2.h5: ottobacia/tc_base_h ponderado pela area"
+   },
+   "tc_min_max_h": {
+    "valor": [
+     0.72,
+     84.84
+    ],
+    "origem": "dataset_62776800_v2.h5: ottobacia/tc_base_h"
+   },
+   "twi_medio_ponderado": {
+    "valor": 8.21,
+    "origem": "dataset_62776800_v2.h5: ottobacia/twi_mean ponderado pela area"
+   },
+   "twi_medio_pelo_histograma": {
+    "valor": 8.21,
+    "origem": "dataset_62776800_v2.h5: ottobacia/twi_dist x twi_centers, ponderado pela area (conferencia)"
+   },
+   "twi_centros_min_max": {
+    "valor": [
+     -4.25,
+     24.25
+    ],
+    "origem": "dataset_62776800_v2.h5: ottobacia/twi_centers"
+   }
+  },
+  "vazao": {
+   "horas_calendario": {
+    "valor": 61344,
+    "origem": "horas dos anos civis de estudo"
+   },
+   "horas_com_vazao": {
+    "valor": 58956,
+    "origem": "dataset_62776800_v2.h5: streamflow finita nos anos de estudo"
+   },
+   "horas_pulso_com_vazao": {
+    "valor": 385,
+    "origem": "dataset_62776800_v2.h5: pulse_mask = 1 com vazao finita"
+   },
+   "eventos_de_pulso": {
+    "valor": 93,
+    "origem": "dataset_62776800_v2.h5: blocos contiguos de pulse_mask = 1 nos anos de estudo"
+   },
+   "horas_usadas": {
+    "valor": 58571,
+    "origem": "vazao finita e fora da mascara de pulsos"
+   },
+   "disponibilidade_global": {
+    "valor": 0.961,
+    "origem": "horas com vazao / horas do calendario"
+   },
+   "disponibilidade_media_anual": {
+    "valor": 0.961,
+    "origem": "media das coberturas anuais"
+   },
+   "media_m3s": {
+    "valor": 27.77,
+    "origem": "media das horas usadas"
+   },
+   "mediana_m3s": {
+    "valor": 23.9,
+    "origem": "mediana das horas usadas"
+   },
+   "q95_m3s": {
+    "valor": 14.6,
+    "origem": "percentil 5 das horas usadas (vazao excedida em 95% do tempo)"
+   },
+   "q90_m3s": {
+    "valor": 15.9,
+    "origem": "percentil 10 das horas usadas"
+   },
+   "especifica_L_s_km2": {
+    "valor": 11.4,
+    "origem": "media / soma das areas x 1000"
+   },
+   "maxima_m3s": {
+    "valor": 193.1,
+    "origem": "maior vazao horaria usada"
+   },
+   "por_ano": {
+    "2017": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 7927,
+     "horas_pulso_com_vazao": 3,
+     "cobertura": 0.905,
+     "q_media_m3s": 31.11,
+     "q95_m3s": 17.95,
+     "q_media_jul_out_m3s": 21.46
+    },
+    "2018": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8373,
+     "horas_pulso_com_vazao": 25,
+     "cobertura": 0.956,
+     "q_media_m3s": 28.79,
+     "q95_m3s": 17.95,
+     "q_media_jul_out_m3s": 24.11
+    },
+    "2019": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8436,
+     "horas_pulso_com_vazao": 113,
+     "cobertura": 0.963,
+     "q_media_m3s": 27.1,
+     "q95_m3s": 16.0,
+     "q_media_jul_out_m3s": 19.46
+    },
+    "2020": {
+     "horas_calendario": 8784,
+     "horas_na_grade": 8784,
+     "horas_com_vazao": 8078,
+     "horas_pulso_com_vazao": 74,
+     "cobertura": 0.92,
+     "q_media_m3s": 27.51,
+     "q95_m3s": 12.68,
+     "q_media_jul_out_m3s": 16.14
+    },
+    "2021": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8673,
+     "horas_pulso_com_vazao": 46,
+     "cobertura": 0.99,
+     "q_media_m3s": 20.79,
+     "q95_m3s": 14.18,
+     "q_media_jul_out_m3s": 16.65
+    },
+    "2022": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8739,
+     "horas_pulso_com_vazao": 59,
+     "cobertura": 0.998,
+     "q_media_m3s": 25.67,
+     "q95_m3s": 14.0,
+     "q_media_jul_out_m3s": 16.92
+    },
+    "2023": {
+     "horas_calendario": 8760,
+     "horas_na_grade": 8760,
+     "horas_com_vazao": 8730,
+     "horas_pulso_com_vazao": 65,
+     "cobertura": 0.997,
+     "q_media_m3s": 33.65,
+     "q95_m3s": 19.52,
+     "q_media_jul_out_m3s": 23.26
+    }
+   },
+   "q7_minima_anual_m3s": {
+    "valor": {
+     "2017": 15.9,
+     "2018": 17.45,
+     "2019": 14.96,
+     "2020": 12.15,
+     "2021": 13.9,
+     "2022": 13.58,
+     "2023": 19.17
+    },
+    "origem": "minimo anual da media movel de 7 dias das medias diarias (dias com >= 20 h usadas)"
+   },
+   "tempo_de_resposta_maior_cheia": {
+    "valor": {
+     "pico_m3s": 193.0500030517578,
+     "pico_utc": "2020-03-01 16:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2020-03-01 13:00:00+00:00",
+     "chuva_pico_mm_h": 1.439677295060142,
+     "chuva_pico_utc": "2020-02-28 16:00:00+00:00",
+     "pulso_inicio_utc": "2020-02-28 15:00:00+00:00",
+     "pulso_fim_utc": "2020-02-28 19:00:00+00:00",
+     "pulso_total_mm": 3.9857990714348803,
+     "q_no_inicio_m3s": 79.4749984741211,
+     "q_no_pico_de_chuva_m3s": 79.5,
+     "h_dobra_desde_inicio": 36,
+     "h_dobra_desde_pico_de_chuva": 35,
+     "h_pico_desde_inicio": 49,
+     "h_pico_desde_pico_de_chuva": 48,
+     "h_pico_desde_centroide": 47.2,
+     "parametros": {
+      "janela_h": 72,
+      "limiar_mm_h": 0.1,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): limiar de chuva 0,1 mm/h"
+   },
+   "tempo_de_resposta_maior_cheia_lim05": {
+    "valor": {
+     "pico_m3s": 193.0500030517578,
+     "pico_utc": "2020-03-01 16:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2020-03-01 13:00:00+00:00",
+     "chuva_pico_mm_h": 1.439677295060142,
+     "chuva_pico_utc": "2020-02-28 16:00:00+00:00",
+     "pulso_inicio_utc": "2020-02-28 16:00:00+00:00",
+     "pulso_fim_utc": "2020-02-28 18:00:00+00:00",
+     "pulso_total_mm": 3.4626114454881565,
+     "q_no_inicio_m3s": 79.5,
+     "q_no_pico_de_chuva_m3s": 79.5,
+     "h_dobra_desde_inicio": 35,
+     "h_dobra_desde_pico_de_chuva": 35,
+     "h_pico_desde_inicio": 48,
+     "h_pico_desde_pico_de_chuva": 48,
+     "h_pico_desde_centroide": 47.2,
+     "parametros": {
+      "janela_h": 72,
+      "limiar_mm_h": 0.5,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): limiar de chuva 0,5 mm/h"
+   },
+   "tempo_de_resposta_maior_cheia_janela240": {
+    "valor": {
+     "pico_m3s": 193.0500030517578,
+     "pico_utc": "2020-03-01 16:00:00+00:00",
+     "pico_hora_local_utc_menos_3": "2020-03-01 13:00:00+00:00",
+     "chuva_pico_mm_h": 17.415043184798037,
+     "chuva_pico_utc": "2020-02-26 17:00:00+00:00",
+     "pulso_inicio_utc": "2020-02-25 19:00:00+00:00",
+     "pulso_fim_utc": "2020-02-28 03:00:00+00:00",
+     "pulso_total_mm": 115.14962443722084,
+     "q_no_inicio_m3s": 46.625,
+     "q_no_pico_de_chuva_m3s": 52.17499923706055,
+     "h_dobra_desde_inicio": 91,
+     "h_dobra_desde_pico_de_chuva": 73,
+     "h_pico_desde_inicio": 117,
+     "h_pico_desde_pico_de_chuva": 95,
+     "h_pico_desde_centroide": 91.9,
+     "parametros": {
+      "janela_h": 240,
+      "limiar_mm_h": 0.1,
+      "folga_h": 2
+     }
+    },
+    "origem": "tempo_de_resposta(): janela de 240 h antes do pico"
+   },
+   "defasagem_correlacao_h": {
+    "valor": {
+     "lag_h": 96,
+     "r": 0.24
+    },
+    "origem": "lag de maior correlacao entre chuva da bacia (t) e vazao (t + lag), horas usadas, 0 a 240 h"
+   },
+   "richards_baker_diario": {
+    "valor": 0.072,
+    "origem": "indice de Richards-Baker nas medias diarias (dia local UTC-3, dias com >= 20 h usadas; pares de dias consecutivos)"
+   }
+  },
+  "chuva": {
+   "totais_anuais": {
+    "valor": {
+     "2016": {
+      "total_mm": 1574.8,
+      "horas": 8784,
+      "horas_com_chuva_finita": 8784,
+      "completo": true,
+      "frac_out_mar": 0.791
+     },
+     "2017": {
+      "total_mm": 1393.2,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.741
+     },
+     "2018": {
+      "total_mm": 1221.9,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.842
+     },
+     "2019": {
+      "total_mm": 1324.3,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.773
+     },
+     "2020": {
+      "total_mm": 1412.2,
+      "horas": 8784,
+      "horas_com_chuva_finita": 8784,
+      "completo": true,
+      "frac_out_mar": 0.91
+     },
+     "2021": {
+      "total_mm": 981.4,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.893
+     },
+     "2022": {
+      "total_mm": 1404.9,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.871
+     },
+     "2023": {
+      "total_mm": 1433.6,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8760,
+      "completo": true,
+      "frac_out_mar": 0.769
+     },
+     "2024": {
+      "total_mm": 1295.0,
+      "horas": 8784,
+      "horas_com_chuva_finita": 8784,
+      "completo": true,
+      "frac_out_mar": 0.921
+     },
+     "2025": {
+      "total_mm": 1088.2,
+      "horas": 8760,
+      "horas_com_chuva_finita": 8746,
+      "completo": false,
+      "frac_out_mar": 0.854
+     }
+    },
+    "origem": "dataset_62776800_v2.h5: soma anual (UTC) da chuva da bacia ponderada pela area"
+   },
+   "media_anual_mm": {
+    "valor": 1310.2,
+    "origem": "media dos totais dos anos de estudo"
+   },
+   "min_mm_ano": {
+    "valor": [
+     981.4,
+     2021
+    ],
+    "origem": "menor total anual dos anos de estudo"
+   },
+   "max_mm_ano": {
+    "valor": [
+     1433.6,
+     2023
+    ],
+    "origem": "maior total anual dos anos de estudo"
+   },
+   "frac_out_mar_agregada": {
+    "valor": 0.826,
+    "origem": "soma out-mar / soma dos totais, anos de estudo"
+   },
+   "max_horaria_bacia_mm_h": {
+    "valor": 19.2,
+    "origem": "maior chuva horaria da bacia (ponderada) nos anos de estudo"
+   },
+   "max_horaria_unidade_mm_h": {
+    "valor": 80.7,
+    "origem": "maior chuva horaria de uma unidade nos anos de estudo"
+   }
+  },
+  "etp": {
+   "media_mm_dia": {
+    "valor": 4.05,
+    "origem": "dataset_62776800_v2.h5: pet ponderada pela area, media das horas dos anos de estudo x 24"
+   },
+   "media_horaria_bruta": 0.1685
+  },
+  "atributos_h5": {
+   "defeito_2017": "vazao NaN de 2017-03-13 01:00 a 2017-04-05 15:00 UTC, inclusive (12/03 22:00 a 05/04 12:00 em hora local; 567 h, 424 com leitura)",
+   "convencao_vazao": "utc: media das leituras de 15 min (Vazao_Adotada finita) com carimbo da ANA lido como UTC-3 fixo e convertido para UTC, rotulo no inicio da hora UTC (convencao escrita do P1)",
+   "pulsos": "{split}/pulse_mask (uint8): 1 = hora em evento de pulso de manobra (fator 1,5, J 3 h, margem 1 h; estudo de pulsos de 21/11/2026); sai da perda e das metricas horarias; a vazao nao muda"
+  }
+ },
+ "folds_preto": {
+  "regra": "teste no ano Y (2021 a 2025); validacao no ano Y+1, ciclica (2025 valida em 2021); treino nos 3 anos restantes; cada split com a grade inteira da forcante (2020 a 2025) e a vazao so nos anos do split; sem vao de NaN",
+  "folds": {
+   "2021": {
+    "test": {
+     "anos": [
+      2021
+     ],
+     "horas_com_vazao": 8068,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 65.47
+    },
+    "val": {
+     "anos": [
+      2022
+     ],
+     "horas_com_vazao": 8432,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 81.08
+    },
+    "train": {
+     "anos": [
+      2023,
+      2024,
+      2025
+     ],
+     "horas_com_vazao": 23834,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 61.79
+    }
+   },
+   "2022": {
+    "test": {
+     "anos": [
+      2022
+     ],
+     "horas_com_vazao": 8432,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 81.08
+    },
+    "val": {
+     "anos": [
+      2023
+     ],
+     "horas_com_vazao": 6694,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 66.98
+    },
+    "train": {
+     "anos": [
+      2021,
+      2024,
+      2025
+     ],
+     "horas_com_vazao": 25208,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 61.59
+    }
+   },
+   "2023": {
+    "test": {
+     "anos": [
+      2023
+     ],
+     "horas_com_vazao": 6694,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 66.98
+    },
+    "val": {
+     "anos": [
+      2024
+     ],
+     "horas_com_vazao": 8752,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 65.21
+    },
+    "train": {
+     "anos": [
+      2021,
+      2022,
+      2025
+     ],
+     "horas_com_vazao": 24888,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 66.92
+    }
+   },
+   "2024": {
+    "test": {
+     "anos": [
+      2024
+     ],
+     "horas_com_vazao": 8752,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 65.21
+    },
+    "val": {
+     "anos": [
+      2025
+     ],
+     "horas_com_vazao": 8388,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 54.08
+    },
+    "train": {
+     "anos": [
+      2021,
+      2022,
+      2023
+     ],
+     "horas_com_vazao": 23194,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 71.58
+    }
+   },
+   "2025": {
+    "test": {
+     "anos": [
+      2025
+     ],
+     "horas_com_vazao": 8388,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 54.08
+    },
+    "val": {
+     "anos": [
+      2021
+     ],
+     "horas_com_vazao": 8068,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 65.47
+    },
+    "train": {
+     "anos": [
+      2022,
+      2023,
+      2024
+     ],
+     "horas_com_vazao": 23878,
+     "horas_pulso_com_vazao": 0,
+     "q_media_m3s": 71.31
+    }
+   }
+  }
+ },
+ "folds_jg": {
+  "regra": "teste no ano Y (2017 a 2023); validacao no ano Y+1, ciclica (2023 valida em 2017); treino nos 5 anos restantes; cada split com a grade inteira da forcante (2016 a 2025) e a vazao so nos anos do split; sem vao de NaN",
+  "folds": {
+   "2017": {
+    "test": {
+     "anos": [
+      2017
+     ],
+     "horas_com_vazao": 7927,
+     "horas_pulso_com_vazao": 3,
+     "q_media_m3s": 31.11
+    },
+    "val": {
+     "anos": [
+      2018
+     ],
+     "horas_com_vazao": 8373,
+     "horas_pulso_com_vazao": 25,
+     "q_media_m3s": 28.77
+    },
+    "train": {
+     "anos": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "horas_com_vazao": 42656,
+     "horas_pulso_com_vazao": 357,
+     "q_media_m3s": 26.92
+    }
+   },
+   "2018": {
+    "test": {
+     "anos": [
+      2018
+     ],
+     "horas_com_vazao": 8373,
+     "horas_pulso_com_vazao": 25,
+     "q_media_m3s": 28.77
+    },
+    "val": {
+     "anos": [
+      2019
+     ],
+     "horas_com_vazao": 8436,
+     "horas_pulso_com_vazao": 113,
+     "q_media_m3s": 27.01
+    },
+    "train": {
+     "anos": [
+      2017,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "horas_com_vazao": 42147,
+     "horas_pulso_com_vazao": 247,
+     "q_media_m3s": 27.69
+    }
+   },
+   "2019": {
+    "test": {
+     "anos": [
+      2019
+     ],
+     "horas_com_vazao": 8436,
+     "horas_pulso_com_vazao": 113,
+     "q_media_m3s": 27.01
+    },
+    "val": {
+     "anos": [
+      2020
+     ],
+     "horas_com_vazao": 8078,
+     "horas_pulso_com_vazao": 74,
+     "q_media_m3s": 27.53
+    },
+    "train": {
+     "anos": [
+      2017,
+      2018,
+      2021,
+      2022,
+      2023
+     ],
+     "horas_com_vazao": 42442,
+     "horas_pulso_com_vazao": 198,
+     "q_media_m3s": 27.94
+    }
+   },
+   "2020": {
+    "test": {
+     "anos": [
+      2020
+     ],
+     "horas_com_vazao": 8078,
+     "horas_pulso_com_vazao": 74,
+     "q_media_m3s": 27.53
+    },
+    "val": {
+     "anos": [
+      2021
+     ],
+     "horas_com_vazao": 8673,
+     "horas_pulso_com_vazao": 46,
+     "q_media_m3s": 20.81
+    },
+    "train": {
+     "anos": [
+      2017,
+      2018,
+      2019,
+      2022,
+      2023
+     ],
+     "horas_com_vazao": 42205,
+     "horas_pulso_com_vazao": 265,
+     "q_media_m3s": 29.22
+    }
+   },
+   "2021": {
+    "test": {
+     "anos": [
+      2021
+     ],
+     "horas_com_vazao": 8673,
+     "horas_pulso_com_vazao": 46,
+     "q_media_m3s": 20.81
+    },
+    "val": {
+     "anos": [
+      2022
+     ],
+     "horas_com_vazao": 8739,
+     "horas_pulso_com_vazao": 59,
+     "q_media_m3s": 25.66
+    },
+    "train": {
+     "anos": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2023
+     ],
+     "horas_com_vazao": 41544,
+     "horas_pulso_com_vazao": 280,
+     "q_media_m3s": 29.63
+    }
+   },
+   "2022": {
+    "test": {
+     "anos": [
+      2022
+     ],
+     "horas_com_vazao": 8739,
+     "horas_pulso_com_vazao": 59,
+     "q_media_m3s": 25.66
+    },
+    "val": {
+     "anos": [
+      2023
+     ],
+     "horas_com_vazao": 8730,
+     "horas_pulso_com_vazao": 65,
+     "q_media_m3s": 33.61
+    },
+    "train": {
+     "anos": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+     ],
+     "horas_com_vazao": 41487,
+     "horas_pulso_com_vazao": 261,
+     "q_media_m3s": 26.95
+    }
+   },
+   "2023": {
+    "test": {
+     "anos": [
+      2023
+     ],
+     "horas_com_vazao": 8730,
+     "horas_pulso_com_vazao": 65,
+     "q_media_m3s": 33.61
+    },
+    "val": {
+     "anos": [
+      2017
+     ],
+     "horas_com_vazao": 7927,
+     "horas_pulso_com_vazao": 3,
+     "q_media_m3s": 31.11
+    },
+    "train": {
+     "anos": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+     ],
+     "horas_com_vazao": 42299,
+     "horas_pulso_com_vazao": 317,
+     "q_media_m3s": 25.91
+    }
+   }
+  }
+ }
+}

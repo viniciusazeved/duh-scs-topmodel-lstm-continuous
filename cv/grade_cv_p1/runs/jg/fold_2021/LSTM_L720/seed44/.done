@@ -1,0 +1,14 @@
+{
+  "id": "jg/fold_2021/LSTM_L720/seed44",
+  "quando": "2026-12-06T10:41:55-03:00",
+  "segundos": 771.8,
+  "nse": 0.38134312629699707,
+  "gpu": "NVIDIA RTX 2000 Ada Generation",
+  "epochs_trained": 47,
+  "model_type": "lstm",
+  "seed": 44,
+  "lookback": 720,
+  "data_path": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\jg_dados\\dataset_v2c3\\folds\\fold_2021.h5",
+  "fold_sha256": "9bbc8cd4807c01a1b54b762fded2aaa24250678ce8e43611ac32b8a4954154ca",
+  "saida": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\runs\\jg\\fold_2021\\LSTM_L720\\seed44"
+}

@@ -1,0 +1,282 @@
+{
+ "gerado_em": "2026-12-02T19:51:18-03:00",
+ "script": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\texto_2026-12\\scripts\\conta_parametros.py",
+ "preto": {
+  "n_unidades": 182,
+  "LSTM_Lumped_CalOnly": {
+   "total": 54913,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_Lumped_RainOnly": {
+   "total": 54657,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_Lumped": {
+   "total": 55169,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM": {
+   "total": 101505,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_PET": {
+   "total": 101761,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_PETdist": {
+   "total": 148097,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_DUH": {
+   "total": 101764,
+   "fisicos_e_outros": 3,
+   "nomes_fisicos": [
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Fixed": {
+   "total": 101761,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_DUH_SCS": {
+   "total": 102021,
+   "fisicos_e_outros": 4,
+   "nomes_fisicos": [
+    "scs._lambda_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_SCS_PeOnly": {
+   "total": 101765,
+   "fisicos_e_outros": 4,
+   "nomes_fisicos": [
+    "scs._lambda_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel": {
+   "total": 102023,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel_PeOnly": {
+   "total": 101767,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel_PeDist": {
+   "total": 148359,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel_Baseflow": {
+   "total": 102535,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "Phys_DUH_SCS": {
+   "total": 5,
+   "fisicos_e_outros": 5,
+   "nomes_fisicos": [
+    "log_baseflow",
+    "scs._lambda_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "Phys_DUH_Topmodel": {
+   "total": 7,
+   "fisicos_e_outros": 7,
+   "nomes_fisicos": [
+    "log_baseflow",
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  }
+ },
+ "jg": {
+  "n_unidades": 137,
+  "LSTM_Lumped_CalOnly": {
+   "total": 54913,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_Lumped_RainOnly": {
+   "total": 54657,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_Lumped": {
+   "total": 55169,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM": {
+   "total": 89985,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_PET": {
+   "total": 90241,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_PETdist": {
+   "total": 125057,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_DUH": {
+   "total": 90244,
+   "fisicos_e_outros": 3,
+   "nomes_fisicos": [
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Fixed": {
+   "total": 90241,
+   "fisicos_e_outros": 0,
+   "nomes_fisicos": []
+  },
+  "LSTM_DUH_SCS": {
+   "total": 90501,
+   "fisicos_e_outros": 4,
+   "nomes_fisicos": [
+    "scs._lambda_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_SCS_PeOnly": {
+   "total": 90245,
+   "fisicos_e_outros": 4,
+   "nomes_fisicos": [
+    "scs._lambda_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel": {
+   "total": 90503,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel_PeOnly": {
+   "total": 90247,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel_PeDist": {
+   "total": 125319,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "LSTM_DUH_Topmodel_Baseflow": {
+   "total": 91015,
+   "fisicos_e_outros": 6,
+   "nomes_fisicos": [
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "Phys_DUH_SCS": {
+   "total": 5,
+   "fisicos_e_outros": 5,
+   "nomes_fisicos": [
+    "log_baseflow",
+    "scs._lambda_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  },
+  "Phys_DUH_Topmodel": {
+   "total": 7,
+   "fisicos_e_outros": 7,
+   "nomes_fisicos": [
+    "log_baseflow",
+    "topmodel.m_logit",
+    "topmodel.T_0_logit",
+    "topmodel.sigmoid_temp_logit",
+    "duh._log_tc_scale",
+    "duh._log_sigma",
+    "duh._log_shape"
+   ]
+  }
+ }
+}

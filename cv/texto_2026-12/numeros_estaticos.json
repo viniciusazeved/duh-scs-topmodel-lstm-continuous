@@ -1,0 +1,126 @@
+{
+ "gerado_em": "2026-12-02T20:45:19-03:00",
+ "script": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\texto_2026-12\\scripts\\estaticos_jg.py",
+ "jg": {
+  "elevacao_m": {
+   "min": 427.2,
+   "p01": 483.3,
+   "mediana": 690.1,
+   "p99": 929.0,
+   "max": 1023.2,
+   "celulas": 2699463,
+   "origem": "62776800_dem_cabrah.tif (ANADEM v1, CABra-H) recortado por poligono_62776800_anadem.gpkg"
+  },
+  "mapbiomas_c9_2022_pct": {
+   "20 cana": 35.44,
+   "3 formacao florestal": 16.16,
+   "21 mosaico de usos": 15.32,
+   "9 silvicultura": 6.23,
+   "24 area urbanizada": 6.07,
+   "15 pastagem": 5.89,
+   "47 citrus": 4.57,
+   "39 soja": 3.07,
+   "4 formacao savanica": 2.65,
+   "11 campo alagado": 2.22,
+   "12 formacao campestre": 0.85,
+   "33 rio, lago": 0.46,
+   "41 outras lavouras temporarias": 0.41,
+   "48 outras lavouras perenes": 0.32,
+   "25 outras nao vegetadas": 0.26,
+   "46 cafe": 0.09
+  },
+  "mapbiomas_c9_2022_grupos_pct": {
+   "floresta e savana (3, 4, 12, 11)": 21.87,
+   "pastagem (15)": 5.89,
+   "cana (20)": 35.44,
+   "silvicultura (9)": 6.23,
+   "citrus e outras perenes (47, 48, 46)": 4.98,
+   "lavouras temporarias (39, 41, 40, 62)": 3.48,
+   "mosaico (21)": 15.32,
+   "urbano (24)": 6.07,
+   "agua (33, 31)": 0.46
+  },
+  "origem_lulc": "lulc_mapbiomas_c9_2022_62776800.tif recortado pelo poligono (EPSG:31983); celulas validas 2702563"
+ },
+ "preto_g510": {
+  "elevacao_na_bacia": {
+   "min": 385.5,
+   "p0_1": 394.9200134277344,
+   "p1": 420.760009765625,
+   "p5": 469.7200012207031,
+   "mediana": 704.5,
+   "max": 2599.550048828125,
+   "n_celulas": 3408268
+  },
+  "dem_janela_7x7_estacao": {
+   "min": 0.0,
+   "centro": 395.1400146484375,
+   "max": 444.7799987792969
+  },
+  "lulc_classes_na_bacia_pct": {
+   "15": {
+    "nome": "pastagem",
+    "pct": 44.648
+   },
+   "3": {
+    "nome": "formação florestal",
+    "pct": 38.448
+   },
+   "21": {
+    "nome": "mosaico de usos",
+    "pct": 15.136
+   },
+   "46": {
+    "nome": "café",
+    "pct": 0.458
+   },
+   "24": {
+    "nome": "área urbanizada",
+    "pct": 0.435
+   },
+   "29": {
+    "nome": "afloramento rochoso",
+    "pct": 0.3
+   },
+   "9": {
+    "nome": "silvicultura",
+    "pct": 0.252
+   },
+   "33": {
+    "nome": "rio, lago e oceano",
+    "pct": 0.187
+   },
+   "41": {
+    "nome": "outras lavouras temporárias",
+    "pct": 0.103
+   },
+   "48": {
+    "nome": "outras lavouras perenes",
+    "pct": 0.015
+   },
+   "25": {
+    "nome": "outras áreas não vegetadas",
+    "pct": 0.015
+   },
+   "23": {
+    "nome": "?",
+    "pct": 0.001
+   },
+   "30": {
+    "nome": "mineração",
+    "pct": 0.001
+   },
+   "39": {
+    "nome": "soja",
+    "pct": 0.0
+   }
+  },
+  "lulc_agregados_pct": {
+   "pastagem_15": 44.648,
+   "mosaico_de_usos_21": 15.136,
+   "pastagem_mais_mosaico": 59.784,
+   "agropecuaria_15_21_39_41_46_47_48_9": 60.612,
+   "formacao_florestal_3": 38.448
+  }
+ }
+}

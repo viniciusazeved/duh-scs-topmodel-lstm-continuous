@@ -1,0 +1,14 @@
+{
+  "id": "preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed43",
+  "quando": "2026-12-03T21:30:38-03:00",
+  "segundos": 3810.9,
+  "nse": 0.754806399345398,
+  "gpu": "NVIDIA RTX 3000 Ada Generation Laptop GPU",
+  "epochs_trained": 66,
+  "model_type": "lstm_duh_base_topmodel_pedist",
+  "seed": 43,
+  "lookback": 240,
+  "data_path": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\preto_dados\\dataset_v2c\\folds\\fold_2025.h5",
+  "fold_sha256": "5008f6b85024f4e5fcff5db8124328b0a974e5d5ef1d5e22e859e852bb1fc762",
+  "saida": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\runs\\preto\\fold_2025\\LSTM_DUH_Topmodel_PeDist\\seed43"
+}

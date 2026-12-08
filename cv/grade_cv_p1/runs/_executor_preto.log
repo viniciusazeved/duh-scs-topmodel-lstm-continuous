@@ -1,0 +1,708 @@
+[2026-12-02T20:29:55-03:00] início: lista D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\listas\preto.json, python D:\TTD_SCS_LSTM\.venv\Scripts\python.exe, CUDA_VISIBLE_DEVICES=0, orçamento de VRAM 7400.0 MB, placa rtx3000
+[2026-12-02T20:29:56-03:00] início preto/fold_2021/LSTM/seed42 (pid 27488; tentativa 1; estimativa 2742 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-02T20:31:26-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed42 (pid 14160; tentativa 1; estimativa 3581 MB, em uso 2742 MB, livre 5244.0 MB)
+[2026-12-02T20:33:43-03:00] OK preto/fold_2021/LSTM/seed42 em 3.8 min, NSE 0.6157976388931274, épocas 55
+[2026-12-02T20:33:43-03:00] início preto/fold_2021/LSTM_PETdist/seed42 (pid 29892; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-02T20:39:00-03:00] OK preto/fold_2021/LSTM_PETdist/seed42 em 5.3 min, NSE 0.7044298052787781, épocas 40
+[2026-12-02T20:39:00-03:00] início preto/fold_2021/LSTM_PET/seed42 (pid 4832; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-02T20:44:13-03:00] OK preto/fold_2021/LSTM_PET/seed42 em 5.2 min, NSE 0.6328505277633667, épocas 49
+[2026-12-02T20:44:14-03:00] início preto/fold_2021/LSTM_DUH_Topmodel/seed42 (pid 4188; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-02T21:33:12-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed42 em 61.8 min, NSE 0.6804871559143066, épocas 39
+[2026-12-02T21:33:13-03:00] início preto/fold_2021/LSTM_DUH_SCS/seed42 (pid 37344; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-02T21:46:19-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel/seed42 em 62.1 min, NSE 0.6246620416641235, épocas 41
+[2026-12-02T21:46:19-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed42 (pid 38176; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4660.0 MB)
+[2026-12-02T22:07:36-03:00] OK preto/fold_2021/LSTM_DUH_SCS/seed42 em 34.4 min, NSE 0.5715211629867554, épocas 51
+[2026-12-02T22:07:36-03:00] início preto/fold_2021/LSTM_Lumped_CalOnly/seed42 (pid 36312; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-02T22:12:38-03:00] OK preto/fold_2021/LSTM_Lumped_CalOnly/seed42 em 5.0 min, NSE 0.23643100261688232, épocas 65
+[2026-12-02T22:12:39-03:00] início preto/fold_2021/LSTM_Lumped_RainOnly/seed42 (pid 10432; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-02T22:15:55-03:00] OK preto/fold_2021/LSTM_Lumped_RainOnly/seed42 em 3.3 min, NSE 0.6217936277389526, épocas 41
+[2026-12-02T22:15:55-03:00] início preto/fold_2021/LSTM_Lumped/seed42 (pid 29220; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-02T22:22:13-03:00] OK preto/fold_2021/LSTM_Lumped/seed42 em 6.3 min, NSE 0.619240403175354, épocas 78
+[2026-12-02T22:22:13-03:00] início preto/fold_2021/LSTM_DUH/seed42 (pid 37540; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-02T22:44:14-03:00] OK preto/fold_2021/LSTM_DUH/seed42 em 22.0 min, NSE 0.647606611251831, épocas 68
+[2026-12-02T22:52:26-03:00] início preto/fold_2021/LSTM_DUH_SCS_PeOnly/seed42 (pid 33100; tentativa 1; estimativa 3380 MB, em uso 4002 MB, livre 6220.0 MB)
+[2026-12-02T22:52:31-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed42 em 66.2 min, NSE 0.655148983001709, épocas 48
+[2026-12-02T22:53:56-03:00] início preto/fold_2021/LSTM_DUH_Fixed/seed42 (pid 15144; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-02T23:03:16-03:00] OK preto/fold_2021/LSTM_DUH_Fixed/seed42 em 9.3 min, NSE 0.6263899803161621, épocas 69
+[2026-12-02T23:03:16-03:00] início preto/fold_2022/LSTM/seed42 (pid 25860; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-02T23:06:38-03:00] OK preto/fold_2022/LSTM/seed42 em 3.4 min, NSE 0.7334200739860535, épocas 36
+[2026-12-02T23:06:38-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed42 (pid 22260; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-02T23:33:07-03:00] OK preto/fold_2021/LSTM_DUH_SCS_PeOnly/seed42 em 40.7 min, NSE 0.6925034523010254, épocas 61
+[2026-12-02T23:33:07-03:00] início preto/fold_2022/LSTM_PETdist/seed42 (pid 33916; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-02T23:38:55-03:00] OK preto/fold_2022/LSTM_PETdist/seed42 em 5.8 min, NSE 0.6795471906661987, épocas 44
+[2026-12-02T23:38:56-03:00] início preto/fold_2022/LSTM_PET/seed42 (pid 39344; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-02T23:43:03-03:00] OK preto/fold_2022/LSTM_PET/seed42 em 4.1 min, NSE 0.7922664284706116, épocas 38
+[2026-12-02T23:43:03-03:00] início preto/fold_2022/LSTM_DUH_Topmodel/seed42 (pid 35316; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T00:04:45-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed42 em 58.1 min, NSE 0.7868547439575195, épocas 41
+[2026-12-03T00:04:45-03:00] início preto/fold_2022/LSTM_DUH_SCS/seed42 (pid 38936; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T00:32:46-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel/seed42 em 49.7 min, NSE 0.7587632536888123, épocas 36
+[2026-12-03T00:32:46-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_PeDist/seed42 (pid 33000; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4658.0 MB)
+[2026-12-03T00:42:46-03:00] OK preto/fold_2022/LSTM_DUH_SCS/seed42 em 38.0 min, NSE 0.8329434394836426, épocas 56
+[2026-12-03T00:42:46-03:00] início preto/fold_2022/LSTM_Lumped_CalOnly/seed42 (pid 8144; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T00:45:38-03:00] OK preto/fold_2022/LSTM_Lumped_CalOnly/seed42 em 2.9 min, NSE 0.2721096873283386, épocas 34
+[2026-12-03T00:45:38-03:00] início preto/fold_2022/LSTM_Lumped_RainOnly/seed42 (pid 37432; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T00:50:30-03:00] OK preto/fold_2022/LSTM_Lumped_RainOnly/seed42 em 4.9 min, NSE 0.6913102269172668, épocas 62
+[2026-12-03T00:50:30-03:00] início preto/fold_2022/LSTM_Lumped/seed42 (pid 30060; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T00:54:07-03:00] OK preto/fold_2022/LSTM_Lumped/seed42 em 3.6 min, NSE 0.7999690771102905, épocas 42
+[2026-12-03T00:54:07-03:00] início preto/fold_2022/LSTM_DUH/seed42 (pid 620; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T01:06:09-03:00] OK preto/fold_2022/LSTM_DUH/seed42 em 12.0 min, NSE 0.7677593231201172, épocas 35
+[2026-12-03T01:47:44-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_PeDist/seed42 em 75.0 min, NSE 0.8046647310256958, épocas 66
+[2026-12-03T01:47:44-03:00] início preto/fold_2022/LSTM_DUH_SCS_PeOnly/seed42 (pid 34252; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T01:49:15-03:00] início preto/fold_2022/LSTM_DUH_Fixed/seed42 (pid 33240; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-03T01:54:53-03:00] OK preto/fold_2022/LSTM_DUH_Fixed/seed42 em 5.6 min, NSE 0.7675653696060181, épocas 40
+[2026-12-03T01:54:53-03:00] início preto/fold_2023/LSTM/seed42 (pid 38080; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-03T01:59:05-03:00] OK preto/fold_2023/LSTM/seed42 em 4.2 min, NSE 0.5885574817657471, épocas 46
+[2026-12-03T01:59:05-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_PeOnly/seed42 (pid 35432; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-03T02:06:45-03:00] OK preto/fold_2022/LSTM_DUH_SCS_PeOnly/seed42 em 19.0 min, NSE 0.7420604228973389, épocas 28
+[2026-12-03T02:06:45-03:00] início preto/fold_2023/LSTM_PETdist/seed42 (pid 39132; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T02:14:54-03:00] OK preto/fold_2023/LSTM_PETdist/seed42 em 8.2 min, NSE 0.6458361148834229, épocas 61
+[2026-12-03T02:14:54-03:00] início preto/fold_2023/LSTM_PET/seed42 (pid 29712; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T02:22:18-03:00] OK preto/fold_2023/LSTM_PET/seed42 em 7.4 min, NSE 0.6668427586555481, épocas 69
+[2026-12-03T02:22:19-03:00] início preto/fold_2023/LSTM_DUH_Topmodel/seed42 (pid 39576; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T03:12:45-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel/seed42 em 50.4 min, NSE 0.6614928245544434, épocas 35
+[2026-12-03T03:12:45-03:00] início preto/fold_2023/LSTM_DUH_SCS/seed42 (pid 32496; tentativa 1; estimativa 3383 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T03:55:36-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_PeOnly/seed42 em 116.5 min, NSE 0.7393280267715454, épocas 84
+[2026-12-03T03:55:36-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_PeDist/seed42 (pid 40048; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4660.0 MB)
+[2026-12-03T03:58:58-03:00] OK preto/fold_2023/LSTM_DUH_SCS/seed42 em 46.2 min, NSE 0.617199182510376, épocas 68
+[2026-12-03T03:58:58-03:00] início preto/fold_2023/LSTM_Lumped_CalOnly/seed42 (pid 35420; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T04:03:11-03:00] OK preto/fold_2023/LSTM_Lumped_CalOnly/seed42 em 4.2 min, NSE 0.4142680764198303, épocas 52
+[2026-12-03T04:03:11-03:00] início preto/fold_2023/LSTM_Lumped_RainOnly/seed42 (pid 29096; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T04:08:59-03:00] OK preto/fold_2023/LSTM_Lumped_RainOnly/seed42 em 5.8 min, NSE 0.4440993070602417, épocas 73
+[2026-12-03T04:08:59-03:00] início preto/fold_2023/LSTM_Lumped/seed42 (pid 11484; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T04:15:58-03:00] OK preto/fold_2023/LSTM_Lumped/seed42 em 7.0 min, NSE 0.5820389986038208, épocas 84
+[2026-12-03T04:15:58-03:00] início preto/fold_2023/LSTM_DUH/seed42 (pid 38080; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T04:31:57-03:00] OK preto/fold_2023/LSTM_DUH/seed42 em 16.0 min, NSE 0.7376892566680908, épocas 47
+[2026-12-03T04:57:10-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_PeDist/seed42 em 61.6 min, NSE 0.6575045585632324, épocas 50
+[2026-12-03T04:57:11-03:00] início preto/fold_2023/LSTM_DUH_SCS_PeOnly/seed42 (pid 24248; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T04:58:42-03:00] início preto/fold_2023/LSTM_DUH_Fixed/seed42 (pid 30300; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T05:06:01-03:00] OK preto/fold_2023/LSTM_DUH_Fixed/seed42 em 7.3 min, NSE 0.6380528211593628, épocas 52
+[2026-12-03T05:06:01-03:00] início preto/fold_2024/LSTM/seed42 (pid 31568; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T05:11:35-03:00] OK preto/fold_2024/LSTM/seed42 em 5.6 min, NSE 0.6925667524337769, épocas 67
+[2026-12-03T05:11:35-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_PeOnly/seed42 (pid 4584; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T05:17:33-03:00] OK preto/fold_2023/LSTM_DUH_SCS_PeOnly/seed42 em 20.4 min, NSE 0.46930867433547974, épocas 28
+[2026-12-03T05:17:34-03:00] início preto/fold_2024/LSTM_PETdist/seed42 (pid 36916; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T05:23:02-03:00] OK preto/fold_2024/LSTM_PETdist/seed42 em 5.5 min, NSE 0.6801889538764954, épocas 44
+[2026-12-03T05:23:02-03:00] início preto/fold_2024/LSTM_PET/seed42 (pid 39744; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T05:27:39-03:00] OK preto/fold_2024/LSTM_PET/seed42 em 4.6 min, NSE 0.6294201612472534, épocas 46
+[2026-12-03T05:27:39-03:00] início preto/fold_2024/LSTM_DUH_Topmodel/seed42 (pid 25124; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T05:49:27-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_PeOnly/seed42 em 37.9 min, NSE 0.6524972915649414, épocas 29
+[2026-12-03T05:49:27-03:00] início preto/fold_2024/LSTM_DUH_SCS/seed42 (pid 36348; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T06:05:22-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel/seed42 em 37.7 min, NSE 0.6630620956420898, épocas 31
+[2026-12-03T06:05:22-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_PeDist/seed42 (pid 16212; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4660.0 MB)
+[2026-12-03T06:29:12-03:00] OK preto/fold_2024/LSTM_DUH_SCS/seed42 em 39.7 min, NSE 0.6590331792831421, épocas 66
+[2026-12-03T06:29:12-03:00] início preto/fold_2024/LSTM_Lumped_CalOnly/seed42 (pid 35228; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T06:31:59-03:00] OK preto/fold_2024/LSTM_Lumped_CalOnly/seed42 em 2.8 min, NSE 0.2910158634185791, épocas 36
+[2026-12-03T06:31:59-03:00] início preto/fold_2024/LSTM_Lumped_RainOnly/seed42 (pid 39348; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T06:35:56-03:00] OK preto/fold_2024/LSTM_Lumped_RainOnly/seed42 em 4.0 min, NSE 0.6192981004714966, épocas 52
+[2026-12-03T06:35:56-03:00] início preto/fold_2024/LSTM_Lumped/seed42 (pid 35808; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T06:39:19-03:00] OK preto/fold_2024/LSTM_Lumped/seed42 em 3.4 min, NSE 0.6918438673019409, épocas 41
+[2026-12-03T06:39:19-03:00] início preto/fold_2024/LSTM_DUH/seed42 (pid 11980; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T06:41:15-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_PeDist/seed42 em 35.9 min, NSE 0.6597226858139038, épocas 29
+[2026-12-03T06:41:15-03:00] início preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed42 (pid 18364; tentativa 1; estimativa 3380 MB, em uso 2932 MB, livre 5128.0 MB)
+[2026-12-03T07:00:01-03:00] OK preto/fold_2024/LSTM_DUH/seed42 em 20.7 min, NSE 0.7105048894882202, épocas 84
+[2026-12-03T07:00:01-03:00] início preto/fold_2024/LSTM_DUH_Fixed/seed42 (pid 16148; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T07:06:57-03:00] OK preto/fold_2024/LSTM_DUH_Fixed/seed42 em 6.9 min, NSE 0.7152186632156372, épocas 53
+[2026-12-03T07:06:57-03:00] início preto/fold_2025/LSTM/seed42 (pid 16648; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T07:10:34-03:00] OK preto/fold_2025/LSTM/seed42 em 3.6 min, NSE 0.7743359208106995, épocas 42
+[2026-12-03T07:10:34-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_PeOnly/seed42 (pid 38988; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T07:11:50-03:00] OK preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed42 em 30.6 min, NSE 0.6229076981544495, épocas 38
+[2026-12-03T07:12:05-03:00] início preto/fold_2025/LSTM_PETdist/seed42 (pid 36164; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T07:16:22-03:00] OK preto/fold_2025/LSTM_PETdist/seed42 em 4.3 min, NSE 0.8004521131515503, épocas 33
+[2026-12-03T07:16:23-03:00] início preto/fold_2025/LSTM_PET/seed42 (pid 36076; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T07:23:02-03:00] OK preto/fold_2025/LSTM_PET/seed42 em 6.6 min, NSE 0.7749849557876587, épocas 65
+[2026-12-03T07:23:02-03:00] início preto/fold_2025/LSTM_DUH_Topmodel/seed42 (pid 35980; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T08:01:47-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel/seed42 em 38.8 min, NSE 0.6910460591316223, épocas 28
+[2026-12-03T08:01:47-03:00] início preto/fold_2025/LSTM_DUH_SCS/seed42 (pid 39596; tentativa 1; estimativa 3383 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T08:22:21-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_PeOnly/seed42 em 71.8 min, NSE 0.8125670552253723, épocas 55
+[2026-12-03T08:22:21-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed42 (pid 35220; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4660.0 MB)
+[2026-12-03T08:25:03-03:00] OK preto/fold_2025/LSTM_DUH_SCS/seed42 em 23.3 min, NSE 0.8041495680809021, épocas 40
+[2026-12-03T08:25:03-03:00] início preto/fold_2025/LSTM_Lumped_CalOnly/seed42 (pid 38824; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T08:28:20-03:00] OK preto/fold_2025/LSTM_Lumped_CalOnly/seed42 em 3.3 min, NSE 0.18866688013076782, épocas 43
+[2026-12-03T08:28:20-03:00] início preto/fold_2025/LSTM_Lumped_RainOnly/seed42 (pid 36592; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T08:33:08-03:00] OK preto/fold_2025/LSTM_Lumped_RainOnly/seed42 em 4.8 min, NSE 0.6322060227394104, épocas 64
+[2026-12-03T08:33:08-03:00] início preto/fold_2025/LSTM_Lumped/seed42 (pid 32984; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T08:39:02-03:00] OK preto/fold_2025/LSTM_Lumped/seed42 em 5.9 min, NSE 0.7625567317008972, épocas 75
+[2026-12-03T08:39:02-03:00] início preto/fold_2025/LSTM_DUH/seed42 (pid 35332; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T08:50:09-03:00] OK preto/fold_2025/LSTM_DUH/seed42 em 11.1 min, NSE 0.7984609603881836, épocas 38
+[2026-12-03T09:20:33-03:00] início preto/fold_2025/LSTM_DUH_SCS_PeOnly/seed42 (pid 9244; tentativa 1; estimativa 3380 MB, em uso 4002 MB, livre 7948.0 MB)
+[2026-12-03T09:20:38-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed42 em 58.3 min, NSE 0.7535254955291748, épocas 56
+[2026-12-03T09:22:04-03:00] início preto/fold_2025/LSTM_DUH_Fixed/seed42 (pid 36312; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T09:26:17-03:00] OK preto/fold_2025/LSTM_DUH_Fixed/seed42 em 4.2 min, NSE 0.782081663608551, épocas 43
+[2026-12-03T09:26:17-03:00] início preto/fold_2021/LSTM/seed43 (pid 36096; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T09:29:45-03:00] OK preto/fold_2021/LSTM/seed43 em 3.5 min, NSE 0.7064785957336426, épocas 56
+[2026-12-03T09:29:45-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed43 (pid 14816; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T09:43:00-03:00] OK preto/fold_2025/LSTM_DUH_SCS_PeOnly/seed42 em 22.4 min, NSE 0.6832205653190613, épocas 45
+[2026-12-03T09:43:00-03:00] início preto/fold_2021/LSTM_PETdist/seed43 (pid 34760; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T09:47:13-03:00] OK preto/fold_2021/LSTM_PETdist/seed43 em 4.2 min, NSE 0.6563335657119751, épocas 47
+[2026-12-03T09:47:13-03:00] início preto/fold_2021/LSTM_PET/seed43 (pid 20124; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T09:50:10-03:00] OK preto/fold_2021/LSTM_PET/seed43 em 2.9 min, NSE 0.608618974685669, épocas 39
+[2026-12-03T09:50:10-03:00] início preto/fold_2021/LSTM_DUH_Topmodel/seed43 (pid 39536; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T10:29:53-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed43 em 60.1 min, NSE 0.6997455358505249, épocas 49
+[2026-12-03T10:29:53-03:00] início preto/fold_2021/LSTM_DUH_SCS/seed43 (pid 18524; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T10:49:41-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel/seed43 em 59.5 min, NSE 0.5845082402229309, épocas 49
+[2026-12-03T10:49:41-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed43 (pid 13728; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4660.0 MB)
+[2026-12-03T11:05:37-03:00] OK preto/fold_2021/LSTM_DUH_SCS/seed43 em 35.7 min, NSE 0.6729512214660645, épocas 70
+[2026-12-03T11:05:37-03:00] início preto/fold_2021/LSTM_Lumped_CalOnly/seed43 (pid 24656; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T11:09:45-03:00] OK preto/fold_2021/LSTM_Lumped_CalOnly/seed43 em 4.1 min, NSE 0.2409292459487915, épocas 54
+[2026-12-03T11:09:45-03:00] início preto/fold_2021/LSTM_Lumped_RainOnly/seed43 (pid 15396; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T11:15:14-03:00] OK preto/fold_2021/LSTM_Lumped_RainOnly/seed43 em 5.5 min, NSE 0.502534031867981, épocas 73
+[2026-12-03T11:15:14-03:00] início preto/fold_2021/LSTM_Lumped/seed43 (pid 4396; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T11:19:37-03:00] OK preto/fold_2021/LSTM_Lumped/seed43 em 4.4 min, NSE 0.6760137677192688, épocas 55
+[2026-12-03T11:19:37-03:00] início preto/fold_2021/LSTM_DUH/seed43 (pid 26640; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T11:32:51-03:00] OK preto/fold_2021/LSTM_DUH/seed43 em 13.2 min, NSE 0.6589245796203613, épocas 57
+[2026-12-03T11:47:09-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed43 em 57.5 min, NSE 0.5945666432380676, épocas 50
+[2026-12-03T11:47:10-03:00] início preto/fold_2021/LSTM_DUH_SCS_PeOnly/seed43 (pid 28808; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T11:48:41-03:00] início preto/fold_2021/LSTM_DUH_Fixed/seed43 (pid 3056; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T11:54:04-03:00] OK preto/fold_2021/LSTM_DUH_Fixed/seed43 em 5.4 min, NSE 0.6212524175643921, épocas 55
+[2026-12-03T11:54:04-03:00] início preto/fold_2022/LSTM/seed43 (pid 9952; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T11:56:16-03:00] OK preto/fold_2022/LSTM/seed43 em 2.2 min, NSE 0.7883194088935852, épocas 32
+[2026-12-03T11:56:16-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed43 (pid 36376; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T12:01:39-03:00] OK preto/fold_2021/LSTM_DUH_SCS_PeOnly/seed43 em 14.5 min, NSE 0.607792854309082, épocas 28
+[2026-12-03T12:01:40-03:00] início preto/fold_2022/LSTM_PETdist/seed43 (pid 23416; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T12:05:27-03:00] OK preto/fold_2022/LSTM_PETdist/seed43 em 3.8 min, NSE 0.7676019668579102, épocas 41
+[2026-12-03T12:05:27-03:00] início preto/fold_2022/LSTM_PET/seed43 (pid 39512; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T12:08:29-03:00] OK preto/fold_2022/LSTM_PET/seed43 em 3.0 min, NSE 0.7101073861122131, épocas 39
+[2026-12-03T12:08:29-03:00] início preto/fold_2022/LSTM_DUH_Topmodel/seed43 (pid 23076; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T12:35:54-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed43 em 39.6 min, NSE 0.7973188757896423, épocas 34
+[2026-12-03T12:35:54-03:00] início preto/fold_2022/LSTM_DUH_SCS/seed43 (pid 38340; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T12:44:55-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel/seed43 em 36.4 min, NSE 0.7870507836341858, épocas 32
+[2026-12-03T12:44:55-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_PeDist/seed43 (pid 32672; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4658.0 MB)
+[2026-12-03T12:55:27-03:00] OK preto/fold_2022/LSTM_DUH_SCS/seed43 em 19.6 min, NSE 0.7817431688308716, épocas 39
+[2026-12-03T12:55:28-03:00] início preto/fold_2022/LSTM_Lumped_CalOnly/seed43 (pid 31936; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T12:57:34-03:00] OK preto/fold_2022/LSTM_Lumped_CalOnly/seed43 em 2.1 min, NSE 0.409212589263916, épocas 34
+[2026-12-03T12:57:34-03:00] início preto/fold_2022/LSTM_Lumped_RainOnly/seed43 (pid 39148; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T12:59:56-03:00] OK preto/fold_2022/LSTM_Lumped_RainOnly/seed43 em 2.4 min, NSE 0.5871826410293579, épocas 41
+[2026-12-03T12:59:56-03:00] início preto/fold_2022/LSTM_Lumped/seed43 (pid 25520; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T13:02:07-03:00] OK preto/fold_2022/LSTM_Lumped/seed43 em 2.2 min, NSE 0.7465574741363525, épocas 34
+[2026-12-03T13:02:07-03:00] início preto/fold_2022/LSTM_DUH/seed43 (pid 32328; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T13:08:31-03:00] OK preto/fold_2022/LSTM_DUH/seed43 em 6.4 min, NSE 0.6763390302658081, épocas 28
+[2026-12-03T13:25:24-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_PeDist/seed43 em 40.5 min, NSE 0.8117791414260864, épocas 39
+[2026-12-03T13:25:25-03:00] início preto/fold_2022/LSTM_DUH_SCS_PeOnly/seed43 (pid 14668; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T13:26:56-03:00] início preto/fold_2022/LSTM_DUH_Fixed/seed43 (pid 36084; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-03T13:31:34-03:00] OK preto/fold_2022/LSTM_DUH_Fixed/seed43 em 4.6 min, NSE 0.7312686443328857, épocas 41
+[2026-12-03T13:31:34-03:00] início preto/fold_2023/LSTM/seed43 (pid 31936; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-03T13:36:37-03:00] OK preto/fold_2023/LSTM/seed43 em 5.1 min, NSE 0.6430932283401489, épocas 68
+[2026-12-03T13:36:38-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_PeOnly/seed43 (pid 38340; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-03T13:54:20-03:00] OK preto/fold_2022/LSTM_DUH_SCS_PeOnly/seed43 em 28.9 min, NSE 0.7090566158294678, épocas 50
+[2026-12-03T13:54:20-03:00] início preto/fold_2023/LSTM_PETdist/seed43 (pid 35372; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T13:59:44-03:00] OK preto/fold_2023/LSTM_PETdist/seed43 em 5.4 min, NSE 0.6476070880889893, épocas 42
+[2026-12-03T13:59:44-03:00] início preto/fold_2023/LSTM_PET/seed43 (pid 7336; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T14:08:46-03:00] OK preto/fold_2023/LSTM_PET/seed43 em 9.0 min, NSE 0.6219502687454224, épocas 95
+[2026-12-03T14:08:46-03:00] início preto/fold_2023/LSTM_DUH_Topmodel/seed43 (pid 28704; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T14:15:31-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_PeOnly/seed43 em 38.9 min, NSE 0.7156951427459717, épocas 30
+[2026-12-03T14:15:31-03:00] início preto/fold_2023/LSTM_DUH_SCS/seed43 (pid 9404; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T14:50:47-03:00] OK preto/fold_2023/LSTM_DUH_SCS/seed43 em 35.3 min, NSE 0.6165100336074829, épocas 58
+[2026-12-03T15:11:58-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel/seed43 em 63.2 min, NSE 0.5903000831604004, épocas 60
+[2026-12-03T15:11:58-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_PeDist/seed43 (pid 22572; tentativa 1; estimativa 4002 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T15:13:30-03:00] início preto/fold_2023/LSTM_Lumped_CalOnly/seed43 (pid 17488; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T15:16:01-03:00] OK preto/fold_2023/LSTM_Lumped_CalOnly/seed43 em 2.5 min, NSE 0.5619797706604004, épocas 42
+[2026-12-03T15:16:02-03:00] início preto/fold_2023/LSTM_Lumped_RainOnly/seed43 (pid 21208; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T15:19:39-03:00] OK preto/fold_2023/LSTM_Lumped_RainOnly/seed43 em 3.6 min, NSE 0.3215717077255249, épocas 65
+[2026-12-03T15:19:40-03:00] início preto/fold_2023/LSTM_Lumped/seed43 (pid 19668; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T15:23:48-03:00] OK preto/fold_2023/LSTM_Lumped/seed43 em 4.1 min, NSE 0.6896461844444275, épocas 54
+[2026-12-03T15:23:48-03:00] início preto/fold_2023/LSTM_DUH/seed43 (pid 32984; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T15:34:01-03:00] OK preto/fold_2023/LSTM_DUH/seed43 em 10.2 min, NSE 0.69211745262146, épocas 45
+[2026-12-03T16:03:02-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_PeDist/seed43 em 51.1 min, NSE 0.6724059581756592, épocas 49
+[2026-12-03T16:03:02-03:00] início preto/fold_2023/LSTM_DUH_SCS_PeOnly/seed43 (pid 36620; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7758.0 MB)
+[2026-12-03T16:04:34-03:00] início preto/fold_2023/LSTM_DUH_Fixed/seed43 (pid 27196; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4446.0 MB)
+[2026-12-03T16:14:18-03:00] OK preto/fold_2023/LSTM_DUH_Fixed/seed43 em 9.7 min, NSE 0.6037686467170715, épocas 68
+[2026-12-03T16:14:18-03:00] início preto/fold_2024/LSTM/seed43 (pid 22564; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4366.0 MB)
+[2026-12-03T16:18:12-03:00] OK preto/fold_2024/LSTM/seed43 em 3.9 min, NSE 0.6312025785446167, épocas 44
+[2026-12-03T16:18:13-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_PeOnly/seed43 (pid 23452; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4366.0 MB)
+[2026-12-03T16:41:49-03:00] OK preto/fold_2023/LSTM_DUH_SCS_PeOnly/seed43 em 38.8 min, NSE 0.5766699910163879, épocas 61
+[2026-12-03T16:41:49-03:00] início preto/fold_2024/LSTM_PETdist/seed43 (pid 34700; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T16:45:52-03:00] OK preto/fold_2024/LSTM_PETdist/seed43 em 4.0 min, NSE 0.6905674338340759, épocas 38
+[2026-12-03T16:45:52-03:00] início preto/fold_2024/LSTM_PET/seed43 (pid 15528; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T16:48:34-03:00] OK preto/fold_2024/LSTM_PET/seed43 em 2.7 min, NSE 0.6301796436309814, épocas 35
+[2026-12-03T16:48:34-03:00] início preto/fold_2024/LSTM_DUH_Topmodel/seed43 (pid 40504; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T17:02:10-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_PeOnly/seed43 em 44.0 min, NSE 0.7064440250396729, épocas 37
+[2026-12-03T17:02:10-03:00] início preto/fold_2024/LSTM_DUH_SCS/seed43 (pid 18848; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T17:32:15-03:00] OK preto/fold_2024/LSTM_DUH_SCS/seed43 em 30.1 min, NSE 0.707461953163147, épocas 54
+[2026-12-03T17:51:48-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel/seed43 em 63.2 min, NSE 0.7180413007736206, épocas 62
+[2026-12-03T17:51:49-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_PeDist/seed43 (pid 5092; tentativa 1; estimativa 4002 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T17:53:20-03:00] início preto/fold_2024/LSTM_Lumped_CalOnly/seed43 (pid 15920; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T17:55:32-03:00] OK preto/fold_2024/LSTM_Lumped_CalOnly/seed43 em 2.2 min, NSE 0.3082941770553589, épocas 38
+[2026-12-03T17:55:32-03:00] início preto/fold_2024/LSTM_Lumped_RainOnly/seed43 (pid 37512; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T18:01:37-03:00] OK preto/fold_2024/LSTM_Lumped_RainOnly/seed43 em 6.1 min, NSE 0.6633545160293579, épocas 84
+[2026-12-03T18:01:37-03:00] início preto/fold_2024/LSTM_Lumped/seed43 (pid 12912; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T18:06:35-03:00] OK preto/fold_2024/LSTM_Lumped/seed43 em 5.0 min, NSE 0.7212588787078857, épocas 74
+[2026-12-03T18:06:36-03:00] início preto/fold_2024/LSTM_DUH/seed43 (pid 6044; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T18:20:06-03:00] OK preto/fold_2024/LSTM_DUH/seed43 em 13.5 min, NSE 0.6569234132766724, épocas 60
+[2026-12-03T18:37:42-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_PeDist/seed43 em 45.9 min, NSE 0.6943364143371582, épocas 44
+[2026-12-03T18:37:43-03:00] início preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed43 (pid 39888; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T18:39:14-03:00] início preto/fold_2024/LSTM_DUH_Fixed/seed43 (pid 4228; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T18:45:24-03:00] OK preto/fold_2024/LSTM_DUH_Fixed/seed43 em 6.2 min, NSE 0.6962047219276428, épocas 64
+[2026-12-03T18:45:24-03:00] início preto/fold_2025/LSTM/seed43 (pid 7524; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T18:49:22-03:00] OK preto/fold_2025/LSTM/seed43 em 4.0 min, NSE 0.7531998753547668, épocas 54
+[2026-12-03T18:49:22-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_PeOnly/seed43 (pid 28144; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T18:56:38-03:00] OK preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed43 em 18.9 min, NSE 0.6634766459465027, épocas 36
+[2026-12-03T18:56:38-03:00] início preto/fold_2025/LSTM_PETdist/seed43 (pid 7984; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T19:03:44-03:00] OK preto/fold_2025/LSTM_PETdist/seed43 em 7.1 min, NSE 0.8147130012512207, épocas 64
+[2026-12-03T19:03:44-03:00] início preto/fold_2025/LSTM_PET/seed43 (pid 40272; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T19:08:28-03:00] OK preto/fold_2025/LSTM_PET/seed43 em 4.7 min, NSE 0.8135009407997131, épocas 56
+[2026-12-03T19:08:28-03:00] início preto/fold_2025/LSTM_DUH_Topmodel/seed43 (pid 15220; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T20:06:36-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_PeOnly/seed43 em 77.2 min, NSE 0.7224901914596558, épocas 65
+[2026-12-03T20:06:36-03:00] início preto/fold_2025/LSTM_DUH_SCS/seed43 (pid 28052; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T20:21:33-03:00] OK preto/fold_2025/LSTM_DUH_SCS/seed43 em 14.9 min, NSE 0.7207366228103638, épocas 29
+[2026-12-03T20:27:07-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel/seed43 em 78.7 min, NSE 0.8190129399299622, épocas 71
+[2026-12-03T20:27:07-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed43 (pid 24856; tentativa 1; estimativa 4002 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T20:28:39-03:00] início preto/fold_2025/LSTM_Lumped_CalOnly/seed43 (pid 32060; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T20:31:26-03:00] OK preto/fold_2025/LSTM_Lumped_CalOnly/seed43 em 2.8 min, NSE 0.24834823608398438, épocas 49
+[2026-12-03T20:31:26-03:00] início preto/fold_2025/LSTM_Lumped_RainOnly/seed43 (pid 31308; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T20:36:15-03:00] OK preto/fold_2025/LSTM_Lumped_RainOnly/seed43 em 4.8 min, NSE 0.6366715431213379, épocas 76
+[2026-12-03T20:36:15-03:00] início preto/fold_2025/LSTM_Lumped/seed43 (pid 24284; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T20:39:17-03:00] OK preto/fold_2025/LSTM_Lumped/seed43 em 3.0 min, NSE 0.828852653503418, épocas 46
+[2026-12-03T20:39:17-03:00] início preto/fold_2025/LSTM_DUH/seed43 (pid 29096; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T20:55:51-03:00] OK preto/fold_2025/LSTM_DUH/seed43 em 16.6 min, NSE 0.783691942691803, épocas 70
+[2026-12-03T21:30:38-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed43 em 63.5 min, NSE 0.754806399345398, épocas 66
+[2026-12-03T21:30:39-03:00] início preto/fold_2025/LSTM_DUH_SCS_PeOnly/seed43 (pid 36944; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T21:32:10-03:00] início preto/fold_2025/LSTM_DUH_Fixed/seed43 (pid 36508; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T21:36:43-03:00] OK preto/fold_2025/LSTM_DUH_Fixed/seed43 em 4.6 min, NSE 0.7607855200767517, épocas 47
+[2026-12-03T21:36:43-03:00] início preto/fold_2021/LSTM/seed44 (pid 17800; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T21:39:31-03:00] OK preto/fold_2021/LSTM/seed44 em 2.8 min, NSE 0.6497219800949097, épocas 44
+[2026-12-03T21:39:31-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed44 (pid 23608; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T22:00:09-03:00] OK preto/fold_2025/LSTM_DUH_SCS_PeOnly/seed43 em 29.5 min, NSE 0.6980647444725037, épocas 60
+[2026-12-03T22:00:09-03:00] início preto/fold_2021/LSTM_PETdist/seed44 (pid 35252; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T22:05:39-03:00] OK preto/fold_2021/LSTM_PETdist/seed44 em 5.5 min, NSE 0.7047010660171509, épocas 54
+[2026-12-03T22:05:39-03:00] início preto/fold_2021/LSTM_PET/seed44 (pid 22812; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T22:09:27-03:00] OK preto/fold_2021/LSTM_PET/seed44 em 3.8 min, NSE 0.5734496116638184, épocas 41
+[2026-12-03T22:09:27-03:00] início preto/fold_2021/LSTM_DUH_Topmodel/seed44 (pid 8980; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-03T22:28:39-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed44 em 49.1 min, NSE 0.6032320261001587, épocas 44
+[2026-12-03T22:28:40-03:00] início preto/fold_2021/LSTM_DUH_SCS/seed44 (pid 17788; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-03T22:50:49-03:00] OK preto/fold_2021/LSTM_DUH_SCS/seed44 em 22.2 min, NSE 0.5485512018203735, épocas 43
+[2026-12-03T23:14:31-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel/seed44 em 65.1 min, NSE 0.7154841423034668, épocas 68
+[2026-12-03T23:14:31-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed44 (pid 39888; tentativa 1; estimativa 4002 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-03T23:16:03-03:00] início preto/fold_2021/LSTM_Lumped_CalOnly/seed44 (pid 25912; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T23:19:26-03:00] OK preto/fold_2021/LSTM_Lumped_CalOnly/seed44 em 3.4 min, NSE 0.23166829347610474, épocas 58
+[2026-12-03T23:19:26-03:00] início preto/fold_2021/LSTM_DUH_SCS_PeOnly/seed44 (pid 11396; tentativa 1; estimativa 3380 MB, em uso 4002 MB, livre 7948.0 MB)
+[2026-12-03T23:19:31-03:00] FALHA 1 preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed44: código de saída 1
+[2026-12-03T23:20:57-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed44 (pid 37328; tentativa 2; estimativa 4002 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-03T23:35:20-03:00] OK preto/fold_2021/LSTM_DUH_SCS_PeOnly/seed44 em 15.9 min, NSE 0.6168537139892578, épocas 33
+[2026-12-03T23:35:21-03:00] início preto/fold_2021/LSTM_Lumped_RainOnly/seed44 (pid 19336; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T23:39:29-03:00] OK preto/fold_2021/LSTM_Lumped_RainOnly/seed44 em 4.1 min, NSE 0.5923879742622375, épocas 65
+[2026-12-03T23:39:29-03:00] início preto/fold_2021/LSTM_Lumped/seed44 (pid 3476; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T23:42:22-03:00] OK preto/fold_2021/LSTM_Lumped/seed44 em 2.9 min, NSE 0.6703172922134399, épocas 48
+[2026-12-03T23:42:22-03:00] início preto/fold_2021/LSTM_DUH/seed44 (pid 22772; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T23:52:10-03:00] OK preto/fold_2021/LSTM_DUH/seed44 em 9.8 min, NSE 0.6875522136688232, épocas 45
+[2026-12-03T23:52:11-03:00] início preto/fold_2021/LSTM_DUH_Fixed/seed44 (pid 25324; tentativa 1; estimativa 2845 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T23:56:19-03:00] OK preto/fold_2021/LSTM_DUH_Fixed/seed44 em 4.1 min, NSE 0.6535555124282837, épocas 36
+[2026-12-03T23:56:19-03:00] início preto/fold_2022/LSTM/seed44 (pid 38472; tentativa 1; estimativa 2842 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-03T23:59:07-03:00] OK preto/fold_2022/LSTM/seed44 em 2.8 min, NSE 0.7707319259643555, épocas 38
+[2026-12-03T23:59:07-03:00] início preto/fold_2022/LSTM_PET/seed44 (pid 29896; tentativa 1; estimativa 2845 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T00:02:55-03:00] OK preto/fold_2022/LSTM_PET/seed44 em 3.8 min, NSE 0.7542985677719116, épocas 43
+[2026-12-04T00:02:55-03:00] início preto/fold_2022/LSTM_Lumped_CalOnly/seed44 (pid 38272; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T00:05:07-03:00] OK preto/fold_2022/LSTM_Lumped_CalOnly/seed44 em 2.2 min, NSE 0.3288007378578186, épocas 36
+[2026-12-04T00:05:08-03:00] início preto/fold_2022/LSTM_Lumped_RainOnly/seed44 (pid 6556; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T00:06:59-03:00] OK preto/fold_2022/LSTM_Lumped_RainOnly/seed44 em 1.9 min, NSE 0.4809247851371765, épocas 30
+[2026-12-04T00:06:59-03:00] início preto/fold_2022/LSTM_Lumped/seed44 (pid 37456; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T00:10:02-03:00] OK preto/fold_2022/LSTM_Lumped/seed44 em 3.0 min, NSE 0.6925384998321533, épocas 38
+[2026-12-04T00:41:44-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeDist/seed44 em 80.8 min, NSE 0.6566469669342041, épocas 82
+[2026-12-04T00:41:45-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed44 (pid 17468; tentativa 1; estimativa 3581 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T00:43:16-03:00] início preto/fold_2022/LSTM_PETdist/seed44 (pid 38140; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T00:46:14-03:00] OK preto/fold_2022/LSTM_PETdist/seed44 em 3.0 min, NSE 0.7492850422859192, épocas 31
+[2026-12-04T00:46:14-03:00] início preto/fold_2022/LSTM_DUH_Topmodel/seed44 (pid 35804; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T01:15:37-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed44 em 33.9 min, NSE 0.7401126623153687, épocas 29
+[2026-12-04T01:15:37-03:00] início preto/fold_2022/LSTM_DUH_SCS/seed44 (pid 5456; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-04T01:33:58-03:00] OK preto/fold_2022/LSTM_DUH_SCS/seed44 em 18.3 min, NSE 0.8005723357200623, épocas 34
+[2026-12-04T01:33:58-03:00] início preto/fold_2022/LSTM_DUH_SCS_PeOnly/seed44 (pid 38016; tentativa 1; estimativa 3380 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-04T01:46:35-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel/seed44 em 60.4 min, NSE 0.8139057755470276, épocas 54
+[2026-12-04T01:46:36-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_PeDist/seed44 (pid 3228; tentativa 1; estimativa 4002 MB, em uso 3380 MB, livre 4658.0 MB)
+[2026-12-04T01:52:36-03:00] OK preto/fold_2022/LSTM_DUH_SCS_PeOnly/seed44 em 18.6 min, NSE 0.6617677211761475, épocas 37
+[2026-12-04T01:52:36-03:00] início preto/fold_2022/LSTM_DUH/seed44 (pid 39404; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T01:59:27-03:00] OK preto/fold_2022/LSTM_DUH/seed44 em 6.9 min, NSE 0.8222197890281677, épocas 30
+[2026-12-04T01:59:28-03:00] início preto/fold_2022/LSTM_DUH_Fixed/seed44 (pid 38652; tentativa 1; estimativa 2845 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T02:05:38-03:00] OK preto/fold_2022/LSTM_DUH_Fixed/seed44 em 6.2 min, NSE 0.7905484437942505, épocas 47
+[2026-12-04T02:05:38-03:00] início preto/fold_2023/LSTM/seed44 (pid 10564; tentativa 1; estimativa 2842 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T02:09:57-03:00] OK preto/fold_2023/LSTM/seed44 em 4.3 min, NSE 0.7160487771034241, épocas 46
+[2026-12-04T02:09:57-03:00] início preto/fold_2023/LSTM_PET/seed44 (pid 11900; tentativa 1; estimativa 2845 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T02:14:46-03:00] OK preto/fold_2023/LSTM_PET/seed44 em 4.8 min, NSE 0.5973576903343201, épocas 61
+[2026-12-04T02:14:47-03:00] início preto/fold_2023/LSTM_Lumped_CalOnly/seed44 (pid 39020; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T02:17:14-03:00] OK preto/fold_2023/LSTM_Lumped_CalOnly/seed44 em 2.5 min, NSE 0.5429716110229492, épocas 38
+[2026-12-04T02:17:14-03:00] início preto/fold_2023/LSTM_Lumped_RainOnly/seed44 (pid 30920; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T02:21:03-03:00] OK preto/fold_2023/LSTM_Lumped_RainOnly/seed44 em 3.8 min, NSE 0.4247397780418396, épocas 70
+[2026-12-04T02:21:03-03:00] início preto/fold_2023/LSTM_Lumped/seed44 (pid 33536; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T02:24:11-03:00] OK preto/fold_2023/LSTM_Lumped/seed44 em 3.1 min, NSE 0.6065235733985901, épocas 43
+[2026-12-04T02:28:55-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_PeDist/seed44 em 42.3 min, NSE 0.7939408421516418, épocas 34
+[2026-12-04T02:28:56-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_PeOnly/seed44 (pid 40072; tentativa 1; estimativa 3581 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T02:30:30-03:00] início preto/fold_2023/LSTM_PETdist/seed44 (pid 12360; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T02:35:35-03:00] OK preto/fold_2023/LSTM_PETdist/seed44 em 5.1 min, NSE 0.6780616044998169, épocas 55
+[2026-12-04T02:35:35-03:00] início preto/fold_2023/LSTM_DUH_Topmodel/seed44 (pid 5940; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T03:12:12-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_PeOnly/seed44 em 43.3 min, NSE 0.5878875255584717, épocas 37
+[2026-12-04T03:12:12-03:00] início preto/fold_2023/LSTM_DUH_SCS/seed44 (pid 1656; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-04T03:26:26-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel/seed44 em 50.9 min, NSE 0.555579423904419, épocas 45
+[2026-12-04T03:26:27-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_PeDist/seed44 (pid 37828; tentativa 1; estimativa 4002 MB, em uso 3383 MB, livre 4658.0 MB)
+[2026-12-04T03:26:32-03:00] OK preto/fold_2023/LSTM_DUH_SCS/seed44 em 14.3 min, NSE 0.39675748348236084, épocas 28
+[2026-12-04T03:27:58-03:00] início preto/fold_2023/LSTM_DUH/seed44 (pid 24476; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T03:39:19-03:00] OK preto/fold_2023/LSTM_DUH/seed44 em 11.3 min, NSE 0.728832483291626, épocas 50
+[2026-12-04T03:39:19-03:00] início preto/fold_2023/LSTM_DUH_Fixed/seed44 (pid 8024; tentativa 1; estimativa 2845 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T03:46:56-03:00] OK preto/fold_2023/LSTM_DUH_Fixed/seed44 em 7.6 min, NSE 0.6555217504501343, épocas 66
+[2026-12-04T03:46:56-03:00] início preto/fold_2024/LSTM/seed44 (pid 40096; tentativa 1; estimativa 2842 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T03:49:54-03:00] OK preto/fold_2024/LSTM/seed44 em 3.0 min, NSE 0.6743490695953369, épocas 37
+[2026-12-04T03:49:54-03:00] início preto/fold_2024/LSTM_PET/seed44 (pid 23500; tentativa 1; estimativa 2845 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T03:53:48-03:00] OK preto/fold_2024/LSTM_PET/seed44 em 3.9 min, NSE 0.6296418905258179, épocas 55
+[2026-12-04T04:15:46-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_PeDist/seed44 em 49.3 min, NSE 0.6491076350212097, épocas 47
+[2026-12-04T04:15:47-03:00] início preto/fold_2023/LSTM_DUH_SCS_PeOnly/seed44 (pid 30464; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T04:17:18-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_PeOnly/seed44 (pid 8600; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T05:15:18-03:00] OK preto/fold_2023/LSTM_DUH_SCS_PeOnly/seed44 em 59.5 min, NSE 0.6119204759597778, épocas 118
+[2026-12-04T05:15:18-03:00] início preto/fold_2024/LSTM_PETdist/seed44 (pid 19156; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T05:21:19-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_PeOnly/seed44 em 64.0 min, NSE 0.6906547546386719, épocas 63
+[2026-12-04T05:21:19-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_PeDist/seed44 (pid 32880; tentativa 1; estimativa 4002 MB, em uso 3349 MB, livre 4520.0 MB)
+[2026-12-04T05:21:30-03:00] OK preto/fold_2024/LSTM_PETdist/seed44 em 6.2 min, NSE 0.6763651371002197, épocas 71
+[2026-12-04T05:22:51-03:00] início preto/fold_2024/LSTM_Lumped_CalOnly/seed44 (pid 23056; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T05:24:38-03:00] OK preto/fold_2024/LSTM_Lumped_CalOnly/seed44 em 1.8 min, NSE 0.22633522748947144, épocas 29
+[2026-12-04T05:24:38-03:00] início preto/fold_2024/LSTM_Lumped_RainOnly/seed44 (pid 36728; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T05:28:17-03:00] OK preto/fold_2024/LSTM_Lumped_RainOnly/seed44 em 3.6 min, NSE 0.6795051097869873, épocas 70
+[2026-12-04T05:28:17-03:00] início preto/fold_2024/LSTM_Lumped/seed44 (pid 23292; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T05:31:15-03:00] OK preto/fold_2024/LSTM_Lumped/seed44 em 3.0 min, NSE 0.751931369304657, épocas 42
+[2026-12-04T05:31:15-03:00] início preto/fold_2024/LSTM_DUH/seed44 (pid 12728; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T05:42:52-03:00] OK preto/fold_2024/LSTM_DUH/seed44 em 11.6 min, NSE 0.7320637106895447, épocas 55
+[2026-12-04T06:10:55-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_PeDist/seed44 em 49.6 min, NSE 0.7302942276000977, épocas 54
+[2026-12-04T06:10:56-03:00] início preto/fold_2024/LSTM_DUH_Topmodel/seed44 (pid 28748; tentativa 1; estimativa 3583 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T06:12:27-03:00] início preto/fold_2024/LSTM_DUH_SCS/seed44 (pid 27316; tentativa 1; estimativa 3383 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-04T06:33:30-03:00] OK preto/fold_2024/LSTM_DUH_SCS/seed44 em 21.0 min, NSE 0.6828845143318176, épocas 44
+[2026-12-04T06:33:30-03:00] início preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed44 (pid 39968; tentativa 1; estimativa 3380 MB, em uso 3583 MB, livre 4270.0 MB)
+[2026-12-04T06:45:43-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel/seed44 em 34.8 min, NSE 0.7151755094528198, épocas 36
+[2026-12-04T06:45:43-03:00] FALHA 1 preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed44: código de saída 1
+[2026-12-04T06:45:44-03:00] início preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed44 (pid 16944; tentativa 2; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T06:47:16-03:00] início preto/fold_2024/LSTM_DUH_Fixed/seed44 (pid 9164; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T06:52:21-03:00] OK preto/fold_2024/LSTM_DUH_Fixed/seed44 em 5.1 min, NSE 0.6947964429855347, épocas 54
+[2026-12-04T06:52:21-03:00] início preto/fold_2025/LSTM/seed44 (pid 37604; tentativa 1; estimativa 2842 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T06:55:44-03:00] OK preto/fold_2025/LSTM/seed44 em 3.4 min, NSE 0.853010892868042, épocas 55
+[2026-12-04T06:55:45-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_PeOnly/seed44 (pid 7624; tentativa 1; estimativa 3581 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T07:02:28-03:00] OK preto/fold_2024/LSTM_DUH_SCS_PeOnly/seed44 em 16.7 min, NSE 0.6807871460914612, épocas 33
+[2026-12-04T07:02:28-03:00] início preto/fold_2025/LSTM_PETdist/seed44 (pid 29344; tentativa 1; estimativa 3349 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T07:08:04-03:00] OK preto/fold_2025/LSTM_PETdist/seed44 em 5.6 min, NSE 0.826255738735199, épocas 56
+[2026-12-04T07:08:04-03:00] início preto/fold_2025/LSTM_PET/seed44 (pid 31576; tentativa 1; estimativa 2845 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T07:13:10-03:00] OK preto/fold_2025/LSTM_PET/seed44 em 5.1 min, NSE 0.84357750415802, épocas 73
+[2026-12-04T07:13:10-03:00] início preto/fold_2025/LSTM_DUH_Topmodel/seed44 (pid 36404; tentativa 1; estimativa 3583 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T07:56:54-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel/seed44 em 43.7 min, NSE 0.7460028529167175, épocas 39
+[2026-12-04T07:56:54-03:00] início preto/fold_2025/LSTM_DUH_SCS/seed44 (pid 29352; tentativa 1; estimativa 3383 MB, em uso 3581 MB, livre 4270.0 MB)
+[2026-12-04T08:11:40-03:00] OK preto/fold_2025/LSTM_DUH_SCS/seed44 em 14.8 min, NSE 0.7386904954910278, épocas 30
+[2026-12-04T08:15:28-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_PeOnly/seed44 em 79.7 min, NSE 0.791100025177002, épocas 74
+[2026-12-04T08:15:29-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed44 (pid 26648; tentativa 1; estimativa 4002 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T08:17:00-03:00] início preto/fold_2025/LSTM_Lumped_CalOnly/seed44 (pid 34572; tentativa 1; estimativa 2501 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T08:20:03-03:00] OK preto/fold_2025/LSTM_Lumped_CalOnly/seed44 em 3.0 min, NSE 0.17537885904312134, épocas 54
+[2026-12-04T08:20:03-03:00] início preto/fold_2025/LSTM_Lumped_RainOnly/seed44 (pid 13016; tentativa 1; estimativa 2498 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T08:23:17-03:00] OK preto/fold_2025/LSTM_Lumped_RainOnly/seed44 em 3.2 min, NSE 0.6133235692977905, épocas 61
+[2026-12-04T08:23:17-03:00] início preto/fold_2025/LSTM_Lumped/seed44 (pid 37196; tentativa 1; estimativa 2503 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T08:26:56-03:00] OK preto/fold_2025/LSTM_Lumped/seed44 em 3.6 min, NSE 0.8360262513160706, épocas 59
+[2026-12-04T08:26:56-03:00] início preto/fold_2025/LSTM_DUH/seed44 (pid 16124; tentativa 1; estimativa 2932 MB, em uso 4002 MB, livre 3510.0 MB)
+[2026-12-04T08:41:31-03:00] OK preto/fold_2025/LSTM_DUH/seed44 em 14.6 min, NSE 0.8015207648277283, épocas 67
+[2026-12-04T09:02:28-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_PeDist/seed44 em 47.0 min, NSE 0.7754731178283691, épocas 47
+[2026-12-04T09:02:29-03:00] início preto/fold_2025/LSTM_DUH_SCS_PeOnly/seed44 (pid 3760; tentativa 1; estimativa 3380 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:04:01-03:00] início preto/fold_2025/LSTM_DUH_Fixed/seed44 (pid 8912; tentativa 1; estimativa 2845 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T09:08:36-03:00] OK preto/fold_2025/LSTM_DUH_Fixed/seed44 em 4.6 min, NSE 0.7731785774230957, épocas 47
+[2026-12-04T09:08:36-03:00] início i0/preto/fold_2021/seed42 (pid 22596; tentativa 1; estimativa 2869 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T09:10:08-03:00] OK i0/preto/fold_2021/seed42 em 1.5 min, NSE None, épocas -
+[2026-12-04T09:10:08-03:00] início i0/preto/fold_2022/seed42 (pid 29104; tentativa 1; estimativa 2869 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T09:11:45-03:00] OK i0/preto/fold_2022/seed42 em 1.6 min, NSE None, épocas -
+[2026-12-04T09:11:45-03:00] início i0/preto/fold_2023/seed42 (pid 41168; tentativa 1; estimativa 2869 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T09:13:11-03:00] OK i0/preto/fold_2023/seed42 em 1.4 min, NSE None, épocas -
+[2026-12-04T09:13:17-03:00] início i0/preto/fold_2024/seed42 (pid 23780; tentativa 1; estimativa 2869 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T09:14:48-03:00] OK i0/preto/fold_2024/seed42 em 1.5 min, NSE None, épocas -
+[2026-12-04T09:14:48-03:00] início i0/preto/fold_2025/seed42 (pid 42944; tentativa 1; estimativa 2869 MB, em uso 3380 MB, livre 4660.0 MB)
+[2026-12-04T09:15:24-03:00] OK preto/fold_2025/LSTM_DUH_SCS_PeOnly/seed44 em 12.9 min, NSE 0.7297179698944092, épocas 29
+[2026-12-04T09:16:05-03:00] OK i0/preto/fold_2025/seed42 em 1.3 min, NSE None, épocas -
+[2026-12-04T09:16:06-03:00] início i0/preto/fold_2021/seed43 (pid 17116; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:17:17-03:00] OK i0/preto/fold_2021/seed43 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:17:18-03:00] início i0/preto/fold_2022/seed43 (pid 36368; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:18:29-03:00] OK i0/preto/fold_2022/seed43 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:18:29-03:00] início i0/preto/fold_2023/seed43 (pid 25188; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:19:41-03:00] OK i0/preto/fold_2023/seed43 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:19:42-03:00] início i0/preto/fold_2024/seed43 (pid 30504; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:20:53-03:00] OK i0/preto/fold_2024/seed43 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:20:53-03:00] início i0/preto/fold_2025/seed43 (pid 42468; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:22:04-03:00] OK i0/preto/fold_2025/seed43 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:22:05-03:00] início i0/preto/fold_2021/seed44 (pid 24672; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:23:16-03:00] OK i0/preto/fold_2021/seed44 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:23:17-03:00] início i0/preto/fold_2022/seed44 (pid 24636; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:24:33-03:00] OK i0/preto/fold_2022/seed44 em 1.3 min, NSE None, épocas -
+[2026-12-04T09:24:34-03:00] início i0/preto/fold_2023/seed44 (pid 23544; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:25:40-03:00] OK i0/preto/fold_2023/seed44 em 1.1 min, NSE None, épocas -
+[2026-12-04T09:25:41-03:00] início i0/preto/fold_2024/seed44 (pid 29352; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:26:57-03:00] OK i0/preto/fold_2024/seed44 em 1.3 min, NSE None, épocas -
+[2026-12-04T09:26:58-03:00] início i0/preto/fold_2025/seed44 (pid 42868; tentativa 1; estimativa 2869 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:28:09-03:00] OK i0/preto/fold_2025/seed44 em 1.2 min, NSE None, épocas -
+[2026-12-04T09:28:10-03:00] início preto/fold_2021/LSTM_L720/seed42 (pid 29060; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:34:11-03:00] OK preto/fold_2021/LSTM_L720/seed42 em 6.0 min, NSE 0.6673446297645569, épocas 55
+[2026-12-04T09:34:12-03:00] início preto/fold_2021/LSTM_PETdist_L720/seed42 (pid 13244; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:47:40-03:00] OK preto/fold_2021/LSTM_PETdist_L720/seed42 em 13.5 min, NSE 0.7517879009246826, épocas 100
+[2026-12-04T09:47:41-03:00] início preto/fold_2022/LSTM_L720/seed42 (pid 29428; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:50:51-03:00] OK preto/fold_2022/LSTM_L720/seed42 em 3.2 min, NSE 0.6092747449874878, épocas 32
+[2026-12-04T09:50:52-03:00] início preto/fold_2022/LSTM_PETdist_L720/seed42 (pid 11772; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T09:58:37-03:00] OK preto/fold_2022/LSTM_PETdist_L720/seed42 em 7.7 min, NSE 0.7858316898345947, épocas 51
+[2026-12-04T09:58:38-03:00] início preto/fold_2023/LSTM_L720/seed42 (pid 36348; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:02:45-03:00] OK preto/fold_2023/LSTM_L720/seed42 em 4.1 min, NSE 0.6146643161773682, épocas 43
+[2026-12-04T10:02:46-03:00] início preto/fold_2023/LSTM_PETdist_L720/seed42 (pid 35312; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:14:23-03:00] OK preto/fold_2023/LSTM_PETdist_L720/seed42 em 11.6 min, NSE 0.638210654258728, épocas 82
+[2026-12-04T10:14:24-03:00] início preto/fold_2024/LSTM_L720/seed42 (pid 27760; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:17:39-03:00] OK preto/fold_2024/LSTM_L720/seed42 em 3.3 min, NSE 0.6699236035346985, épocas 35
+[2026-12-04T10:17:40-03:00] início preto/fold_2024/LSTM_PETdist_L720/seed42 (pid 36336; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:23:56-03:00] OK preto/fold_2024/LSTM_PETdist_L720/seed42 em 6.3 min, NSE 0.749133825302124, épocas 51
+[2026-12-04T10:23:57-03:00] início preto/fold_2025/LSTM_L720/seed42 (pid 40520; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:29:00-03:00] OK preto/fold_2025/LSTM_L720/seed42 em 5.1 min, NSE 0.8226316571235657, épocas 57
+[2026-12-04T10:29:01-03:00] início preto/fold_2025/LSTM_PETdist_L720/seed42 (pid 41496; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:39:20-03:00] OK preto/fold_2025/LSTM_PETdist_L720/seed42 em 10.3 min, NSE 0.9107169508934021, épocas 85
+[2026-12-04T10:39:21-03:00] início preto/fold_2021/LSTM_L720/seed43 (pid 35112; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:45:16-03:00] OK preto/fold_2021/LSTM_L720/seed43 em 5.9 min, NSE 0.7288610935211182, épocas 68
+[2026-12-04T10:45:16-03:00] início preto/fold_2021/LSTM_PETdist_L720/seed43 (pid 42616; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:50:14-03:00] OK preto/fold_2021/LSTM_PETdist_L720/seed43 em 5.0 min, NSE 0.6743119359016418, épocas 39
+[2026-12-04T10:50:15-03:00] início preto/fold_2022/LSTM_L720/seed43 (pid 26952; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T10:54:32-03:00] OK preto/fold_2022/LSTM_L720/seed43 em 4.3 min, NSE 0.736620306968689, épocas 46
+[2026-12-04T10:54:32-03:00] início preto/fold_2022/LSTM_PETdist_L720/seed43 (pid 35348; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:00:27-03:00] OK preto/fold_2022/LSTM_PETdist_L720/seed43 em 5.9 min, NSE 0.8255386352539062, épocas 46
+[2026-12-04T11:00:27-03:00] início preto/fold_2023/LSTM_L720/seed43 (pid 36140; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:06:32-03:00] OK preto/fold_2023/LSTM_L720/seed43 em 6.1 min, NSE 0.7375204563140869, épocas 67
+[2026-12-04T11:06:33-03:00] início preto/fold_2023/LSTM_PETdist_L720/seed43 (pid 5868; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:13:40-03:00] OK preto/fold_2023/LSTM_PETdist_L720/seed43 em 7.1 min, NSE 0.7495396137237549, épocas 55
+[2026-12-04T11:13:40-03:00] início preto/fold_2024/LSTM_L720/seed43 (pid 21296; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:18:34-03:00] OK preto/fold_2024/LSTM_L720/seed43 em 4.9 min, NSE 0.7120662331581116, épocas 56
+[2026-12-04T11:18:35-03:00] início preto/fold_2024/LSTM_PETdist_L720/seed43 (pid 37816; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:24:04-03:00] OK preto/fold_2024/LSTM_PETdist_L720/seed43 em 5.5 min, NSE 0.7711238861083984, épocas 45
+[2026-12-04T11:24:05-03:00] início preto/fold_2025/LSTM_L720/seed43 (pid 18524; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:30:00-03:00] OK preto/fold_2025/LSTM_L720/seed43 em 5.9 min, NSE 0.8505511283874512, épocas 68
+[2026-12-04T11:30:01-03:00] início preto/fold_2025/LSTM_PETdist_L720/seed43 (pid 32708; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:38:17-03:00] OK preto/fold_2025/LSTM_PETdist_L720/seed43 em 8.3 min, NSE 0.856423556804657, épocas 67
+[2026-12-04T11:38:18-03:00] início preto/fold_2021/LSTM_L720/seed44 (pid 41592; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:42:46-03:00] OK preto/fold_2021/LSTM_L720/seed44 em 4.5 min, NSE 0.6901951432228088, épocas 49
+[2026-12-04T11:42:47-03:00] início preto/fold_2021/LSTM_PETdist_L720/seed44 (pid 34768; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:49:56-03:00] OK preto/fold_2021/LSTM_PETdist_L720/seed44 em 7.1 min, NSE 0.6136865615844727, épocas 46
+[2026-12-04T11:49:56-03:00] início preto/fold_2022/LSTM_L720/seed44 (pid 18616; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T11:53:33-03:00] OK preto/fold_2022/LSTM_L720/seed44 em 3.6 min, NSE 0.7411285638809204, épocas 32
+[2026-12-04T11:53:33-03:00] início preto/fold_2022/LSTM_PETdist_L720/seed44 (pid 41160; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:00:52-03:00] OK preto/fold_2022/LSTM_PETdist_L720/seed44 em 7.3 min, NSE 0.7947412729263306, épocas 44
+[2026-12-04T12:00:53-03:00] início preto/fold_2023/LSTM_L720/seed44 (pid 39672; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:08:06-03:00] OK preto/fold_2023/LSTM_L720/seed44 em 7.2 min, NSE 0.6356909275054932, épocas 68
+[2026-12-04T12:08:07-03:00] início preto/fold_2023/LSTM_PETdist_L720/seed44 (pid 6544; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:17:40-03:00] OK preto/fold_2023/LSTM_PETdist_L720/seed44 em 9.5 min, NSE 0.6648829579353333, épocas 49
+[2026-12-04T12:17:41-03:00] início preto/fold_2024/LSTM_L720/seed44 (pid 43228; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:27:39-03:00] OK preto/fold_2024/LSTM_L720/seed44 em 10.0 min, NSE 0.7964615225791931, épocas 105
+[2026-12-04T12:27:40-03:00] início preto/fold_2024/LSTM_PETdist_L720/seed44 (pid 44220; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:34:27-03:00] OK preto/fold_2024/LSTM_PETdist_L720/seed44 em 6.8 min, NSE 0.7554873824119568, épocas 56
+[2026-12-04T12:34:29-03:00] início preto/fold_2025/LSTM_L720/seed44 (pid 13780; tentativa 1; estimativa 6037 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:41:42-03:00] OK preto/fold_2025/LSTM_L720/seed44 em 7.2 min, NSE 0.8448885679244995, épocas 83
+[2026-12-04T12:41:43-03:00] início preto/fold_2025/LSTM_PETdist_L720/seed44 (pid 40280; tentativa 1; estimativa 7551 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:50:35-03:00] OK preto/fold_2025/LSTM_PETdist_L720/seed44 em 8.9 min, NSE 0.8743578195571899, épocas 72
+[2026-12-04T12:50:36-03:00] início preto/fold_2021/Phys_DUH_SCS/seed42 (pid 42076; tentativa 1; estimativa 2247 MB, em uso 0 MB, livre 7948.0 MB)
+[2026-12-04T12:52:08-03:00] início preto/fold_2022/Phys_DUH_SCS/seed42 (pid 38524; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T13:50:22-03:00] OK preto/fold_2021/Phys_DUH_SCS/seed42 em 59.8 min, NSE 0.624093770980835, épocas 150
+[2026-12-04T13:50:23-03:00] início preto/fold_2023/Phys_DUH_SCS/seed42 (pid 26048; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T13:53:52-03:00] OK preto/fold_2022/Phys_DUH_SCS/seed42 em 61.7 min, NSE 0.04870384931564331, épocas 150
+[2026-12-04T13:53:52-03:00] início preto/fold_2024/Phys_DUH_SCS/seed42 (pid 29836; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T14:06:23-03:00] OK preto/fold_2024/Phys_DUH_SCS/seed42 em 12.5 min, NSE -0.26926350593566895, épocas 29
+[2026-12-04T14:06:23-03:00] início preto/fold_2025/Phys_DUH_SCS/seed42 (pid 30064; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T14:59:21-03:00] OK preto/fold_2023/Phys_DUH_SCS/seed42 em 69.0 min, NSE 0.13416439294815063, épocas 150
+[2026-12-04T14:59:21-03:00] início preto/fold_2021/Phys_DUH_SCS/seed43 (pid 41864; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T15:12:02-03:00] OK preto/fold_2025/Phys_DUH_SCS/seed42 em 65.6 min, NSE 0.14490407705307007, épocas 147
+[2026-12-04T15:12:02-03:00] início preto/fold_2022/Phys_DUH_SCS/seed43 (pid 42220; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T15:59:51-03:00] OK preto/fold_2021/Phys_DUH_SCS/seed43 em 60.5 min, NSE 0.6248980760574341, épocas 150
+[2026-12-04T15:59:51-03:00] início preto/fold_2023/Phys_DUH_SCS/seed43 (pid 2020; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T16:12:17-03:00] OK preto/fold_2022/Phys_DUH_SCS/seed43 em 60.2 min, NSE 0.0507817268371582, épocas 150
+[2026-12-04T16:12:17-03:00] início preto/fold_2024/Phys_DUH_SCS/seed43 (pid 42044; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T16:23:25-03:00] OK preto/fold_2024/Phys_DUH_SCS/seed43 em 11.1 min, NSE -0.27278923988342285, épocas 29
+[2026-12-04T16:23:25-03:00] início preto/fold_2025/Phys_DUH_SCS/seed43 (pid 43776; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T16:59:50-03:00] OK preto/fold_2023/Phys_DUH_SCS/seed43 em 60.0 min, NSE 0.13590675592422485, épocas 150
+[2026-12-04T16:59:50-03:00] início preto/fold_2021/Phys_DUH_SCS/seed44 (pid 35636; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T17:18:44-03:00] OK preto/fold_2025/Phys_DUH_SCS/seed43 em 55.3 min, NSE 0.15200525522232056, épocas 145
+[2026-12-04T17:18:44-03:00] início preto/fold_2022/Phys_DUH_SCS/seed44 (pid 39584; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T17:57:12-03:00] OK preto/fold_2021/Phys_DUH_SCS/seed44 em 57.4 min, NSE 0.6251440048217773, épocas 150
+[2026-12-04T17:57:13-03:00] início preto/fold_2023/Phys_DUH_SCS/seed44 (pid 3724; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T18:17:53-03:00] OK preto/fold_2022/Phys_DUH_SCS/seed44 em 59.1 min, NSE 0.04891812801361084, épocas 150
+[2026-12-04T18:17:54-03:00] início preto/fold_2024/Phys_DUH_SCS/seed44 (pid 20316; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T18:29:02-03:00] OK preto/fold_2024/Phys_DUH_SCS/seed44 em 11.1 min, NSE -0.26762497425079346, épocas 29
+[2026-12-04T18:29:02-03:00] início preto/fold_2025/Phys_DUH_SCS/seed44 (pid 5084; tentativa 1; estimativa 2247 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T18:56:47-03:00] OK preto/fold_2023/Phys_DUH_SCS/seed44 em 59.6 min, NSE 0.13509994745254517, épocas 150
+[2026-12-04T18:56:47-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_Baseflow/seed42 (pid 38388; tentativa 1; estimativa 3394 MB, em uso 2247 MB, livre 6370.0 MB)
+[2026-12-04T19:30:20-03:00] OK preto/fold_2025/Phys_DUH_SCS/seed44 em 61.3 min, NSE 0.12344223260879517, épocas 150
+[2026-12-04T19:30:20-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_Baseflow/seed42 (pid 4452; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T20:07:00-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_Baseflow/seed42 em 70.2 min, NSE 0.7026324272155762, épocas 62
+[2026-12-04T20:07:00-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_Baseflow/seed42 (pid 40204; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T20:29:38-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_Baseflow/seed42 em 59.3 min, NSE 0.768265426158905, épocas 47
+[2026-12-04T20:29:38-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_Baseflow/seed42 (pid 30872; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T20:59:05-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_Baseflow/seed42 em 52.1 min, NSE 0.5930060744285583, épocas 42
+[2026-12-04T20:59:06-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_Baseflow/seed42 (pid 34832; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T21:47:23-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_Baseflow/seed42 em 77.7 min, NSE 0.7626495361328125, épocas 67
+[2026-12-04T21:47:23-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_Baseflow/seed43 (pid 29772; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T21:49:00-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_Baseflow/seed42 em 49.9 min, NSE 0.7854824662208557, épocas 42
+[2026-12-04T21:49:00-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_Baseflow/seed43 (pid 17120; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T22:31:13-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_Baseflow/seed43 em 42.2 min, NSE 0.8203940391540527, épocas 34
+[2026-12-04T22:31:14-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_Baseflow/seed43 (pid 41212; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T22:31:54-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_Baseflow/seed43 em 44.5 min, NSE 0.7291057109832764, épocas 38
+[2026-12-04T22:32:46-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_Baseflow/seed43 (pid 46200; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T23:05:33-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_Baseflow/seed43 em 32.8 min, NSE 0.6860503554344177, épocas 29
+[2026-12-04T23:05:33-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_Baseflow/seed43 (pid 29944; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-04T23:52:20-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_Baseflow/seed43 em 81.1 min, NSE 0.58418869972229, épocas 68
+[2026-12-04T23:52:20-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_Baseflow/seed44 (pid 41820; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-05T00:00:31-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_Baseflow/seed43 em 55.0 min, NSE 0.8128947615623474, épocas 48
+[2026-12-05T00:00:31-03:00] início preto/fold_2022/LSTM_DUH_Topmodel_Baseflow/seed44 (pid 25764; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-05T00:46:22-03:00] OK preto/fold_2022/LSTM_DUH_Topmodel_Baseflow/seed44 em 45.8 min, NSE 0.824350118637085, épocas 38
+[2026-12-05T00:46:22-03:00] início preto/fold_2023/LSTM_DUH_Topmodel_Baseflow/seed44 (pid 12296; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-05T01:04:26-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_Baseflow/seed44 em 72.1 min, NSE 0.6563301086425781, épocas 63
+[2026-12-05T01:04:27-03:00] início preto/fold_2024/LSTM_DUH_Topmodel_Baseflow/seed44 (pid 41848; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-05T01:46:17-03:00] OK preto/fold_2024/LSTM_DUH_Topmodel_Baseflow/seed44 em 41.8 min, NSE 0.703137218952179, épocas 37
+[2026-12-05T01:46:17-03:00] início preto/fold_2025/LSTM_DUH_Topmodel_Baseflow/seed44 (pid 29052; tentativa 1; estimativa 3394 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-05T01:56:00-03:00] OK preto/fold_2023/LSTM_DUH_Topmodel_Baseflow/seed44 em 69.6 min, NSE 0.5960173606872559, épocas 58
+[2026-12-05T01:56:01-03:00] início preto/fold_2021/Phys_DUH_Topmodel/seed42 (pid 26432; tentativa 1; estimativa 2082 MB, em uso 3394 MB, livre 4282.0 MB)
+[2026-12-05T02:59:42-03:00] OK preto/fold_2025/LSTM_DUH_Topmodel_Baseflow/seed44 em 73.4 min, NSE 0.8191020488739014, épocas 64
+[2026-12-05T02:59:42-03:00] início preto/fold_2022/Phys_DUH_Topmodel/seed42 (pid 34136; tentativa 1; estimativa 2082 MB, em uso 2082 MB, livre 6256.0 MB)
+[2026-12-05T04:28:58-03:00] OK preto/fold_2021/Phys_DUH_Topmodel/seed42 em 153.0 min, NSE 0.6270835995674133, épocas 150
+[2026-12-05T04:28:58-03:00] início preto/fold_2023/Phys_DUH_Topmodel/seed42 (pid 35640; tentativa 1; estimativa 2082 MB, em uso 2082 MB, livre 6256.0 MB)
+[2026-12-05T05:38:54-03:00] OK preto/fold_2022/Phys_DUH_Topmodel/seed42 em 159.2 min, NSE 0.6532946228981018, épocas 150
+[2026-12-05T05:38:54-03:00] início preto/fold_2024/Phys_DUH_Topmodel/seed42 (pid 8264; tentativa 1; estimativa 2082 MB, em uso 2082 MB, livre 6256.0 MB)
+[2026-12-05T07:07:14-03:00] OK preto/fold_2023/Phys_DUH_Topmodel/seed42 em 158.3 min, NSE 0.42513149976730347, épocas 150
+[2026-12-05T07:07:14-03:00] início preto/fold_2025/Phys_DUH_Topmodel/seed42 (pid 43784; tentativa 1; estimativa 2082 MB, em uso 2082 MB, livre 6256.0 MB)
+[2026-12-05T07:15:30-03:00] OK preto/fold_2024/Phys_DUH_Topmodel/seed42 em 96.6 min, NSE 0.5111863613128662, épocas 98
+[2026-12-05T08:41:06-03:00] OK preto/fold_2025/Phys_DUH_Topmodel/seed42 em 93.9 min, NSE 0.5924128293991089, épocas 124
+[2026-12-05T08:41:06-03:00] fim da lista: feitas 275 de 275; falhas definitivas: []; bloqueadas por dependência: []
+[2026-12-05T14:15:04-03:00] início: lista D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\listas\preto.json, python D:\TTD_SCS_LSTM\.venv\Scripts\python.exe, CUDA_VISIBLE_DEVICES=0, orçamento de VRAM 7400.0 MB, placa rtx3000
+[2026-12-05T14:15:05-03:00] início preto/fold_2021/ABC_lstm/seed42 (pid 47336; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T14:16:36-03:00] início preto/fold_2021/ABC_gru/seed42 (pid 42856; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T14:19:09-03:00] OK preto/fold_2021/ABC_lstm/seed42 em 4.1 min, NSE 0.6391658782958984, épocas 89
+[2026-12-05T14:19:10-03:00] início preto/fold_2021/ABC_transformer/seed42 (pid 39444; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T14:21:02-03:00] OK preto/fold_2021/ABC_gru/seed42 em 4.4 min, NSE 0.6093846559524536, épocas 48
+[2026-12-05T14:21:02-03:00] início preto/fold_2021/ABC_dlinear/seed42 (pid 41472; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:21:17-03:00] OK preto/fold_2021/ABC_dlinear/seed42 em 0.3 min, NSE 0.7041193246841431, épocas 34
+[2026-12-05T14:22:34-03:00] início preto/fold_2021/ABC_mlp/seed42 (pid 21664; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:22:49-03:00] OK preto/fold_2021/ABC_mlp/seed42 em 0.3 min, NSE 0.6986693143844604, épocas 29
+[2026-12-05T14:24:06-03:00] início preto/fold_2022/ABC_dlinear/seed42 (pid 45928; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:24:21-03:00] OK preto/fold_2022/ABC_dlinear/seed42 em 0.3 min, NSE 0.7560758590698242, épocas 34
+[2026-12-05T14:25:02-03:00] OK preto/fold_2021/ABC_transformer/seed42 em 5.9 min, NSE 0.6579180359840393, épocas 42
+[2026-12-05T14:25:02-03:00] início preto/fold_2022/ABC_lstm/seed42 (pid 36280; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T14:26:34-03:00] início preto/fold_2022/ABC_gru/seed42 (pid 43368; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4193.0 MB)
+[2026-12-05T14:27:10-03:00] OK preto/fold_2022/ABC_lstm/seed42 em 2.1 min, NSE 0.7900181412696838, épocas 59
+[2026-12-05T14:28:06-03:00] início preto/fold_2022/ABC_transformer/seed42 (pid 43316; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4039.0 MB)
+[2026-12-05T14:28:16-03:00] OK preto/fold_2022/ABC_gru/seed42 em 1.7 min, NSE 0.8225646615028381, épocas 33
+[2026-12-05T14:29:38-03:00] início preto/fold_2022/ABC_mlp/seed42 (pid 31724; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:29:53-03:00] OK preto/fold_2022/ABC_mlp/seed42 em 0.3 min, NSE 0.7769715785980225, épocas 30
+[2026-12-05T14:31:10-03:00] início preto/fold_2023/ABC_dlinear/seed42 (pid 13752; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:31:25-03:00] OK preto/fold_2023/ABC_dlinear/seed42 em 0.3 min, NSE 0.6796218156814575, épocas 33
+[2026-12-05T14:32:11-03:00] OK preto/fold_2022/ABC_transformer/seed42 em 4.1 min, NSE 0.8563956618309021, épocas 35
+[2026-12-05T14:32:11-03:00] início preto/fold_2023/ABC_lstm/seed42 (pid 6808; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T14:33:43-03:00] início preto/fold_2023/ABC_gru/seed42 (pid 11896; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T14:36:47-03:00] OK preto/fold_2023/ABC_lstm/seed42 em 4.6 min, NSE 0.6256456971168518, épocas 91
+[2026-12-05T14:36:47-03:00] início preto/fold_2023/ABC_transformer/seed42 (pid 43024; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T14:39:26-03:00] OK preto/fold_2023/ABC_gru/seed42 em 5.7 min, NSE 0.6505441665649414, épocas 60
+[2026-12-05T14:39:26-03:00] início preto/fold_2023/ABC_mlp/seed42 (pid 4504; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:39:46-03:00] OK preto/fold_2023/ABC_mlp/seed42 em 0.3 min, NSE 0.6769101023674011, épocas 56
+[2026-12-05T14:40:58-03:00] início preto/fold_2024/ABC_dlinear/seed42 (pid 38000; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:41:13-03:00] OK preto/fold_2024/ABC_dlinear/seed42 em 0.3 min, NSE 0.7201005816459656, épocas 44
+[2026-12-05T14:42:30-03:00] início preto/fold_2024/ABC_mlp/seed42 (pid 40984; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:42:45-03:00] OK preto/fold_2024/ABC_mlp/seed42 em 0.3 min, NSE 0.7297288179397583, épocas 40
+[2026-12-05T14:44:02-03:00] início preto/fold_2025/ABC_dlinear/seed42 (pid 30960; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:44:17-03:00] OK preto/fold_2025/ABC_dlinear/seed42 em 0.3 min, NSE 0.7960855960845947, épocas 32
+[2026-12-05T14:44:58-03:00] OK preto/fold_2023/ABC_transformer/seed42 em 8.2 min, NSE 0.6662001609802246, épocas 56
+[2026-12-05T14:44:58-03:00] início preto/fold_2024/ABC_lstm/seed42 (pid 45432; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T14:46:30-03:00] início preto/fold_2024/ABC_gru/seed42 (pid 43776; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4193.0 MB)
+[2026-12-05T14:47:42-03:00] OK preto/fold_2024/ABC_lstm/seed42 em 2.7 min, NSE 0.6818118095397949, épocas 70
+[2026-12-05T14:48:02-03:00] início preto/fold_2024/ABC_transformer/seed42 (pid 6420; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4039.0 MB)
+[2026-12-05T14:51:01-03:00] OK preto/fold_2024/ABC_gru/seed42 em 4.5 min, NSE 0.6947983503341675, épocas 50
+[2026-12-05T14:51:01-03:00] início preto/fold_2025/ABC_mlp/seed42 (pid 9516; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:51:16-03:00] OK preto/fold_2025/ABC_mlp/seed42 em 0.3 min, NSE 0.7910077571868896, épocas 28
+[2026-12-05T14:52:33-03:00] início preto/fold_2021/ABC_dlinear/seed43 (pid 46328; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:52:48-03:00] OK preto/fold_2021/ABC_dlinear/seed43 em 0.3 min, NSE 0.7019140720367432, épocas 32
+[2026-12-05T14:53:24-03:00] OK preto/fold_2024/ABC_transformer/seed42 em 5.4 min, NSE 0.7070770263671875, épocas 31
+[2026-12-05T14:53:24-03:00] início preto/fold_2025/ABC_lstm/seed42 (pid 46760; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T14:54:56-03:00] início preto/fold_2025/ABC_gru/seed42 (pid 46164; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T14:55:27-03:00] OK preto/fold_2025/ABC_lstm/seed42 em 2.0 min, NSE 0.7394543886184692, épocas 61
+[2026-12-05T14:56:29-03:00] início preto/fold_2025/ABC_transformer/seed42 (pid 27068; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T14:57:35-03:00] OK preto/fold_2025/ABC_gru/seed42 em 2.6 min, NSE 0.8209047913551331, épocas 45
+[2026-12-05T14:58:01-03:00] início preto/fold_2021/ABC_mlp/seed43 (pid 19364; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:58:16-03:00] OK preto/fold_2021/ABC_mlp/seed43 em 0.3 min, NSE 0.697911262512207, épocas 37
+[2026-12-05T14:59:33-03:00] início preto/fold_2022/ABC_dlinear/seed43 (pid 44272; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T14:59:48-03:00] OK preto/fold_2022/ABC_dlinear/seed43 em 0.3 min, NSE 0.7618982791900635, épocas 35
+[2026-12-05T15:01:05-03:00] início preto/fold_2022/ABC_mlp/seed43 (pid 47504; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:01:20-03:00] OK preto/fold_2022/ABC_mlp/seed43 em 0.3 min, NSE 0.7516582012176514, épocas 29
+[2026-12-05T15:01:25-03:00] OK preto/fold_2025/ABC_transformer/seed42 em 4.9 min, NSE 0.8167467713356018, épocas 38
+[2026-12-05T15:01:25-03:00] início preto/fold_2021/ABC_lstm/seed43 (pid 41972; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:02:58-03:00] início preto/fold_2021/ABC_gru/seed43 (pid 32460; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T15:03:03-03:00] OK preto/fold_2021/ABC_lstm/seed43 em 1.6 min, NSE 0.6260071396827698, épocas 53
+[2026-12-05T15:04:30-03:00] início preto/fold_2021/ABC_transformer/seed43 (pid 34772; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T15:07:54-03:00] OK preto/fold_2021/ABC_gru/seed43 em 4.9 min, NSE 0.6610338091850281, épocas 75
+[2026-12-05T15:07:54-03:00] início preto/fold_2023/ABC_dlinear/seed43 (pid 32064; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:08:10-03:00] OK preto/fold_2023/ABC_dlinear/seed43 em 0.3 min, NSE 0.655841052532196, épocas 36
+[2026-12-05T15:09:26-03:00] início preto/fold_2023/ABC_mlp/seed43 (pid 36764; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:09:47-03:00] OK preto/fold_2023/ABC_mlp/seed43 em 0.3 min, NSE 0.596991777420044, épocas 49
+[2026-12-05T15:10:12-03:00] OK preto/fold_2021/ABC_transformer/seed43 em 5.7 min, NSE 0.6978856325149536, épocas 30
+[2026-12-05T15:10:12-03:00] início preto/fold_2022/ABC_lstm/seed43 (pid 30668; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:11:34-03:00] OK preto/fold_2022/ABC_lstm/seed43 em 1.4 min, NSE 0.725244402885437, épocas 41
+[2026-12-05T15:11:34-03:00] início preto/fold_2022/ABC_gru/seed43 (pid 3728; tentativa 1; estimativa 3200 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:13:06-03:00] início preto/fold_2022/ABC_transformer/seed43 (pid 14916; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4039.0 MB)
+[2026-12-05T15:15:09-03:00] OK preto/fold_2022/ABC_gru/seed43 em 3.6 min, NSE 0.7839242219924927, épocas 61
+[2026-12-05T15:15:09-03:00] início preto/fold_2024/ABC_dlinear/seed43 (pid 37588; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:15:24-03:00] OK preto/fold_2024/ABC_dlinear/seed43 em 0.3 min, NSE 0.7080456018447876, épocas 42
+[2026-12-05T15:16:41-03:00] início preto/fold_2024/ABC_mlp/seed43 (pid 46920; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:16:56-03:00] OK preto/fold_2024/ABC_mlp/seed43 em 0.3 min, NSE 0.7226100564002991, épocas 38
+[2026-12-05T15:18:13-03:00] início preto/fold_2025/ABC_dlinear/seed43 (pid 38272; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:18:34-03:00] OK preto/fold_2025/ABC_dlinear/seed43 em 0.3 min, NSE 0.7683517932891846, épocas 70
+[2026-12-05T15:19:45-03:00] início preto/fold_2025/ABC_mlp/seed43 (pid 19792; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:20:00-03:00] OK preto/fold_2025/ABC_mlp/seed43 em 0.3 min, NSE 0.7543721199035645, épocas 30
+[2026-12-05T15:20:16-03:00] OK preto/fold_2022/ABC_transformer/seed43 em 7.2 min, NSE 0.8645731210708618, épocas 51
+[2026-12-05T15:20:16-03:00] início preto/fold_2023/ABC_lstm/seed43 (pid 42808; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:21:48-03:00] início preto/fold_2023/ABC_gru/seed43 (pid 17612; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T15:24:27-03:00] OK preto/fold_2023/ABC_lstm/seed43 em 4.2 min, NSE 0.7087546586990356, épocas 85
+[2026-12-05T15:24:27-03:00] início preto/fold_2023/ABC_transformer/seed43 (pid 41672; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T15:29:49-03:00] OK preto/fold_2023/ABC_gru/seed43 em 8.0 min, NSE 0.7222672700881958, épocas 83
+[2026-12-05T15:29:50-03:00] início preto/fold_2021/ABC_dlinear/seed44 (pid 43544; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:30:05-03:00] OK preto/fold_2021/ABC_dlinear/seed44 em 0.3 min, NSE 0.7119947075843811, épocas 32
+[2026-12-05T15:31:22-03:00] início preto/fold_2021/ABC_mlp/seed44 (pid 23180; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:31:37-03:00] OK preto/fold_2021/ABC_mlp/seed44 em 0.3 min, NSE 0.664871096611023, épocas 27
+[2026-12-05T15:32:54-03:00] início preto/fold_2022/ABC_dlinear/seed44 (pid 46972; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:33:09-03:00] OK preto/fold_2022/ABC_dlinear/seed44 em 0.3 min, NSE 0.769256591796875, épocas 36
+[2026-12-05T15:33:30-03:00] OK preto/fold_2023/ABC_transformer/seed43 em 9.0 min, NSE 0.6930835247039795, épocas 50
+[2026-12-05T15:33:30-03:00] início preto/fold_2024/ABC_lstm/seed43 (pid 23076; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:35:02-03:00] início preto/fold_2024/ABC_gru/seed43 (pid 8428; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4193.0 MB)
+[2026-12-05T15:36:49-03:00] OK preto/fold_2024/ABC_lstm/seed43 em 3.3 min, NSE 0.747330904006958, épocas 79
+[2026-12-05T15:36:50-03:00] início preto/fold_2024/ABC_transformer/seed43 (pid 42380; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4039.0 MB)
+[2026-12-05T15:41:57-03:00] OK preto/fold_2024/ABC_gru/seed43 em 6.9 min, NSE 0.7303159236907959, épocas 76
+[2026-12-05T15:41:57-03:00] início preto/fold_2022/ABC_mlp/seed44 (pid 14832; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:42:17-03:00] OK preto/fold_2022/ABC_mlp/seed44 em 0.3 min, NSE 0.7103990912437439, épocas 42
+[2026-12-05T15:43:29-03:00] início preto/fold_2023/ABC_dlinear/seed44 (pid 35324; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:43:44-03:00] OK preto/fold_2023/ABC_dlinear/seed44 em 0.3 min, NSE 0.6561699509620667, épocas 33
+[2026-12-05T15:44:15-03:00] OK preto/fold_2024/ABC_transformer/seed43 em 7.4 min, NSE 0.7205690145492554, épocas 37
+[2026-12-05T15:44:15-03:00] início preto/fold_2025/ABC_lstm/seed43 (pid 25780; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:45:47-03:00] início preto/fold_2025/ABC_gru/seed43 (pid 39348; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T15:48:52-03:00] OK preto/fold_2025/ABC_lstm/seed43 em 4.6 min, NSE 0.7934746742248535, épocas 89
+[2026-12-05T15:48:52-03:00] início preto/fold_2025/ABC_transformer/seed43 (pid 45196; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T15:52:11-03:00] OK preto/fold_2025/ABC_gru/seed43 em 6.4 min, NSE 0.7864147424697876, épocas 65
+[2026-12-05T15:52:12-03:00] início preto/fold_2023/ABC_mlp/seed44 (pid 42964; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:52:32-03:00] OK preto/fold_2023/ABC_mlp/seed44 em 0.3 min, NSE 0.6195262670516968, épocas 41
+[2026-12-05T15:53:44-03:00] início preto/fold_2024/ABC_dlinear/seed44 (pid 44912; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:53:59-03:00] OK preto/fold_2024/ABC_dlinear/seed44 em 0.3 min, NSE 0.7007268667221069, épocas 34
+[2026-12-05T15:55:00-03:00] OK preto/fold_2025/ABC_transformer/seed43 em 6.1 min, NSE 0.8164733648300171, épocas 37
+[2026-12-05T15:55:00-03:00] início preto/fold_2021/ABC_lstm/seed44 (pid 16152; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T15:56:33-03:00] início preto/fold_2021/ABC_gru/seed44 (pid 14812; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T15:56:43-03:00] OK preto/fold_2021/ABC_lstm/seed44 em 1.7 min, NSE 0.5885789394378662, épocas 55
+[2026-12-05T15:58:05-03:00] início preto/fold_2021/ABC_transformer/seed44 (pid 34928; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T15:59:12-03:00] OK preto/fold_2021/ABC_gru/seed44 em 2.6 min, NSE 0.6595775485038757, épocas 51
+[2026-12-05T15:59:37-03:00] início preto/fold_2024/ABC_mlp/seed44 (pid 4808; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T15:59:58-03:00] OK preto/fold_2024/ABC_mlp/seed44 em 0.3 min, NSE 0.7392145991325378, épocas 48
+[2026-12-05T16:01:10-03:00] início preto/fold_2025/ABC_dlinear/seed44 (pid 47704; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T16:01:25-03:00] OK preto/fold_2025/ABC_dlinear/seed44 em 0.3 min, NSE 0.7496870756149292, épocas 30
+[2026-12-05T16:02:42-03:00] início preto/fold_2025/ABC_mlp/seed44 (pid 44168; tentativa 1; estimativa 800 MB, em uso 3200 MB, livre 3449.0 MB)
+[2026-12-05T16:02:57-03:00] OK preto/fold_2025/ABC_mlp/seed44 em 0.3 min, NSE 0.80292147397995, épocas 39
+[2026-12-05T16:03:43-03:00] OK preto/fold_2021/ABC_transformer/seed44 em 5.6 min, NSE 0.7103767395019531, épocas 44
+[2026-12-05T16:03:43-03:00] início preto/fold_2022/ABC_lstm/seed44 (pid 41920; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T16:04:55-03:00] OK preto/fold_2022/ABC_lstm/seed44 em 1.2 min, NSE 0.6447653770446777, épocas 37
+[2026-12-05T16:04:55-03:00] início preto/fold_2022/ABC_gru/seed44 (pid 44116; tentativa 1; estimativa 3200 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T16:06:27-03:00] início preto/fold_2022/ABC_transformer/seed44 (pid 16872; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4039.0 MB)
+[2026-12-05T16:06:32-03:00] OK preto/fold_2022/ABC_gru/seed44 em 1.6 min, NSE 0.8061922788619995, épocas 38
+[2026-12-05T16:11:28-03:00] OK preto/fold_2022/ABC_transformer/seed44 em 5.0 min, NSE 0.8547464609146118, épocas 44
+[2026-12-05T16:11:28-03:00] início preto/fold_2023/ABC_lstm/seed44 (pid 44564; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T16:13:00-03:00] início preto/fold_2023/ABC_gru/seed44 (pid 32452; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T16:13:26-03:00] OK preto/fold_2023/ABC_lstm/seed44 em 2.0 min, NSE 0.5602080821990967, épocas 57
+[2026-12-05T16:14:32-03:00] início preto/fold_2023/ABC_transformer/seed44 (pid 46760; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4037.0 MB)
+[2026-12-05T16:17:01-03:00] OK preto/fold_2023/ABC_gru/seed44 em 4.0 min, NSE 0.6403051614761353, épocas 60
+[2026-12-05T16:21:42-03:00] OK preto/fold_2023/ABC_transformer/seed44 em 7.2 min, NSE 0.7255536317825317, épocas 45
+[2026-12-05T16:21:42-03:00] início preto/fold_2024/ABC_lstm/seed44 (pid 42888; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T16:23:14-03:00] início preto/fold_2024/ABC_gru/seed44 (pid 34984; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4193.0 MB)
+[2026-12-05T16:23:50-03:00] OK preto/fold_2024/ABC_lstm/seed44 em 2.1 min, NSE 0.7482116222381592, épocas 62
+[2026-12-05T16:24:46-03:00] início preto/fold_2024/ABC_transformer/seed44 (pid 40892; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4039.0 MB)
+[2026-12-05T16:25:53-03:00] OK preto/fold_2024/ABC_gru/seed44 em 2.6 min, NSE 0.7066138982772827, épocas 41
+[2026-12-05T16:29:26-03:00] OK preto/fold_2024/ABC_transformer/seed44 em 4.7 min, NSE 0.7073283195495605, épocas 34
+[2026-12-05T16:29:26-03:00] início preto/fold_2025/ABC_lstm/seed44 (pid 36548; tentativa 1; estimativa 3000 MB, em uso 0 MB, livre 7798.0 MB)
+[2026-12-05T16:30:58-03:00] início preto/fold_2025/ABC_gru/seed44 (pid 43808; tentativa 1; estimativa 3200 MB, em uso 3000 MB, livre 4191.0 MB)
+[2026-12-05T16:31:08-03:00] OK preto/fold_2025/ABC_lstm/seed44 em 1.7 min, NSE 0.8044447898864746, épocas 54
+[2026-12-05T16:32:31-03:00] início preto/fold_2025/ABC_transformer/seed44 (pid 33948; tentativa 1; estimativa 3200 MB, em uso 3200 MB, livre 4035.0 MB)
+[2026-12-05T16:32:41-03:00] OK preto/fold_2025/ABC_gru/seed44 em 1.7 min, NSE 0.795906662940979, épocas 41
+[2026-12-05T16:37:13-03:00] OK preto/fold_2025/ABC_transformer/seed44 em 4.7 min, NSE 0.7697895765304565, épocas 37
+[2026-12-05T16:37:13-03:00] fim da lista: feitas 350 de 350; falhas definitivas: []; bloqueadas por dependência: []

@@ -1,0 +1,27 @@
+======================================================================
+  CV anual do P1: uma rodada
+======================================================================
+
+Device: cuda (NVIDIA RTX 3000 Ada Generation Laptop GPU)
+Pacote: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\vendor\ttd_scs_lstm\__init__.py
+Seed: 42
+Dataset: D:\Artigo_JOH\artigo_simulacao\nova_versao\preto_dados\dataset_v2c\folds\fold_2021.h5
+Modelo: lstm_duh_base_topmodel_peonly
+Lookback: 240h | Horizon: 1h | Epochs: 2 | Batch: 512 | Patience: 2
+
+Carregando dados...
+  Train: 23,834 samples (fora pela máscara: 0)
+  Val: 8,432 samples (fora pela máscara: 0)
+  Test: 8,068 samples
+  Ottobacias: 182
+
+============================================================
+  Modelo: LSTM_DUH_Base_Topmodel_PeOnly
+  Parametros: 101,767
+============================================================
+Training LSTM_DUH_Base_Topmodel_PeOnly:   0%|          | 0/2 [00:00<?, ?it/s]Training LSTM_DUH_Base_Topmodel_PeOnly:   0%|          | 0/2 [01:15<?, ?it/s, loss=47.7911, val_nse=-0.072, s/ep=70.5]Training LSTM_DUH_Base_Topmodel_PeOnly:  50%|#####     | 1/2 [01:15<01:15, 75.77s/it, loss=47.7911, val_nse=-0.072, s/ep=70.5]Training LSTM_DUH_Base_Topmodel_PeOnly:  50%|#####     | 1/2 [02:26<01:15, 75.77s/it, loss=15.7359, val_nse=0.387, s/ep=65.8] Training LSTM_DUH_Base_Topmodel_PeOnly: 100%|##########| 2/2 [02:26<00:00, 72.90s/it, loss=15.7359, val_nse=0.387, s/ep=65.8]Training LSTM_DUH_Base_Topmodel_PeOnly: 100%|##########| 2/2 [02:26<00:00, 73.33s/it, loss=15.7359, val_nse=0.387, s/ep=65.8]
+
+  Test NSE (horas pontuadas, 8068 de 8068): 0.4384; todas as horas: 0.4384
+  Learned params: {'topmodel_m': 29.3963565826416, 'topmodel_T_0': 0.012796887196600437, 'topmodel_sigmoid_temp': 5.08027458190918, 'topmodel_S_bar_init_fixed': 70.0, 'tc_scale': 1.6458755731582642, 'sigma': 3.96338152885437}
+
+[OK] Resultados salvos em: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\runs_teste\t1\preto\fold_2021\LSTM_DUH_Topmodel_PeOnly\seed42 | NSE@1h=0.4384

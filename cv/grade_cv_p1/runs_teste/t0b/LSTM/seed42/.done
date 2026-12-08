@@ -1,0 +1,14 @@
+{
+  "id": "t0b/LSTM/seed42",
+  "quando": "2026-12-02T19:35:13-03:00",
+  "segundos": 115.1,
+  "nse": 0.7292888164520264,
+  "gpu": "NVIDIA RTX 3000 Ada Generation Laptop GPU",
+  "epochs_trained": 39,
+  "model_type": "lstm",
+  "seed": 42,
+  "lookback": 240,
+  "data_path": "D:\\TTD_SCS_LSTM\\ablacao_skill\\data\\dataset_58585000_telem.h5",
+  "fold_sha256": "e0024964f97a33a307dc9d051d9205bf6fccb7a42527f49eb03813648dec39bb",
+  "saida": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\runs_teste\\t0b\\LSTM\\seed42"
+}

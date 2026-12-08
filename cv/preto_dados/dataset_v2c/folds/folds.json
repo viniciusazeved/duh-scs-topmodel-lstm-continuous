@@ -1,0 +1,242 @@
+{
+  "origem": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\preto_dados\\dataset_v2c\\dataset_58585000_v2.h5",
+  "regra": "teste no ano Y (2021 a 2025); validacao no ano Y+1, ciclica (2025 valida em 2021); treino nos 3 anos restantes; cada split com a grade inteira da forcante (2020 a 2025) e a vazao so nos anos do split; sem vao de NaN",
+  "convencao_vazao": "utc",
+  "criterios_sha256": "620d14d9bdb75a7110785bb569d632cba3584589cae99bad9c34c59259c49762",
+  "folds": {
+    "2021": {
+      "test": {
+        "anos": [
+          2021
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8068,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 65.46967315673828
+      },
+      "val": {
+        "anos": [
+          2022
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8432,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 81.0762710571289
+      },
+      "train": {
+        "anos": [
+          2023,
+          2024,
+          2025
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 26304,
+        "horas_com_vazao": 23834,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 61.78975296020508
+      },
+      "arquivo": {
+        "nome": "fold_2021.h5",
+        "sha256": "ce68986bcc269ddb8ccd9c76ddde5c181b3839745aff6370346cdf1edafe82c8",
+        "mb": 35.77
+      }
+    },
+    "2022": {
+      "test": {
+        "anos": [
+          2022
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8432,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 81.0762710571289
+      },
+      "val": {
+        "anos": [
+          2023
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 6694,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 66.9754409790039
+      },
+      "train": {
+        "anos": [
+          2021,
+          2024,
+          2025
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 26304,
+        "horas_com_vazao": 25208,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 61.590476989746094
+      },
+      "arquivo": {
+        "nome": "fold_2022.h5",
+        "sha256": "539bd340333dbd9ac0ab1e166de304bba660007acd90f7ab971fd0a45b5b6df3",
+        "mb": 35.77
+      }
+    },
+    "2023": {
+      "test": {
+        "anos": [
+          2023
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 6694,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 66.9754409790039
+      },
+      "val": {
+        "anos": [
+          2024
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8784,
+        "horas_com_vazao": 8752,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 65.21324920654297
+      },
+      "train": {
+        "anos": [
+          2021,
+          2022,
+          2025
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 26280,
+        "horas_com_vazao": 24888,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 66.91825103759766
+      },
+      "arquivo": {
+        "nome": "fold_2023.h5",
+        "sha256": "7b847d8519c76f27558209905c8faabe1baef852eceb59906cf249262641ae1f",
+        "mb": 35.77
+      }
+    },
+    "2024": {
+      "test": {
+        "anos": [
+          2024
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8784,
+        "horas_com_vazao": 8752,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 65.21324920654297
+      },
+      "val": {
+        "anos": [
+          2025
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8388,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 54.079280853271484
+      },
+      "train": {
+        "anos": [
+          2021,
+          2022,
+          2023
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 26280,
+        "horas_com_vazao": 23194,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 71.57791137695312
+      },
+      "arquivo": {
+        "nome": "fold_2024.h5",
+        "sha256": "9d38d07f675a94629f386fe1643c374d52a61c8d7285ab7dc1c5b221d6fdf56d",
+        "mb": 35.77
+      }
+    },
+    "2025": {
+      "test": {
+        "anos": [
+          2025
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8388,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 54.079280853271484
+      },
+      "val": {
+        "anos": [
+          2021
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8068,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 65.46967315673828
+      },
+      "train": {
+        "anos": [
+          2022,
+          2023,
+          2024
+        ],
+        "horas_grade": 52608,
+        "horas_anos_split": 26304,
+        "horas_com_vazao": 23878,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 71.30894470214844
+      },
+      "arquivo": {
+        "nome": "fold_2025.h5",
+        "sha256": "5008f6b85024f4e5fcff5db8124328b0a974e5d5ef1d5e22e859e852bb1fc762",
+        "mb": 35.77
+      }
+    }
+  },
+  "base": {
+    "arquivo": "dataset_58585000_v2.h5",
+    "sha256": "af02fa7d1b40305c11d3d2c09a92e561a4763e477ef60b1db57482a2c160ded5",
+    "mb": 12.22,
+    "splits": {
+      "train": {
+        "anos": [
+          2021,
+          2022,
+          2023
+        ],
+        "horas_grade": 35064,
+        "horas_anos_split": 26280,
+        "horas_com_vazao": 23194,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 71.57791137695312
+      },
+      "val": {
+        "anos": [
+          2024
+        ],
+        "horas_grade": 8784,
+        "horas_anos_split": 8784,
+        "horas_com_vazao": 8752,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 65.21324920654297
+      },
+      "test": {
+        "anos": [
+          2025
+        ],
+        "horas_grade": 8760,
+        "horas_anos_split": 8760,
+        "horas_com_vazao": 8388,
+        "horas_pulso_com_vazao": 0,
+        "q_media_m3s": 54.079280853271484
+      }
+    }
+  }
+}

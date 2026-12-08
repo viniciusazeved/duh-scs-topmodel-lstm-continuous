@@ -1,0 +1,26 @@
+{
+  "config": {
+    "modo": "B",
+    "canais": [
+      "log1p(chuva media areal)",
+      "hora/23",
+      "(mes-1)/11"
+    ],
+    "lookback": 240,
+    "horizon": 1,
+    "epochs": 150,
+    "patience": 25,
+    "batch_size": 1024,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "grad_clip": 1.0,
+    "dropout": 0.1,
+    "use_deterministic_algorithms": true
+  },
+  "model_types": [
+    "mlp"
+  ],
+  "seed": 44,
+  "timestamp": "20261206_154920",
+  "data_path": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\jg_dados\\dataset_v2c3\\folds\\fold_2018.h5"
+}

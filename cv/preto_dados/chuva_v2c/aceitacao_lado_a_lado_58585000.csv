@@ -1,0 +1,13 @@
+ano,forcante,periodo,A1_meses_fora,A2_razao,A2_passa,A3_jun_set_mm,A3_limite_mm,A3_passa,A3_decisivo,A4_P_menos_Q_mm,A4_cobertura_q,A4_passa,P_ano_mm,mediana_grades_mm
+2020,V2c_P,lead-in (so relato),2020-04 (0.46),1.123,True,146.6,195.9,True,False,,0.4447,,1937.0,1725.4
+2021,V2c_P,decisivo,nenhum,1.011,True,115.7,206.0,True,False,,0.921,,1563.3,1546.6
+2022,V2c_P,decisivo,nenhum,1.084,True,155.6,255.3,True,False,903.7,0.9626,True,1724.4,1590.2
+2023,V2c_P,decisivo,nenhum,0.995,True,119.3,176.4,True,False,,0.7642,,1706.5,1715.7
+2024,V2c_P,decisivo,nenhum,1.119,True,78.9,155.1,True,True,1078.1,0.9964,True,1740.3,1555.8
+2025,V2c_P,decisivo,nenhum,1.128,True,118.8,151.0,True,False,793.0,0.9572,True,1129.3,1001.3
+2020,V2_P,lead-in (so relato),2020-04 (0.46),1.123,True,146.6,195.9,True,False,,0.4447,,1937.0,1725.4
+2021,V2_P,decisivo,nenhum,1.017,True,115.7,206.0,True,False,,0.921,,1573.6,1546.6
+2022,V2_P,decisivo,nenhum,1.092,True,155.6,255.3,True,False,915.6,0.9626,True,1736.3,1590.2
+2023,V2_P,decisivo,nenhum,1.0,True,119.3,176.4,True,False,,0.7642,,1716.3,1715.7
+2024,V2_P,decisivo,nenhum,1.118,True,78.9,155.1,True,True,1077.9,0.9964,True,1740.1,1555.8
+2025,V2_P,decisivo,nenhum,1.128,True,118.8,151.0,True,False,792.7,0.9572,True,1129.0,1001.3

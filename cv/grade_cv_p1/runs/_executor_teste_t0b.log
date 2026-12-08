@@ -1,0 +1,4 @@
+[2026-12-02T19:33:18-03:00] início: lista D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\listas\teste_t0b.json, python D:\TTD_SCS_LSTM\.venv\Scripts\python.exe, CUDA_VISIBLE_DEVICES=0
+[2026-12-02T19:33:18-03:00] início t0b/LSTM/seed42 (pid 7108; tentativa 1)
+[2026-12-02T19:35:13-03:00] OK t0b/LSTM/seed42 em 1.9 min, NSE 0.7292888164520264, épocas 39
+[2026-12-02T19:35:13-03:00] fim da lista: feitas 1 de 1; falhas definitivas: []

@@ -1,0 +1,27 @@
+======================================================================
+  CV anual do P1: uma rodada
+======================================================================
+
+Device: cuda (NVIDIA RTX 3000 Ada Generation Laptop GPU)
+Pacote: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\vendor\ttd_scs_lstm\__init__.py
+Seed: 43
+Dataset: D:\Artigo_JOH\artigo_simulacao\nova_versao\preto_dados\dataset_v2c\folds\fold_2021.h5
+Modelo: lstm_duh_base_topmodel_peonly
+Lookback: 240h | Horizon: 1h | Epochs: 2 | Batch: 512 | Patience: 2
+
+Carregando dados...
+  Train: 23,834 samples (fora pela máscara: 0)
+  Val: 8,432 samples (fora pela máscara: 0)
+  Test: 8,068 samples
+  Ottobacias: 182
+
+============================================================
+  Modelo: LSTM_DUH_Base_Topmodel_PeOnly
+  Parametros: 101,767
+============================================================
+Training LSTM_DUH_Base_Topmodel_PeOnly:   0%|          | 0/2 [00:00<?, ?it/s]Training LSTM_DUH_Base_Topmodel_PeOnly:   0%|          | 0/2 [01:30<?, ?it/s, loss=45.3214, val_nse=0.240, s/ep=84.2]Training LSTM_DUH_Base_Topmodel_PeOnly:  50%|#####     | 1/2 [01:30<01:30, 90.38s/it, loss=45.3214, val_nse=0.240, s/ep=84.2]Training LSTM_DUH_Base_Topmodel_PeOnly:  50%|#####     | 1/2 [02:58<01:30, 90.38s/it, loss=15.1074, val_nse=0.730, s/ep=81.7]Training LSTM_DUH_Base_Topmodel_PeOnly: 100%|##########| 2/2 [02:58<00:00, 88.92s/it, loss=15.1074, val_nse=0.730, s/ep=81.7]Training LSTM_DUH_Base_Topmodel_PeOnly: 100%|##########| 2/2 [02:58<00:00, 89.14s/it, loss=15.1074, val_nse=0.730, s/ep=81.7]
+
+  Test NSE (horas pontuadas, 8068 de 8068): 0.5921; todas as horas: 0.5921
+  Learned params: {'topmodel_m': 25.076818466186523, 'topmodel_T_0': 0.01123249065130949, 'topmodel_sigmoid_temp': 5.385204792022705, 'topmodel_S_bar_init_fixed': 70.0, 'tc_scale': 1.7413626909255981, 'sigma': 3.985759973526001}
+
+[OK] Resultados salvos em: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\runs_teste\par\preto\fold_2021\LSTM_DUH_Topmodel_PeOnly\seed43 | NSE@1h=0.5921

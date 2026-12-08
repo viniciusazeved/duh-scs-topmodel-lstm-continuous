@@ -1,0 +1,6 @@
+[2026-12-02T20:26:27-03:00] início: lista D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\listas\teste_par.json, python D:\TTD_SCS_LSTM\.venv\Scripts\python.exe, CUDA_VISIBLE_DEVICES=0, orçamento de VRAM None MB, placa None
+[2026-12-02T20:26:27-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed42 (pid 35488; tentativa 1)
+[2026-12-02T20:26:27-03:00] início preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed43 (pid 31088; tentativa 1)
+[2026-12-02T20:29:52-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed42 em 3.4 min, NSE 0.4384281635284424, épocas 2
+[2026-12-02T20:29:53-03:00] OK preto/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed43 em 3.4 min, NSE 0.5921059250831604, épocas 2
+[2026-12-02T20:29:53-03:00] fim da lista: feitas 2 de 2; falhas definitivas: []; bloqueadas por dependência: []

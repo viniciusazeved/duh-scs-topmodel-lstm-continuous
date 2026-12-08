@@ -1,0 +1,274 @@
+{
+ "script": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\texto_2026-12\\scripts\\confere_gr4h_si.py",
+ "fonte_ref": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\gr4h\\metricas_gr4h_cv.csv",
+ "bacias": {
+  "preto": {
+   "folds": [
+    {
+     "ano": 2021,
+     "nse": 0.7849,
+     "kge": 0.7556,
+     "nse_ref": 0.7849,
+     "kge_ref": 0.7556,
+     "nse_calib": 0.877,
+     "horas": 8068,
+     "horas_pulso_teste": 0,
+     "val": [
+      2022
+     ],
+     "treino": [
+      2023,
+      2024,
+      2025
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2022,
+     "nse": 0.9011,
+     "kge": 0.915,
+     "nse_ref": 0.9011,
+     "kge_ref": 0.915,
+     "nse_calib": 0.849,
+     "horas": 8432,
+     "horas_pulso_teste": 0,
+     "val": [
+      2023
+     ],
+     "treino": [
+      2021,
+      2024,
+      2025
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2023,
+     "nse": 0.8735,
+     "kge": 0.8912,
+     "nse_ref": 0.8735,
+     "kge_ref": 0.8912,
+     "nse_calib": 0.877,
+     "horas": 6694,
+     "horas_pulso_teste": 0,
+     "val": [
+      2024
+     ],
+     "treino": [
+      2021,
+      2022,
+      2025
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2024,
+     "nse": 0.8599,
+     "kge": 0.9242,
+     "nse_ref": 0.8599,
+     "kge_ref": 0.9242,
+     "nse_calib": 0.872,
+     "horas": 8752,
+     "horas_pulso_teste": 0,
+     "val": [
+      2025
+     ],
+     "treino": [
+      2021,
+      2022,
+      2023
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2025,
+     "nse": 0.886,
+     "kge": 0.9365,
+     "nse_ref": 0.886,
+     "kge_ref": 0.9365,
+     "nse_calib": 0.893,
+     "horas": 8388,
+     "horas_pulso_teste": 0,
+     "val": [
+      2021
+     ],
+     "treino": [
+      2022,
+      2023,
+      2024
+     ],
+     "bate": true
+    }
+   ],
+   "nse_media": 0.861,
+   "kge_media": 0.884,
+   "nse_min": 0.785,
+   "nse_max": 0.901,
+   "kge_min": 0.756,
+   "kge_max": 0.936,
+   "nse_calib_min": 0.849,
+   "nse_calib_max": 0.893,
+   "todos_batem": true
+  },
+  "jg": {
+   "folds": [
+    {
+     "ano": 2017,
+     "nse": 0.5357,
+     "kge": 0.6985,
+     "nse_ref": 0.5357,
+     "kge_ref": 0.6985,
+     "nse_calib": 0.834,
+     "horas": 7924,
+     "horas_pulso_teste": 3,
+     "val": [
+      2018
+     ],
+     "treino": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2018,
+     "nse": 0.8109,
+     "kge": 0.8403,
+     "nse_ref": 0.8109,
+     "kge_ref": 0.8403,
+     "nse_calib": 0.809,
+     "horas": 8348,
+     "horas_pulso_teste": 25,
+     "val": [
+      2019
+     ],
+     "treino": [
+      2017,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2019,
+     "nse": 0.7304,
+     "kge": 0.864,
+     "nse_ref": 0.7304,
+     "kge_ref": 0.864,
+     "nse_calib": 0.797,
+     "horas": 8323,
+     "horas_pulso_teste": 113,
+     "val": [
+      2020
+     ],
+     "treino": [
+      2017,
+      2018,
+      2021,
+      2022,
+      2023
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2020,
+     "nse": 0.8301,
+     "kge": 0.7955,
+     "nse_ref": 0.8301,
+     "kge_ref": 0.7955,
+     "nse_calib": 0.795,
+     "horas": 8004,
+     "horas_pulso_teste": 74,
+     "val": [
+      2021
+     ],
+     "treino": [
+      2017,
+      2018,
+      2019,
+      2022,
+      2023
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2021,
+     "nse": 0.3134,
+     "kge": 0.4741,
+     "nse_ref": 0.3134,
+     "kge_ref": 0.4741,
+     "nse_calib": 0.792,
+     "horas": 8627,
+     "horas_pulso_teste": 46,
+     "val": [
+      2022
+     ],
+     "treino": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2023
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2022,
+     "nse": 0.8796,
+     "kge": 0.8895,
+     "nse_ref": 0.8796,
+     "kge_ref": 0.8895,
+     "nse_calib": 0.783,
+     "horas": 8680,
+     "horas_pulso_teste": 59,
+     "val": [
+      2023
+     ],
+     "treino": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+     ],
+     "bate": true
+    },
+    {
+     "ano": 2023,
+     "nse": 0.7922,
+     "kge": 0.8528,
+     "nse_ref": 0.7922,
+     "kge_ref": 0.8528,
+     "nse_calib": 0.831,
+     "horas": 8665,
+     "horas_pulso_teste": 65,
+     "val": [
+      2017
+     ],
+     "treino": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+     ],
+     "bate": true
+    }
+   ],
+   "nse_media": 0.699,
+   "kge_media": 0.774,
+   "nse_min": 0.313,
+   "nse_max": 0.88,
+   "kge_min": 0.474,
+   "kge_max": 0.889,
+   "nse_calib_min": 0.783,
+   "nse_calib_max": 0.834,
+   "todos_batem": true
+  }
+ }
+}

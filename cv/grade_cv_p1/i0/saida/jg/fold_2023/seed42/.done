@@ -1,0 +1,14 @@
+{
+  "id": "i0/jg/fold_2023/seed42",
+  "quando": "2026-12-04T19:23:11-03:00",
+  "segundos": 248.5,
+  "nse": 0.0,
+  "gpu": null,
+  "epochs_trained": null,
+  "model_type": null,
+  "seed": 42,
+  "lookback": 240,
+  "data_path": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\jg_dados\\dataset_v2c3\\folds\\fold_2023.h5",
+  "fold_sha256": "431ff77280e19945dbb4c4e473ec8a71c2b9ffaa4643da9260d88939eb32373d",
+  "saida": "D:\\Artigo_JOH\\artigo_simulacao\\nova_versao\\grade_cv_p1\\i0\\saida\\jg\\fold_2023\\seed42"
+}

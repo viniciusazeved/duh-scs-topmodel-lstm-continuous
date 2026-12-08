@@ -1,0 +1,516 @@
+{
+ "quando": "2026-12-05T09:31:12-03:00",
+ "motivo": "pane da RTX 2000 (erro 153 do nvlddmkm, GPUID 5200) de 08:41:11 a 09:19:48 de 05/12/2026",
+ "janela": [
+  "2026-12-05T08:41:00-03:00",
+  "2026-12-05T09:20:41-03:00"
+ ],
+ "lista_sha256": "7230435ee2bf4c158cc036098af72aae5071f8153edce8086af571dc2c9ec747",
+ "rodadas": [
+  {
+   "id": "jg/fold_2020/LSTM_DUH_Topmodel_PeOnly/seed44",
+   "saida": "runs/jg/fold_2020/LSTM_DUH_Topmodel_PeOnly/seed44",
+   "marcas": [
+    ".falha_1 08:41:58",
+    ".falha_2 08:44:47"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 161,
+     "sha256": "4ffeaf74bdf8939b40b8e3221afe41cfbf21055f9dc90808db6b8cf28c06066c"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 160,
+     "sha256": "a2565d82eb72805806cf7b982c4945341df9a9abb8e38bc3b3095965e5379f27"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 381794,
+     "sha256": "3990f037f7869babfe3d391f9c2a1ae04a4dcaf4cd64a9c6b72f57c0f9d73316"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 598,
+     "sha256": "ff61ca33eaa7d65f96496e41170e300f8b6364c17697cf76b1df66b782cf69c6"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 13598,
+     "sha256": "b5cc8fe95e648b8d61da0e9bc09efc95442c89ad43c48bfd534f3f86d3f5d6c0"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 6606,
+     "sha256": "a79503a2806d4510606fc459fd0f87bff1848677473b54cb9343f1be8b33625c"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2020/LSTM_DUH_Topmodel/seed44",
+   "saida": "runs/jg/fold_2020/LSTM_DUH_Topmodel/seed44",
+   "marcas": [
+    ".falha_1 08:41:48",
+    ".falha_2 08:46:18"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 154,
+     "sha256": "6b63fdc7b0c3a947f9cdb9d0a5d7b431c574a026f6a9ce716379a0854f5b7e95"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 153,
+     "sha256": "825f73103778a2916d7cc6e82561cc1abf1dbbd0f3ed30ec2572b69343b984a2"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 382818,
+     "sha256": "a147d2b7c6718f826f1bfc56f709196cb0c8911a9513ac7f6458e0b26692c6bf"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 591,
+     "sha256": "4c042bbcdaa23aefd6313a41ba1ac92afaa6c316ca4d4b2d6db7e9a88324b6e1"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 8839,
+     "sha256": "47d0d888f2305daaee863557c5fa06689b0b15ffaa045b00e8da891d892efe67"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4332,
+     "sha256": "068be43a6a7e670920ef7a337c183847c01130883ede099b6e9672c09397bdb9"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2020/LSTM_DUH_SCS/seed44",
+   "saida": "runs/jg/fold_2020/LSTM_DUH_SCS/seed44",
+   "marcas": [
+    ".falha_1 08:41:38",
+    ".falha_2 08:47:55"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 149,
+     "sha256": "16a3234b2bc645c6155d8ebc1ae029e6602bc0681b0e5fa4bdaaecb8894bba06"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 148,
+     "sha256": "b9fe15ffb48267a5ca42728c8c3d0496648cd6d5013dfadd557f4221c3632899"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 370082,
+     "sha256": "058aa9b584494eb4fc6b17e5f4b9ee8917f3854c6f2993126f64f3990f666b47"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 586,
+     "sha256": "7e29c95d5b347beb259102e2746c2015ee64bb1f9f0909d61b86e3a7d5bb506f"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 6703,
+     "sha256": "c70567da6ed14d0868938a162681fac18c8947ed3a0987c32812fb76281cdac6"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4538,
+     "sha256": "86b503d834c8dbf07efef706724d6fe0d076c50e5ea57b42fe447d047f264720"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2020/LSTM_DUH_SCS_PeOnly/seed44",
+   "saida": "runs/jg/fold_2020/LSTM_DUH_SCS_PeOnly/seed44",
+   "marcas": [
+    ".falha_1 08:41:17",
+    ".falha_2 08:43:10"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 155,
+     "sha256": "ec27fe078f9841e0a98036456b374f790809f2764c1805e4336366be5b686a65"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 155,
+     "sha256": "4ec5098b86a02863caa48d16588927e1554c2ad907ce7f98b5e55e22b225c609"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 369058,
+     "sha256": "66e779f43b75a5ec8cf371fbe372061f4b14327a40c30f5fb6440a770a373aec"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 593,
+     "sha256": "ec5ab78e8dec613ba939e134eee71aadc8606591f84445006cc16c7386e0700b"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 4349,
+     "sha256": "2e93b2ded65410df8e3561b27593c1a4ce62b4dc2116fc4b674c67f622484dd8"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4641,
+     "sha256": "203c447b5924391c7982f360e9aadcc9567cc86c4595e65548982b3d7de4b3cd"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2021/LSTM/seed44",
+   "saida": "runs/jg/fold_2021/LSTM/seed44",
+   "marcas": [
+    ".falha_1 08:49:21",
+    ".falha_2 08:50:58"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 140,
+     "sha256": "ca14edcda530165c71e48bebf03b8b8231145eb650342fc3e50d8aef77f9c1ff"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 139,
+     "sha256": "d204148c67d10f3caedc098249adaf638f87ba3779d943833e8fc297dbbb3ee2"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 363047,
+     "sha256": "0993ef5f343c670959c36670aabf6ea96ce89bfdc470b354bf2b962cb6821d56"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 573,
+     "sha256": "8cb1fa67de721f03f1ce1fdcd5950e8e2eb2ae4f83ccd1d64a2f9ed36e84a89f"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 6876,
+     "sha256": "ae89d00eef88f3fe33bdfb1f3dd76db155d3ca6f11c7d5ccb4c8f7431c8fc967"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 3537,
+     "sha256": "e7c3cb09e4332874749324cc315e1701517d0b9452fb847731298d7c87f5fe8f"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed44",
+   "saida": "runs/jg/fold_2021/LSTM_DUH_Topmodel_PeOnly/seed44",
+   "marcas": [
+    ".falha_1 08:52:30",
+    ".falha_2 08:54:01"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 160,
+     "sha256": "d57140fab17d31b61c7705f36681a8ddccfdcea4191b9d10ddfbd9b7f7553279"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 159,
+     "sha256": "05ab2526715155ff6d719925f1be4e20c066c3e91310d5db0ac4072cd899d746"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 381794,
+     "sha256": "5a44d3ae57df5c562cbe59feb376321b4d8aa5b42a97d1ba30f1d25fcdf20a8e"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 598,
+     "sha256": "ca243262c9bf1fb647f34c91d31b4f5a146b93cb3f9d0b41bfd073a6e9f329ec"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 6891,
+     "sha256": "fde365a239674be4d0d21e7d896d3d54f0116e804b12363c95696e20979da4c0"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4074,
+     "sha256": "0e105ae52d3513eb4e0becce0e954d868b40f8cf3648b2f7f26b026808e8b7b2"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2021/LSTM_DUH_Topmodel/seed44",
+   "saida": "runs/jg/fold_2021/LSTM_DUH_Topmodel/seed44",
+   "marcas": [
+    ".falha_1 09:07:36",
+    ".falha_2 09:09:09"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 153,
+     "sha256": "98d29b56c52cca89eae3637a077c97674e61753f0de1f2fe48d79a83b09b91d7"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 152,
+     "sha256": "ee39aa33ba2b12688a2883de06eaf4745b52ad7791b1f8eee48436dcabe5b740"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 382818,
+     "sha256": "1b1f214708d0dfef124a254717157c0b500237e589c68ee6e6eb7b201e83eecd"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 591,
+     "sha256": "27a2bb40546f4a6e45edae98bd20f3cff107f4d2096147ec19f81d024eea99d1"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 6037,
+     "sha256": "6ba8821be82f00293183240a14b30e2fa58c93a35cf48644e8d922bc4952d043"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4046,
+     "sha256": "949b8dfffec936af419b9204cf898e0be20540231e780587a1d1230a25767dea"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2021/LSTM_DUH_SCS/seed44",
+   "saida": "runs/jg/fold_2021/LSTM_DUH_SCS/seed44",
+   "marcas": [
+    ".falha_1 08:58:26",
+    ".falha_2 09:00:03"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 147,
+     "sha256": "a12314cd282a9d12eeb8edfc995700b669f2a846d0e997f5bd183ed8210021a1"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 147,
+     "sha256": "cec75ad541c17645af4f4823c11c92928a4769b09edb6f907e2a366568082f07"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 586,
+     "sha256": "8a4d430e5bc76b4dff6d063d4a274a63d0e498fed1aa1b88166504b6438a8933"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 4026,
+     "sha256": "c1fbdbea2e537a16784f5c2876c791ff720f47a7c26f2720c6b6e49b43599811"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4026,
+     "sha256": "31a49fe9e438576d9a1faf283003fff8c28fd5733a058b77f6d409eb28218065"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2021/LSTM_DUH_SCS_PeOnly/seed44",
+   "saida": "runs/jg/fold_2021/LSTM_DUH_SCS_PeOnly/seed44",
+   "marcas": [
+    ".falha_1 09:01:29",
+    ".falha_2 09:03:16"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 154,
+     "sha256": "561698d8061e23a7479ae8e57805873c8d105fd5d48a58aa053cb17439908de9"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 154,
+     "sha256": "fdf819f36a45ddbf43d1eae96a9289b52968433757e16cf428c18b8a735edb3f"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 593,
+     "sha256": "80c469fd5f8b36d631a33c7ffbb17dd023bd022c00ec2964aa92e953af3d5b6b"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 4054,
+     "sha256": "0832366dfb81f767b0e17bccd6e1efe46fc9796044dd4948b817acb1ca7cdd62"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4054,
+     "sha256": "8b8c824632e8e1b607c1e6c7dc548a667d028cff07d0d5932d5cbb759ecd336a"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2022/LSTM/seed44",
+   "saida": "runs/jg/fold_2022/LSTM/seed44",
+   "marcas": [
+    ".falha_1 09:04:43",
+    ".falha_2 09:06:04"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 139,
+     "sha256": "66dab9f23861adc53c45ff6c967ce61ef1dbaca405d0932156db49310df991ef"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 139,
+     "sha256": "751d01f654be9ff14e92c8dfa04a0e35817c2444c00d5a7a8d747dfe336692d0"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 363047,
+     "sha256": "1beca4fbe86056c1c8cb3360107faeceb40eae85125b4eb6b04a1615d406262c"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 573,
+     "sha256": "433a33ceff682a61c5ae7b7185afe9a69f03f8dbad30d71635029ee66116d2d2"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 3180,
+     "sha256": "e5fcc1ca73b5794709beeca2cfd7418f4f1ef4124b771babe0464407a37c3006"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 2946,
+     "sha256": "d14cde280de00bd82b4a42d7762c1e21fc9158f16d883ec155054baec51c5d58"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed44",
+   "saida": "runs/jg/fold_2022/LSTM_DUH_Topmodel_PeOnly/seed44",
+   "marcas": [
+    ".falha_1 09:10:56",
+    ".falha_2 09:19:51"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 160,
+     "sha256": "2e4f3ac651a2a4b6d810a8608143d720ccff7b5233079af49c008230a87a0093"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 160,
+     "sha256": "b34ef8f406ffe9274d21508920f998d9c98da8093bb61cc8a0d49e7f0c8d6142"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 381794,
+     "sha256": "1a23bf850b2740f1a044cc361f1a0c056dd545feec84f8b6c4da07c4af136eb9"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 598,
+     "sha256": "a0d84bc8162f3ecabf48df18b5b2d8c6636e586185fe95ecd54473e9ae955523"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 4630,
+     "sha256": "f26b7c97037b3262aa0d7c7f657c1322d46b89a44b2fd3cc42f976ac876d23f0"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 5661,
+     "sha256": "210be3628303c629b1998eead1204d8997548faf5abfb132c32dbcdf8c8f8b6d"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2022/LSTM_PET/seed44",
+   "saida": "runs/jg/fold_2022/LSTM_PET/seed44",
+   "marcas": [
+    ".falha_1 09:13:54",
+    ".falha_2 09:15:36"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 143,
+     "sha256": "ffc68e573b99f9d136b4a4679d7e1605ecc8f8e51a8f919b9438d3195aa05bad"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 143,
+     "sha256": "6ce31cdbb42ccebfe560301a751b9832d7cb375867e36d7a6658097016558633"
+    },
+    {
+     "arquivo": "best_model.pt",
+     "bytes": 364071,
+     "sha256": "75c7d4437fc483bac9b83fc66f412a9df948093b099be616595565b710778a4c"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 577,
+     "sha256": "f26c484a58b38355d585368c2ede327051c2e25671c09328e4dbfa6410cc4072"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 3207,
+     "sha256": "41e7ad11583a190e71dd6fabb6a44f38814c7b31ace0e510beb37fc17ac4d600"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 3301,
+     "sha256": "085dcbfc38a82e14eb9250d058c05a9daf6ad47dde3ba30daf3ffa1bc27b34fd"
+    }
+   ]
+  },
+  {
+   "id": "jg/fold_2022/LSTM_DUH_Topmodel/seed44",
+   "saida": "runs/jg/fold_2022/LSTM_DUH_Topmodel/seed44",
+   "marcas": [
+    ".falha_1 09:16:57",
+    ".falha_2 09:18:29"
+   ],
+   "arquivos": [
+    {
+     "arquivo": ".falha_1",
+     "bytes": 152,
+     "sha256": "1de76e8aa216023d567fc2376a0a3b8df59923e641c5a527495b8fe892bb45dd"
+    },
+    {
+     "arquivo": ".falha_2",
+     "bytes": 152,
+     "sha256": "61d5090b2e4c4b6527cbb329fb3e87e2914938d6fc50a730198f036d975b0dc3"
+    },
+    {
+     "arquivo": "config.json",
+     "bytes": 591,
+     "sha256": "b9352359bd7d69b146951b0bb89e457632678073e21ca16a693cf2c7dfe54bc3"
+    },
+    {
+     "arquivo": "treino_falha1.log",
+     "bytes": 4046,
+     "sha256": "c667e0d483c4546b35a50134125b6a5d331b0cb8189f4b1d5e57e528f04252e4"
+    },
+    {
+     "arquivo": "treino_falha2.log",
+     "bytes": 4046,
+     "sha256": "f0249e0252ce59db79833b17e967164c7c9aaca30069cfef15b1cded68a0d712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+--- grade_cv_p1/vendor/ttd_scs_lstm/models/models.py: LSTMWithTTDTopmodel.forward (linhas 1021-1031)
++++ grade_cv_p1/i0/i0_nucleo.py: forward_d0
+@@ -1,5 +1,5 @@
+ # forecasting (paridade B1: Q_routed = duh(Pe), Q_bf so drena o deficit interno)
+-out = self.topmodel(precip, pet)
++out = self.topmodel(precip, pet, S_bar_init=s_bar_init)
+ Pe = out["Pe"]
+ Q_routed = self.duh(Pe)
+ x = self._montar_x(precip, Pe, Q_routed, hour, month,

@@ -1,0 +1,11 @@
+{
+ "X1": 2540.20483,
+ "X2": 0.472705547,
+ "X3": 117.919242,
+ "X4": 25.458959,
+ "NSE_calibracao": 0.848759,
+ "tempo_calibracao_s": 6.54,
+ "area_km2": 3117.131902158726,
+ "n_horas_teste": 8432,
+ "n_horas_fora_mascara": 8432
+}

@@ -1,0 +1,10 @@
+[17:40:01] GPU NVIDIA RTX 2000 Ada Generation | torch 2.6.0+cu124 | pacote D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\vendor\ttd_scs_lstm\__init__.py
+[17:40:06] checkpoint D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\runs\jg\fold_2020\LSTM_DUH_Topmodel_PeOnly\seed44 | treino em NVIDIA RTX 2000 Ada Generation | 8078 de 8078 janelas | 137 unidades
+[17:40:17] PORTÃO: NSE pontuadas ref 0.473831 | reproduzido 0.473831 | dif +0.00e+00 | todas dif +0.00e+00 | r 1.000000000 | dif máx 0.00000 m3/s | bit a bit 8078/8078 | janelas True alvos True horários True máscara True | PASSOU
+[17:43:51] passada contínua: 87658 h (2016-01-01T00:00:00 a 2025-12-31T09:00:00), 212.4 s; cortadas no fim 14 h
+[17:43:57] prova A: dif S 0.00e+00 Pe 0.00e+00 | prova B (3644 janelas): dif S 0.00e+00 Pe 0.00e+00 (4.9 s)
+[17:44:42]   braço padrao: NSE nas horas pontuadas 0.4738 (conferência rápida; as métricas do estudo são do consolida)
+[17:44:42]   braço nivel: NSE nas horas pontuadas 0.5128 (conferência rápida; as métricas do estudo são do consolida)
+[17:44:42]   braço transportado: NSE nas horas pontuadas 0.5583 (conferência rápida; as métricas do estudo são do consolida)
+[17:44:42] prova C (8078 janelas): dif S 0.00e+00 Pe 0.00e+00 | padrão = evaluate bit a bit True | 70 explícito = padrão bit a bit True
+[17:44:42] FIM: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\i0\saida\jg\fold_2020\seed44\i0.json | 281.2 s | VRAM pico 1775 MB

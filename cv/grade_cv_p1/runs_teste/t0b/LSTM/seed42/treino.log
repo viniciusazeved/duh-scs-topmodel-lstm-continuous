@@ -1,0 +1,28 @@
+======================================================================
+  CV anual do P1: uma rodada
+======================================================================
+
+Device: cuda (NVIDIA RTX 3000 Ada Generation Laptop GPU)
+Pacote: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\vendor\ttd_scs_lstm\__init__.py
+Seed: 42
+Dataset: D:\TTD_SCS_LSTM\ablacao_skill\data\dataset_58585000_telem.h5
+Modelo: lstm
+Lookback: 240h | Horizon: 1h | Epochs: 150 | Batch: 512 | Patience: 25
+
+Carregando dados...
+  Train: 27,292 samples (fora pela máscara: 0)
+  Val: 5,998 samples (fora pela máscara: 0)
+  Test: 6,323 samples
+  Ottobacias: 245
+
+============================================================
+  Modelo: LSTM
+  Parametros: 117,633
+============================================================
+Training LSTM:   0%|          | 0/150 [00:00<?, ?it/s]Training LSTM:   0%|          | 0/150 [00:03<?, ?it/s, loss=67.5522, val_nse=0.039, s/ep=3.1]Training LSTM:   0%|          | 0/150 [00:05<?, ?it/s, loss=25.0043, val_nse=0.466, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:07<?, ?it/s, loss=17.6154, val_nse=0.651, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:09<?, ?it/s, loss=14.9818, val_nse=0.670, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:11<?, ?it/s, loss=14.1112, val_nse=0.661, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:14<?, ?it/s, loss=12.4571, val_nse=0.712, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:16<?, ?it/s, loss=12.0698, val_nse=0.689, s/ep=2.1]Training LSTM:   0%|          | 0/150 [00:18<?, ?it/s, loss=11.9015, val_nse=0.618, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:20<?, ?it/s, loss=11.4863, val_nse=0.671, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:22<?, ?it/s, loss=12.2767, val_nse=0.594, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:24<?, ?it/s, loss=11.4983, val_nse=0.704, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:27<?, ?it/s, loss=11.5180, val_nse=0.696, s/ep=2.1]Training LSTM:   0%|          | 0/150 [00:29<?, ?it/s, loss=10.4117, val_nse=0.701, s/ep=2.0]Training LSTM:   0%|          | 0/150 [00:31<?, ?it/s, loss=10.8210, val_nse=0.723, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:31<05:06,  2.25s/it, loss=10.8210, val_nse=0.723, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:33<05:06,  2.25s/it, loss=10.5184, val_nse=0.684, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:35<05:06,  2.25s/it, loss=10.4915, val_nse=0.698, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:38<05:06,  2.25s/it, loss=9.9793, val_nse=0.682, s/ep=2.1] Training LSTM:   9%|9         | 14/150 [00:40<05:06,  2.25s/it, loss=10.0786, val_nse=0.666, s/ep=2.1]Training LSTM:   9%|9         | 14/150 [00:42<05:06,  2.25s/it, loss=10.0231, val_nse=0.720, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:44<05:06,  2.25s/it, loss=9.5674, val_nse=0.675, s/ep=2.1] Training LSTM:   9%|9         | 14/150 [00:46<05:06,  2.25s/it, loss=9.5789, val_nse=0.602, s/ep=2.1]Training LSTM:   9%|9         | 14/150 [00:49<05:06,  2.25s/it, loss=9.1937, val_nse=0.639, s/ep=2.1]Training LSTM:   9%|9         | 14/150 [00:50<05:06,  2.25s/it, loss=9.1937, val_nse=0.639, s/ep=2.1]Training LSTM:   9%|9         | 14/150 [00:51<05:06,  2.25s/it, loss=9.0228, val_nse=0.645, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:53<05:06,  2.25s/it, loss=9.1669, val_nse=0.669, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:55<05:06,  2.25s/it, loss=8.9058, val_nse=0.702, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [00:57<05:06,  2.25s/it, loss=9.0040, val_nse=0.693, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [01:00<05:06,  2.25s/it, loss=8.6845, val_nse=0.686, s/ep=2.0]Training LSTM:   9%|9         | 14/150 [01:02<05:06,  2.25s/it, loss=8.7393, val_nse=0.628, s/ep=2.0]Training LSTM:  19%|#8        | 28/150 [01:02<04:31,  2.22s/it, loss=8.7393, val_nse=0.628, s/ep=2.0]Training LSTM:  19%|#8        | 28/150 [01:04<04:31,  2.22s/it, loss=8.5060, val_nse=0.602, s/ep=2.0]Training LSTM:  19%|#8        | 28/150 [01:06<04:31,  2.22s/it, loss=8.7347, val_nse=0.668, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:08<04:31,  2.22s/it, loss=8.4696, val_nse=0.662, s/ep=2.0]Training LSTM:  19%|#8        | 28/150 [01:11<04:31,  2.22s/it, loss=8.1626, val_nse=0.670, s/ep=2.0]Training LSTM:  19%|#8        | 28/150 [01:13<04:31,  2.22s/it, loss=8.0239, val_nse=0.678, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:15<04:31,  2.22s/it, loss=8.5461, val_nse=0.660, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:17<04:31,  2.22s/it, loss=8.1058, val_nse=0.647, s/ep=2.0]Training LSTM:  19%|#8        | 28/150 [01:19<04:31,  2.22s/it, loss=7.9957, val_nse=0.687, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:20<04:31,  2.22s/it, loss=7.9957, val_nse=0.687, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:22<04:31,  2.22s/it, loss=8.1516, val_nse=0.660, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:24<04:31,  2.22s/it, loss=8.1257, val_nse=0.637, s/ep=2.1]Training LSTM:  19%|#8        | 28/150 [01:26<04:31,  2.22s/it, loss=8.0025, val_nse=0.667, s/ep=2.0]
+  Early stopping at epoch 39
+Training LSTM:  25%|##5       | 38/150 [01:26<04:15,  2.28s/it, loss=8.0025, val_nse=0.667, s/ep=2.0]
+
+  Test NSE (horas pontuadas, 6323 de 6323): 0.7293; todas as horas: 0.7293
+
+[OK] Resultados salvos em: D:\Artigo_JOH\artigo_simulacao\nova_versao\grade_cv_p1\runs_teste\t0b\LSTM\seed42 | NSE@1h=0.7293

@@ -1,0 +1,478 @@
+warning: in the working copy of '_21_train_referencia.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'treinar_cv.py', LF will be replaced by CRLF the next time Git touches it
+diff --git a/_21_train_referencia.py b/treinar_cv.py
+index 22e5d3e..0b1e5fa 100644
+--- a/_21_train_referencia.py
++++ b/treinar_cv.py
+@@ -1,24 +1,32 @@
+ #!/usr/bin/env python
+-"""Treino do piloto SSM — adaptação mínima do scripts/train.py do Paper 1 (ablacao_skill).
+-
+-A cópia byte a byte do original está em piloto_ssm/_train_referencia_ablacao_skill.py.
+-DIFERENÇAS deliberadas (todas marcadas com [PILOTO] no código):
+- 1. Factory: usa piloto_ssm.models_ext.create_model_ext (resolve os model_types novos
+-    'ssm_duh_base_topmodel_peonly' e 'age_ranked_topmodel'; delega o resto ao vendor).
+- 2. Paths: raiz = D:/Mamba; dataset default = data/dataset_58585000_telem.h5 (o do
+-    Paper 1); saída default = outputs/piloto_ssm/.
+- 3. Loss: soma output['reg'] quando o modelo o expõe (regularizador de suavidade da
+-    SAS do Tier 2; zero nos demais — a loss dos modelos existentes é IDÊNTICA).
+- 4. Instrumentação: registra gpu_name, tempo por época e elapsed total no results.json
+-    (o original só tinha o tempo no .done do runner) — exigência do handoff
+-    (gpu_card_per_table, curva de custo).
+- 5. --align-eval-from N: além das métricas padrão, grava test_metrics_aligned
+-    pontuando só janelas com alvo em hora >= N do split de teste, para a varredura de
+-    lookback 240/720/1440 comparar os modelos sobre o MESMO conjunto de horas.
+- 6. predictions.npz ganha 'target_idx' (hora absoluta do alvo no split de teste) para
+-    reconstruir timestamps no hidrograma.
+-Protocolo (loss, otimizador com física a lr 10x, scheduler, early stopping, seeds,
+-determinismo, FP32, janelas, máscaras) é o MESMO da grade oficial.
++"""Treino de UMA rodada da validação cruzada anual do P1 (nova versão, 12/2026).
++
++Adaptação mínima de `_21_train_referencia.py` (cópia sem edição de
++nova_versao/jg_dados/codigo/origem/21_train.py, SHA-256 5bbaffbc..., que por sua vez é a
++adaptação do scripts/train.py da grade do P1 submetido). O protocolo é o MESMO do texto
++submetido: perda log1p + 0,01 linear, AdamW (física com lr 10x), ReduceLROnPlateau 0,5/7,
++parada antecipada pela validação, sementes, determinismo do cuDNN, FP32, janelas e filtro
++de NaN.
++
++Mudanças, todas marcadas com [CV] no código (itens do plano final.md, seção 3.3):
++ a) imports: o pacote congelado sai de ./vendor (sys.path[0]), nunca do .pth editável do
++    ambiente congelado; o ajudante de progresso é o ./gpuq_progress.py;
++ b) fábrica: models_ext.create_model_ext (LSTM_PETdist; o resto vai ao create_model
++    congelado); saem os ramos do piloto SSM;
++ c) dados: --data-path obrigatório (o h5 do fold);
++ d) máscara de pulsos ({split}/pulse_mask, 1 = hora em evento de manobra): janelas de
++    treino e de validação com alvo na máscara ficam de fora; no teste a previsão sai para
++    todas as horas, a máscara vai para o predictions.npz e as métricas do results.json
++    (test_metrics) são as das horas pontuadas (máscara 0); test_metrics_todas guarda as de
++    todas as horas;
++ e) métricas: as do treinador ficam como estão; KGE, logNSE, PBIAS e FLV do artigo saem do
++    consolida a partir do predictions.npz;
++ f) saem --align-eval-from e --n-age;
++ g) saída direto em --output-dir (sem subpasta com o nome do modelo); results.json ganha o
++    pico de VRAM, os lotes pulados por época, a contagem de lotes e se as previsões são
++    finitas; predictions.npz ganha target_ts (epoch UTC do alvo) e pulse_mask;
++ h) sem --anos-treino;
++ i) janela longa pelo --lookback que já existia.
+ """
+ 
+ import argparse
+@@ -29,6 +37,10 @@ from pathlib import Path
+ from datetime import datetime
+ import warnings
+ 
++AQUI = Path(__file__).resolve().parent
++sys.path.insert(0, str(AQUI / "vendor"))   # [CV] a) pacote congelado da grade_cv_p1
++sys.path.insert(1, str(AQUI))              # [CV] a) models_ext e gpuq_progress locais
++
+ import numpy as np
+ import torch
+ import torch.nn.functional as F
+@@ -51,26 +63,23 @@ def set_seed(seed: int = DEFAULT_SEED):
+     torch.backends.cudnn.deterministic = True
+     torch.backends.cudnn.benchmark = False
+ 
+-# [PILOTO] Paths da pasta auto-contida
+-ROOT_DIR = Path(__file__).parent.parent
+-DATASET_FILE = ROOT_DIR / "data" / "dataset_58585000_telem.h5"
+-OUTPUT_DIR = ROOT_DIR / "outputs" / "piloto_ssm"
+-
+ DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+ 
+ 
+ # ==============================================================================
+-# DATASET (idêntico ao original)
++# DATASET (idêntico ao original, mais a máscara de pulsos [CV] d)
+ # ==============================================================================
+ 
+ class AblationDataset(Dataset):
+     """Dataset para ablacao v2 - com filtro de NaN."""
+ 
+-    def __init__(self, h5_file: Path, split: str, lookback: int = 240, horizon: int = 24):
++    def __init__(self, h5_file: Path, split: str, lookback: int = 240, horizon: int = 24,
++                 excluir_mascara: bool = False):
+         self.h5_file = h5_file
+         self.split = split
+         self.lookback = lookback
+         self.horizon = horizon
++        self.excluir_mascara = excluir_mascara   # [CV] d)
+ 
+         with h5py.File(h5_file, 'r') as f:
+             self.precip = f[f'{split}/precipitation'][:]
+@@ -84,6 +93,10 @@ class AblationDataset(Dataset):
+ 
+             self.pet = f[f'{split}/pet'][:] if 'pet' in f[split] else None
+ 
++            # [CV] d) máscara de pulsos (uint8, 1 = hora em evento); ausente nos h5 antigos
++            self.pulse_mask = (f[f'{split}/pulse_mask'][:].astype(bool)
++                               if 'pulse_mask' in f[split] else None)
++
+             if 'twi_dist' in f['ottobacia']:
+                 self.twi_dist = torch.tensor(f['ottobacia/twi_dist'][:], dtype=torch.float32)
+                 self.twi_centers = torch.tensor(f['ottobacia/twi_centers'][:], dtype=torch.float32)
+@@ -110,6 +123,7 @@ class AblationDataset(Dataset):
+     def _create_valid_indices(self):
+         n_total = len(self.streamflow) - self.lookback - self.horizon + 1
+         valid_indices = []
++        self.n_excluidas_mascara = 0   # [CV] d)
+         for i in range(n_total):
+             target_start = i + self.lookback
+             target = self.streamflow[target_start:target_start + self.horizon]
+@@ -117,6 +131,11 @@ class AblationDataset(Dataset):
+                 continue
+             if np.isnan(self.precip[i:i + self.lookback]).any():
+                 continue
++            # [CV] d) treino e validação: alvo dentro da máscara de pulsos fica de fora
++            if (self.excluir_mascara and self.pulse_mask is not None
++                    and self.pulse_mask[target_start:target_start + self.horizon].any()):
++                self.n_excluidas_mascara += 1
++                continue
+             valid_indices.append(i)
+         self.valid_indices = np.array(valid_indices)
+ 
+@@ -156,9 +175,10 @@ class AblationDataset(Dataset):
+ 
+ 
+ def create_dataloaders(h5_file, lookback, horizon, batch_size):
+-    train_ds = AblationDataset(h5_file, 'train', lookback, horizon)
+-    val_ds = AblationDataset(h5_file, 'val', lookback, horizon)
+-    test_ds = AblationDataset(h5_file, 'test', lookback, horizon)
++    # [CV] d) treino e validação sem as horas da máscara; teste com todas
++    train_ds = AblationDataset(h5_file, 'train', lookback, horizon, excluir_mascara=True)
++    val_ds = AblationDataset(h5_file, 'val', lookback, horizon, excluir_mascara=True)
++    test_ds = AblationDataset(h5_file, 'test', lookback, horizon, excluir_mascara=False)
+ 
+     train_loader = DataLoader(train_ds, batch_size=batch_size, shuffle=True, num_workers=0, collate_fn=train_ds.collate)
+     val_loader = DataLoader(val_ds, batch_size=batch_size, shuffle=False, num_workers=0, collate_fn=val_ds.collate)
+@@ -195,18 +215,18 @@ def compute_metrics(pred: np.ndarray, target: np.ndarray) -> dict:
+ 
+ 
+ # ==============================================================================
+-# TREINAMENTO (loss idêntica; [PILOTO] soma o 'reg' quando o modelo o expõe)
++# TREINAMENTO (loss idêntica; [CV] g) conta os lotes pulados)
+ # ==============================================================================
+ 
+-def train_epoch(model, dataloader, optimizer, device, grad_clip=1.0, heartbeat=None):
++def train_epoch(model, dataloader, optimizer, device, grad_clip=1.0):
+     model.train()
+     total_loss = 0
+     n_batches = 0
++    n_pulados = 0   # [CV] g) lotes pulados por NaN ou perda não finita
++    n_vistos = 0
+ 
+     for batch in dataloader:
+-        # [PILOTO] heartbeat p/ o watchdog da fila (progress.json vivo intra-época)
+-        if heartbeat is not None and n_batches % 25 == 0:
+-            heartbeat()
++        n_vistos += 1
+         precip = batch['precip'].to(device)
+         hour = batch['hour'].to(device)
+         month = batch['month'].to(device)
+@@ -214,6 +234,7 @@ def train_epoch(model, dataloader, optimizer, device, grad_clip=1.0, heartbeat=N
+         pet = batch['pet'].to(device) if 'pet' in batch else None
+ 
+         if torch.isnan(precip).any() or torch.isnan(target).any():
++            n_pulados += 1
+             continue
+ 
+         optimizer.zero_grad()
+@@ -225,6 +246,7 @@ def train_epoch(model, dataloader, optimizer, device, grad_clip=1.0, heartbeat=N
+         pred = output['pred']
+ 
+         if torch.isnan(pred).any():
++            n_pulados += 1
+             continue
+ 
+         target_log = torch.log1p(target)
+@@ -234,10 +256,11 @@ def train_epoch(model, dataloader, optimizer, device, grad_clip=1.0, heartbeat=N
+         loss_peaks = F.mse_loss(pred_exp, target) * 0.01
+ 
+         loss = loss_log + loss_peaks
+-        if 'reg' in output:               # [PILOTO] suavidade da SAS (Tier 2); ver docstring
++        if 'reg' in output:               # inerte nos modelos do P1 (herdado do piloto)
+             loss = loss + output['reg']
+ 
+         if torch.isnan(loss) or torch.isinf(loss):
++            n_pulados += 1
+             continue
+ 
+         loss.backward()
+@@ -250,7 +273,7 @@ def train_epoch(model, dataloader, optimizer, device, grad_clip=1.0, heartbeat=N
+         total_loss += loss.item()
+         n_batches += 1
+ 
+-    return total_loss / max(n_batches, 1)
++    return total_loss / max(n_batches, 1), n_pulados, n_vistos
+ 
+ 
+ def evaluate(model, dataloader, device):
+@@ -324,21 +347,21 @@ def train_model(model, train_loader, val_loader, config: dict, device, output_di
+ 
+     best_val_nse = -np.inf
+     patience_counter = 0
+-    history = {'train_loss': [], 'val_nse': [], 'val_kge': [], 'epoch_time_s': []}
++    history = {'train_loss': [], 'val_nse': [], 'val_kge': [], 'epoch_time_s': [],
++               'lotes_pulados': [], 'lotes_total': []}   # [CV] g)
+ 
+-    # [PILOTO] ETA real na fila gpuq (no-op fora dela)
+-    from piloto_ssm import gpuq_progress as progress
++    # ETA na fila gpuq (no-op fora dela; o executor tira o GPUQ_JOB_ID do treinador)
++    import gpuq_progress as progress   # [CV] a)
+     tr = progress.track(total_epochs=config['epochs'], name=model.name)
+ 
+     iterator = range(config['epochs'])
+     if verbose:
+-        iterator = tqdm(iterator, desc=f"Training {model.name}")
++        iterator = tqdm(iterator, desc=f"Training {model.name}", mininterval=30)
+ 
+     for epoch in iterator:
+-        t0 = time.perf_counter()                      # [PILOTO] custo por época
+-        train_loss = train_epoch(model, train_loader, optimizer, device,
+-                                 grad_clip=config['grad_clip'],
+-                                 heartbeat=lambda: tr.epoch(epoch))
++        t0 = time.perf_counter()
++        train_loss, n_pulados, n_vistos = train_epoch(model, train_loader, optimizer, device,
++                                                      grad_clip=config['grad_clip'])
+         if torch.cuda.is_available():
+             torch.cuda.synchronize()
+         epoch_time = time.perf_counter() - t0
+@@ -349,6 +372,8 @@ def train_model(model, train_loader, val_loader, config: dict, device, output_di
+         history['val_nse'].append(val_metrics['nse'])
+         history['val_kge'].append(val_metrics['kge'])
+         history['epoch_time_s'].append(epoch_time)
++        history['lotes_pulados'].append(n_pulados)
++        history['lotes_total'].append(n_vistos)
+ 
+         scheduler.step(val_metrics['nse'])
+         tr.epoch(epoch + 1, metrics={'val_nse': float(val_metrics['nse']),
+@@ -387,11 +412,12 @@ def train_model(model, train_loader, val_loader, config: dict, device, output_di
+ # ==============================================================================
+ 
+ def run_experiment(model_type: str, config: dict, train_loader, val_loader, test_loader,
+-                   static_features: dict, output_dir: Path, verbose: bool = True,
+-                   align_eval_from: int = 0, n_age: int = 128) -> dict:
+-    from piloto_ssm.models_ext import create_model_ext   # [PILOTO] factory estendida
++                   static_features: dict, output_dir: Path, verbose: bool = True) -> dict:
++    from models_ext import create_model_ext   # [CV] b) fábrica estendida
+ 
+     t_run0 = time.perf_counter()
++    if torch.cuda.is_available():
++        torch.cuda.reset_peak_memory_stats()
+ 
+     model = create_model_ext(
+         model_type=model_type,
+@@ -407,7 +433,6 @@ def run_experiment(model_type: str, config: dict, train_loader, val_loader, test
+         dropout=config['dropout'],
+         horizon=config['horizon'],
+         device=DEVICE,
+-        n_age=n_age,
+     )
+ 
+     model_name = model.name
+@@ -419,55 +444,69 @@ def run_experiment(model_type: str, config: dict, train_loader, val_loader, test
+         print(f"  Parametros: {n_params:,}")
+         print(f"{'='*60}")
+ 
+-    exp_dir = output_dir / model_name
++    exp_dir = output_dir            # [CV] g) sem subpasta com o nome do modelo
+     exp_dir.mkdir(parents=True, exist_ok=True)
+ 
+     history, best_val_nse = train_model(model, train_loader, val_loader, config, DEVICE,
+                                         exp_dir, verbose)
+ 
+-    test_metrics, test_by_horizon, test_preds, test_targets = evaluate(model, test_loader, DEVICE)
++    test_metrics_todas, test_by_horizon, test_preds, test_targets = evaluate(model, test_loader, DEVICE)
+ 
+-    # [PILOTO] métricas alinhadas: só janelas com alvo em hora >= align_eval_from do
+-    # split de teste (varredura de lookback pontuada sobre as MESMAS horas)
++    # [CV] d) horas pontuadas: alvo fora da máscara de pulsos (horizonte 1)
+     test_ds = test_loader.dataset
+     target_idx = test_ds.valid_indices + test_ds.lookback          # hora absoluta do alvo
+-    test_metrics_aligned = None
+-    if align_eval_from > 0:
+-        m = target_idx >= align_eval_from
+-        test_metrics_aligned = compute_metrics(test_preds[m, 0], test_targets[m, 0])
++    target_ts = test_ds.timestamps[target_idx]
++    if test_ds.pulse_mask is not None:
++        mask_alvo = test_ds.pulse_mask[target_idx]
++    else:
++        mask_alvo = np.zeros(len(target_idx), dtype=bool)
++    pont = ~mask_alvo
++    test_metrics = compute_metrics(test_preds[pont, 0], test_targets[pont, 0])
+ 
+     learned_params = {}
+     if hasattr(model, 'get_learned_params'):
+         learned_params = model.get_learned_params()
+ 
+     if verbose:
+-        print(f"\n  Test NSE por horizonte:")
+-        for h_name, h_metrics in test_by_horizon.items():
+-            print(f"    {h_name}: NSE={h_metrics['nse']:.4f}, KGE={h_metrics['kge']:.4f}")
++        print(f"\n  Test NSE (horas pontuadas, {int(pont.sum())} de {len(pont)}): "
++              f"{test_metrics['nse']:.4f}; todas as horas: {test_metrics_todas['nse']:.4f}")
+         if learned_params:
+             print(f"  Learned params: {learned_params}")
+ 
+     elapsed_s = time.perf_counter() - t_run0
+     epoch_times = history['epoch_time_s']
++    fracao_pulada = [p / t if t else 0.0 for p, t in zip(history['lotes_pulados'], history['lotes_total'])]
+ 
+     results = {
+         'model_name': model_name,
+         'model_type': model_type,
+         'n_params': n_params,
+         'config': config,
+-        'test_metrics': test_metrics,
+-        'test_metrics_aligned': test_metrics_aligned,               # [PILOTO]
+-        'align_eval_from': align_eval_from,                         # [PILOTO]
++        'test_metrics': test_metrics,                  # [CV] d) horas pontuadas
++        'test_metrics_todas': test_metrics_todas,      # [CV] d) todas as horas com vazão
++        'n_test_janelas': int(len(pont)),
++        'n_test_pontuadas': int(pont.sum()),
++        'n_train_janelas': int(len(train_loader.dataset)),
++        'n_val_janelas': int(len(val_loader.dataset)),
++        'n_train_excluidas_mascara': int(train_loader.dataset.n_excluidas_mascara),
++        'n_val_excluidas_mascara': int(val_loader.dataset.n_excluidas_mascara),
+         'test_by_horizon': test_by_horizon,
+         'learned_params': learned_params,
+         'best_val_nse': best_val_nse,
+         'epochs_trained': len(history['train_loss']),
+-        # [PILOTO] instrumentação de custo/hardware (exigência do handoff)
+         'gpu_name': torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'cpu',
++        'vram_pico_mb': (torch.cuda.max_memory_allocated() / 2**20) if torch.cuda.is_available() else None,
+         'elapsed_s': elapsed_s,
+         'epoch_time_mean_s': float(np.mean(epoch_times)) if epoch_times else None,
+         'epoch_time_median_s': float(np.median(epoch_times)) if epoch_times else None,
+         'epoch_times_s': epoch_times,
++        'val_nse_por_epoca': history['val_nse'],
++        'train_loss_por_epoca': history['train_loss'],
++        'lotes_pulados_por_epoca': history['lotes_pulados'],   # [CV] g)
++        'lotes_total_por_epoca': history['lotes_total'],
++        'fracao_pulada_max': max(fracao_pulada) if fracao_pulada else 0.0,
++        'previsoes_finitas': bool(np.isfinite(test_preds).all()),
++        'torch': torch.__version__,
+     }
+ 
+     with open(exp_dir / 'results.json', 'w') as f:
+@@ -477,7 +516,9 @@ def run_experiment(model_type: str, config: dict, train_loader, val_loader, test
+         exp_dir / 'predictions.npz',
+         pred=test_preds,
+         target=test_targets,
+-        target_idx=target_idx,                                      # [PILOTO] p/ timestamps
++        target_idx=target_idx,
++        target_ts=target_ts,          # [CV] g) epoch UTC do alvo
++        pulse_mask=mask_alvo,         # [CV] d) 1 = hora fora das métricas
+     )
+ 
+     return results
+@@ -488,10 +529,8 @@ def run_experiment(model_type: str, config: dict, train_loader, val_loader, test
+ # ==============================================================================
+ 
+ def main():
+-    parser = argparse.ArgumentParser(description="Treino do piloto SSM (protocolo do Paper 1)")
++    parser = argparse.ArgumentParser(description="Uma rodada da CV anual do P1 (protocolo do submetido)")
+ 
+-    # Defaults = config REAL da grade oficial (config.json das 10 seeds), não os
+-    # defaults antigos do run_sim.py (100/20) nem do train.py original (300/30).
+     parser.add_argument("--epochs", type=int, default=150)
+     parser.add_argument("--batch-size", type=int, default=512)
+     parser.add_argument("--lr", type=float, default=1e-3)
+@@ -500,27 +539,14 @@ def main():
+     parser.add_argument("--lookback", type=int, default=240)
+     parser.add_argument("--horizon", type=int, default=1)
+     parser.add_argument("--patience", type=int, default=25)
+-    parser.add_argument("--model", type=str, required=True,
+-                        help="model_type (ssm_duh_base_topmodel_peonly, age_ranked_topmodel, "
+-                             "lstm_duh_base_topmodel_peonly, ...)")
++    parser.add_argument("--model", type=str, required=True, help="model_type")
+     parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
+-    parser.add_argument("--output-dir", type=str, default=None)
+-    parser.add_argument("--data-path", type=str, default=None)
+-    parser.add_argument("--align-eval-from", type=int, default=0,
+-                        help="[PILOTO] pontuar teste só em alvos >= esta hora do split "
+-                             "(1440 na varredura de lookback)")
+-    parser.add_argument("--n-age", type=int, default=128,
+-                        help="[PILOTO] caixinhas de idade do age_ranked_topmodel")
+-    parser.add_argument("--test", action="store_true", help="Modo teste (1 época)")
++    parser.add_argument("--output-dir", type=str, required=True)
++    parser.add_argument("--data-path", type=str, required=True)   # [CV] c)
+ 
+     args = parser.parse_args()
+ 
+-    dataset_file = Path(args.data_path) if args.data_path else DATASET_FILE
+-
+-    if args.test:
+-        args.epochs = 1
+-        args.patience = 1
+-
++    dataset_file = Path(args.data_path)
+     if not dataset_file.exists():
+         print(f"[ERRO] Dataset não encontrado: {dataset_file}")
+         return 1
+@@ -541,35 +567,41 @@ def main():
+ 
+     set_seed(args.seed)
+ 
++    import ttd_scs_lstm
++    origem_pacote = Path(ttd_scs_lstm.__file__).resolve()
+     print("=" * 70)
+-    print("  PILOTO SSM — treino sobre a cadeia do Paper 1")
++    print("  CV anual do P1: uma rodada")
+     print("=" * 70)
+     print(f"\nDevice: {DEVICE}"
+           + (f" ({torch.cuda.get_device_name(0)})" if torch.cuda.is_available() else ""))
++    print(f"Pacote: {origem_pacote}")
+     print(f"Seed: {args.seed}")
+     print(f"Dataset: {dataset_file}")
+     print(f"Modelo: {args.model}")
+     print(f"Lookback: {args.lookback}h | Horizon: {args.horizon}h | Epochs: {args.epochs} "
+-          f"| Batch: {args.batch_size} | Align-eval-from: {args.align_eval_from}")
++          f"| Batch: {args.batch_size} | Patience: {args.patience}")
++    if (AQUI / "vendor") not in origem_pacote.parents:
++        print(f"[ERRO] o pacote ttd_scs_lstm não veio de {AQUI / 'vendor'}")
++        return 1
+ 
+     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+-    if args.output_dir:
+-        run_dir = Path(args.output_dir)
+-    else:
+-        run_dir = OUTPUT_DIR / f"run_{timestamp}_seed{args.seed}"
++    run_dir = Path(args.output_dir)
+     run_dir.mkdir(parents=True, exist_ok=True)
+ 
+     with open(run_dir / 'config.json', 'w') as f:
+         json.dump({'config': config, 'model_types': [args.model], 'timestamp': timestamp,
+-                   'seed': args.seed, 'align_eval_from': args.align_eval_from}, f, indent=2)
++                   'seed': args.seed, 'data_path': str(dataset_file),
++                   'pacote': str(origem_pacote)}, f, indent=2)
+ 
+     print("\nCarregando dados...")
+     train_loader, val_loader, test_loader, static_features = create_dataloaders(
+         dataset_file, lookback=config['lookback'], horizon=config['horizon'],
+         batch_size=config['batch_size'])
+ 
+-    print(f"  Train: {len(train_loader.dataset):,} samples")
+-    print(f"  Val: {len(val_loader.dataset):,} samples")
++    print(f"  Train: {len(train_loader.dataset):,} samples "
++          f"(fora pela máscara: {train_loader.dataset.n_excluidas_mascara})")
++    print(f"  Val: {len(val_loader.dataset):,} samples "
++          f"(fora pela máscara: {val_loader.dataset.n_excluidas_mascara})")
+     print(f"  Test: {len(test_loader.dataset):,} samples")
+     print(f"  Ottobacias: {static_features['n_otto']}")
+ 
+@@ -578,7 +610,6 @@ def main():
+             model_type=args.model, config=config,
+             train_loader=train_loader, val_loader=val_loader, test_loader=test_loader,
+             static_features=static_features, output_dir=run_dir, verbose=True,
+-            align_eval_from=args.align_eval_from, n_age=args.n_age,
+         )
+     except Exception as e:
+         print(f"  [ERRO] {e}")
+@@ -586,7 +617,6 @@ def main():
+         traceback.print_exc()
+         return 1
+ 
+-    # Gate B2: exit != 0 se NSE principal não-finito
+     nse_main = results.get('test_metrics', {}).get('nse', None)
+     if nse_main is None or not np.isfinite(nse_main):
+         print(f"\n[FALHA] NSE principal nao-finito: {nse_main}")
