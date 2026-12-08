@@ -1,2 +1,7 @@
 # Shell scripts keep LF line endings on every platform, so that bash runs them on Windows too.
 *.sh text eol=lf
+# Everything under cv/ is stored byte for byte: the SHA-256 checks of the folds, of the analysis
+# plan, of the copied model code and of the results compare exact bytes.
+cv/** -text
+# The record of the data-preparation environment is stored byte for byte as well.
+environment/data_prep/** -text

@@ -13,17 +13,40 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Model weights: the checkpoints of the 172 completed runs in outputs/grade_sim are versioned.
-# Partial checkpoints of interrupted runs and the outputs of new runs are not.
-outputs/grade_sim/seed44/Phys_DUH_Topmodel/**/*.pt
-outputs/grade_sim/seed48/Phys_DUH_Topmodel/**/*.pt
-outputs/smoke/
-outputs/retrain/
-outputs/figures/
-outputs/tables/
-# Public GIS layers of Figure 1, downloaded by the user (data/gis/README.md)
-data/gis/external/
-*.pth
+# Folders of versions 1.x, kept in the tag v1.1.0
+/data/
+/outputs/
+/scripts/
+# The h5 of version 1.1.0 that descritivos_dados.py reads, restored from the tag (also covered by /data/)
+data/dataset_58585000_telem.h5
 
-# Scratch
+# Outputs of new runs and of the checks: retraining, portable lists, consolidation, I0 and GR4H input
+cv/grade_cv_p1/runs_retreino/
+cv/grade_cv_p1/runs/_executor_retreino_*.log
+cv/grade_cv_p1/listas/portateis/
+cv/grade_cv_p1/resultados_*/
+cv/grade_cv_p1/i0/saida_*/
+cv/grade_cv_p1/gr4h/entrada/
+# Layers of Figure 1 that are not redistributed (see cv/figuras/README.md)
+cv/figuras/camadas/externas/
+# Output folders of the table and figure generators
+cv/texto_2026-12/tabelas_artigo/
+cv/figuras/saida/
+cv/figuras_resultados/figuras_finais/
+# Files that the number and table generators create in tracked folders
+dispersao_nse_por_ano.csv
+numeros_si_reescrita.md
+numeros_recessao_fisica.md
+selecao_recessao.json
+pendencias_figuras_si.txt
+FICHA_NUMEROS_REESCRITA.md
+FICHA_NUMEROS_EXTRA.md
+tab_s7_kge.tex
+tab_s8_painel.tex
+tab_s11_flv.tex
+tab_s12_margem.tex
+conferencias_tabelas.txt
+
+# Other checkpoint format and scratch files
+*.pth
 *.err
