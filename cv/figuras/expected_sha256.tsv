@@ -4,7 +4,12 @@
 # built it. The figure files are not distributed in this package: column "file" is the path where the generator writes
 # the file, relative to the root of the repository, and the manuscript uses the same file names.
 # PDF: each PDF records its creation date (/CreationDate), so a new run gives a PDF with other bytes even when the drawing
-# is the same. Compare the PNG, the PDF with /CreationDate left out, or the rendered page.
+# is the same. The PDF also embeds its fonts in the order of the paths of the font files: Figures 3 to 7, S3 and S4 mix
+# the STIX fonts of matplotlib (mathematical symbols), read from the folder of the environment, with Times New Roman from
+# the system, so their PDF also changes with the folder where the environment is installed. Compare the PNG, the PDF with
+# /CreationDate left out (Figures 1, 2, S1, S2 and S5), or the rendered page. In the check of version 2.0.0 from a clean
+# clone, the 12 PNG matched, the 5 PDF above matched with /CreationDate left out, and the other 7 differed only in the
+# order of the fonts, with the same rendered page.
 # Fonts: cv/figuras_resultados/gerar_figuras_cv.py (l. 151, also used by cv/texto_2026-12/si_reescrita/gerar_figuras_si.py)
 # and cv/texto_2026-12/figuras_texto/fig_arquitetura_sim_pos_p2.py (l. 43 and 44) ask for Times New Roman and fall back
 # to DejaVu Serif where it is not installed, which changes bytes and appearance. Figures 1 and 2 use DejaVu Sans, which

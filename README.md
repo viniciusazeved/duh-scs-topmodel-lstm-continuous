@@ -423,8 +423,10 @@ them F1 to F5 and uses C1 to C3 for the information controls (see the map).
   lines of `RESUMO_GR4H.md` change.
 - The reference for the figures is the manuscript: `cv/figuras/expected_sha256.tsv` gives the
   SHA-256 of its 24 figure files (PNG and PDF of Figures 1 to 7 and S1 to S5). The PDF files embed
-  their creation date, and the generators ask for Times New Roman and fall back to DejaVu Serif,
-  which changes bytes and appearance. The working sheets of the numbers (`FICHA_*.md`) and the
+  their creation date and list their fonts in the order of the paths of the font files, which for
+  Figures 3 to 7, S3 and S4 depends on the folder where the environment is installed: compare the
+  PNG or the rendered page (notes in that file). The generators ask for Times New Roman and fall
+  back to DejaVu Serif, which changes bytes and appearance. The working sheets of the numbers (`FICHA_*.md`) and the
   working outputs of the Supplementary Information are not included; the scripts that write them
   are, and their outputs are listed in `.gitignore`.
 
