@@ -18,7 +18,9 @@ list index):
 The same calibration time is also left out of the CSV, TSV and Markdown table columns named in VOLATILE_COLUMNS
 (metricas_gr4h_cv.csv and RESUMO_GR4H.md) and of the "tempo_s=" line of params_r.txt (VOLATILE_LINE).
 Absolute paths are also left out elsewhere: a JSON string, CSV cell or TSV cell that is an absolute path on both sides
-is not compared, and absolute paths inside other text files are replaced by a marker before the comparison.
+is not compared, and absolute paths inside other text files are replaced by a marker before the comparison (in .tex
+files only in the argument of a command that takes a file or a URL, in \\verb and in comments, because elsewhere
+"\\\\" is a LaTeX line break).
 
 Usage:
     python compare_outputs.py REFERENCE_FILE TEST_FILE
@@ -62,12 +64,27 @@ MARKDOWN_RULE = re.compile(r"\|(?:\s*:?-+:?\s*\|)+\s*")     # the line under the
 SKIPPED_PARTS = {".venv", "__pycache__"}                    # never listed by --git-status
 TEXT_SUFFIXES = {".md", ".tex", ".txt", ".log", ".sha256", ".py", ".r", ".bib", ".cff", ".toml", ".yml", ".yaml"}
 TABLE_SUFFIXES = {".csv": ",", ".tsv": "\t"}
-ABSOLUTE = re.compile(r"^(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9._$-]+\\|/[^/\s]+/)")
+ABSOLUTE = re.compile(
+    r"^(?:[A-Za-z]:[\\/]"                                   # Windows drive
+    r"|\\\\\?\\UNC\\[^\\\s]+\\[^\\\s]+"                     # extended UNC (\\?\UNC\server\share)
+    r"|\\\\[?.]\\[A-Za-z]:\\"                               # extended or device drive path (\\?\C:\, \\.\C:\)
+    r"|\\\\[A-Za-z0-9._$-]+\\[^\\\s{}\[\]]+(?:\\|$)"        # UNC (\\server\share), not the LaTeX \\
+    r"|/[^/\s]+/)"
+)
 ABSOLUTE_IN_TEXT = re.compile(
     r"(?<![A-Za-z0-9])[A-Za-z]:[\\/][^\s`'\"<>|]*"          # Windows drive
-    r"|(?<![\\\w])\\\\[A-Za-z0-9._$-]+\\[^\s`'\"<>|]*"      # UNC (\\server\share), not the LaTeX \\
+    r"|(?<![\\\w])\\\\\?\\UNC\\[^\\\s`'\"<>|]+\\[^\\\s`'\"<>|]+[^\s`'\"<>|]*"  # extended UNC
+    r"|(?<![\\\w])\\\\[?.]\\[A-Za-z]:\\[^\s`'\"<>|]*"      # extended or device drive path
+    r"|(?<![\\\w])\\\\[A-Za-z0-9._$-]+\\[^\\\s`'\"<>|{}\[\]]+(?:\\[^\s`'\"<>|]*)?(?=[\s`'\"<>|]|$)"  # UNC
     r"|(?<![\w.:/])/(?:home|Users|mnt|media|tmp|root|opt|srv|scratch|data|work)/[^\s`'\"<>|]*"  # common POSIX roots
 )
+# In LaTeX "\\" is a line break, so "\\Total\textsuperscript{a}" is text: in .tex files paths are masked only where a
+# path can stand, in the argument of a command that takes a file or a URL, in \verb and in comments.
+TEX_PATH_ARGUMENT = re.compile(
+    r"(\\(?:input|include|includegraphics|includepdf|lstinputlisting|verbatiminput|url|path|href"
+    r"|bibliography|addbibresource)\*?\s*(?:\[[^\]]*\]\s*)?\{)([^{}]*)(\})"
+)
+TEX_VERB = re.compile(r"(\\verb\*?([^A-Za-z\s*]))(.*?)(\2)")
 MARKER = "<ABSOLUTE_PATH>"
 
 
@@ -180,9 +197,37 @@ def compare_table(ref: Path, test: Path, delimiter: str, rep: Report) -> None:
                 rep.add(f"row {i}, {col}: reference {short(x)}, test {short(y)}")
 
 
-def mask_text(text: str) -> list[str]:
-    """Lines of a text file with absolute paths, the volatile line and volatile Markdown table columns masked."""
-    lines = ABSOLUTE_IN_TEXT.sub(MARKER, text).split("\n")
+def tex_comment_start(line: str) -> int:
+    """Index of the % that opens a LaTeX comment (one after an even number of backslashes), or len(line)."""
+    for i, ch in enumerate(line):
+        if ch == "%":
+            j = i
+            while j > 0 and line[j - 1] == "\\":
+                j -= 1
+            if (i - j) % 2 == 0:
+                return i
+    return len(line)
+
+
+def mask_tex_paths(text: str) -> str:
+    """Absolute paths of a LaTeX text masked only in path arguments, in \\verb and in comments."""
+    def mask(s: str) -> str:
+        return ABSOLUTE_IN_TEXT.sub(MARKER, s)
+
+    out = []
+    for line in text.split("\n"):
+        cut = tex_comment_start(line)
+        body = TEX_PATH_ARGUMENT.sub(lambda m: m.group(1) + mask(m.group(2)) + m.group(3), line[:cut])
+        body = TEX_VERB.sub(lambda m: m.group(1) + mask(m.group(3)) + m.group(4), body)
+        out.append(body + mask(line[cut:]))
+    return "\n".join(out)
+
+
+def mask_text(text: str, tex: bool = False) -> list[str]:
+    """Lines of a text file with absolute paths, the volatile line and volatile Markdown table columns masked.
+
+    With tex=True (.tex files) the paths are masked only where a path can stand (mask_tex_paths)."""
+    lines = (mask_tex_paths(text) if tex else ABSOLUTE_IN_TEXT.sub(MARKER, text)).split("\n")
     out: list[str] = []
     skip: set[int] = set()
     for n, line in enumerate(lines):
@@ -200,8 +245,9 @@ def mask_text(text: str) -> list[str]:
 
 
 def compare_text(ref: Path, test: Path, rep: Report) -> None:
-    a = mask_text(read_text(ref))
-    b = mask_text(read_text(test))
+    tex = ref.suffix.lower() == ".tex"
+    a = mask_text(read_text(ref), tex)
+    b = mask_text(read_text(test), tex)
     if len(a) != len(b):
         rep.add(f"{len(a)} lines in the reference, {len(b)} in the test")
     for i, (x, y) in enumerate(zip(a, b), 1):

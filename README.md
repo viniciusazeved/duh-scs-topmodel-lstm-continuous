@@ -72,14 +72,16 @@ topographic wetness index).
 
 Training configuration of the attribution chain and of the information controls (Table 2 of the
 article), fixed a priori and, apart from the seeds, identical in every configuration, fold and
-catchment, with no hyperparameter search: LSTM with 2 layers, hidden size 64 and dropout 0.1;
-decoder Linear, ReLU, Dropout, Linear; AdamW with weight
-decay 1e-5 and learning rate 1e-3 for the network and 1e-2 for the physical parameters;
-ReduceLROnPlateau on the validation NSE (factor 0.5, patience 7, minimum 1e-6); up to 150 epochs
-with early stopping on the validation NSE (patience 25); batch 512; gradient clipping at norm 1.0;
-window 240 h; horizon 1 h; FP32, with the cuDNN TF32 setting left at the PyTorch default; fixed
-seeds and cuDNN deterministic mode; PyTorch default weight initialization. The loss is
-MSE(Q̂, log(1 + Q)) + 0.01 MSE(expm1(ReLU(Q̂)), Q), with Q̂ the log-scale output of the decoder.
+catchment, with no hyperparameter search: AdamW with weight decay 1e-5 and learning rate 1e-3 for
+the network and 1e-2 for the physical parameters; ReduceLROnPlateau on the validation NSE (factor
+0.5, patience 7, minimum 1e-6); up to 150 epochs with early stopping on the validation NSE
+(patience 25); batch 512; gradient clipping at norm 1.0; window 240 h; horizon 1 h; FP32, with the
+cuDNN TF32 setting left at the PyTorch default; fixed seeds and cuDNN deterministic mode; PyTorch
+default weight initialization. The configurations with an LSTM use 2 layers, hidden size 64 and
+dropout 0.1, followed by the decoder Linear, ReLU, Dropout, Linear; the two pure-physics baselines
+(rungs 12 and 13, Phys_DUH_SCS and Phys_DUH_Topmodel) have no network and train only their physical
+parameters. The loss is MSE(Q̂, log(1 + Q)) + 0.01 MSE(expm1(ReLU(Q̂)), Q), with Q̂ the log-scale
+output of the model (of the decoder, where there is one).
 These values are set in `cv/grade_cv_p1/treinar_cv.py` (command-line defaults at l. 534 to 541);
 [cv/MANUSCRIPT_MAP.md](cv/MANUSCRIPT_MAP.md) gives the line of each. The 720 h runs change only the
 window. The ABC sweep has its own trainer, `cv/grade_cv_p1/abc/treinar_abc.py`, and differs in
@@ -360,9 +362,10 @@ fold file.
 [cv/MANUSCRIPT_MAP.md](cv/MANUSCRIPT_MAP.md) links each table and figure of the article and of its
 Supplementary Information to the script, environment, command and output behind it, and gives the
 source of the values of the typed tables. [cv/NUMBERS_PROVENANCE.tsv](cv/NUMBERS_PROVENANCE.tsv)
-gives, for each number quoted in the text, the file, the key or column and the script behind it; its
-notes also say which numbers come from checks that are not redistributed and where an archived
-calculation gives a different value (rows marked "Divergence"). In
+gives, for each number quoted in the text, the file of this repository that holds it (or "not
+redistributed", for the numbers from checks kept outside it) and, where available, the key or
+column and the script behind it; the notes say where the numbers not redistributed come from and,
+in rows marked "Divergence", where an archived calculation gives a different value. In
 `numeros_artigo.json` the five contrasts of the main family are labelled C1 to C5; the article calls
 them F1 to F5 and uses C1 to C3 for the information controls (see the map).
 
