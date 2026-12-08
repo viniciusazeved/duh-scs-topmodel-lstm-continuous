@@ -16,8 +16,9 @@ abstract: >-
   Jacaré-Guaçu, the PeDist control, trained with one seed; the exceptions and the failed runs are
   listed in the README.
   The analysis plan is included with its SHA-256, which the consolidation script checks before
-  computing any number. Code under the MIT licence; data, weights and results under CC BY 4.0, with
-  the third-party attributions listed in LICENSE-DATA.md.
+  computing any number. Code under the MIT licence; data, weights and results created by the authors
+  under CC BY 4.0, subject to the third-party terms, attributions and exceptions listed in
+  LICENSE-DATA.md.
 type: software
 authors:
   - family-names: Azevedo

@@ -64,7 +64,10 @@ terms of the original providers. Keep these attributions when redistributing.
   Manning-adjusted concentration time `tc_manning_h`), and the MapBiomas version used by ANA in
   BHAE_CN2022. MapBiomas Project, Collection 9 of the Annual Series of Land Use and Land Cover Maps
   of Brazil, accessed 2026 at https://brasil.mapbiomas.org. MapBiomas data are public, open and
-  free of charge under CC BY 4.0, subject to reference. Souza, C. M., et al. (2020). Remote Sensing
+  free of charge, subject to reference: the data-use page of the portal
+  (https://brasil.mapbiomas.org/uso-de-dados/, accessed on 8 December 2026) gives CC BY 4.0, and the
+  factsheet of Collection 9 (2024) gives CC BY-SA. This package holds only attributes of the
+  sub-catchments derived from these maps, not the maps. Souza, C. M., et al. (2020). Remote Sensing
   12(17), 2735, doi:10.3390/rs12172735.
 - Attributes of the hydropower plants and dams upstream of gauge 62776800, in the summary table of
   the study of the operational pulses (`cv/provenance_outputs/usinas_pulsos/usinas_resumo.csv`):

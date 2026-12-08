@@ -50,12 +50,14 @@ topographic wetness index).
   one seed (42) per fold: the purely physical baseline with TOPMODEL (rung 13), run in the Preto
   only, and, in the Jacaré-Guaçu, the PeDist control (C3). A failed run is repeated once with the
   same seed; after a second failure its seed is replaced by 45 (then 46) in both arms of every
-  contrast that uses it. Three Jacaré-Guaçu runs of seed 43 failed twice (LSTM_DUH_Topmodel in 2018,
+  contrast that uses it; failures of the pure-physics baselines are only reported. Three
+  Jacaré-Guaçu runs of seed 43 failed twice (LSTM_DUH_Topmodel in 2018,
   LSTM_DUH_SCS and LSTM_DUH_Topmodel_PeOnly in 2019). Six Jacaré-Guaçu cells (configuration and test
   year) therefore have four seeds, 42 to 45 (LSTM in 2018 and 2019, LSTM_DUH_Topmodel_PeOnly in
   2018, and LSTM_DUH_SCS_PeOnly, LSTM_DUH_Topmodel and LSTM_PETdist in 2019), and the three cells of
-  the failed runs have seeds 42, 44 and 45. The I0 test reads the LSTM_DUH_Topmodel_PeOnly checkpoint
-  of each fold and seed, so in the Jacaré-Guaçu in 2019 it has seeds 42 and 44. Failures and their
+  the failed runs have seeds 42, 44 and 45. The I0 test reads the LSTM_DUH_Topmodel_PeOnly checkpoints
+  of seeds 42, 43 and 44 of each fold, where they exist, so in the Jacaré-Guaçu in 2019 it has seeds
+  42 and 44. Failures and their
   handling are listed under [Records](#records).
 - Attribution chain of 13 rungs (Table 1 of the article), from the lumped LSTM with calendar
   variables only to the pure-physics baselines; rungs 11 to 13 run in the Preto only. Three
@@ -68,9 +70,10 @@ topographic wetness index).
 - The I0 test: inference only, with the trained LSTM_DUH_Topmodel_PeOnly weights under three
   initial TOPMODEL storage deficits (`I0_padrao`, `I0_nivel`, `I0_transportado`).
 
-Training configuration (Table 2 of the article), fixed a priori and, apart from the seeds,
-identical in every configuration, fold and catchment, with no hyperparameter search: LSTM with 2
-layers, hidden size 64 and dropout 0.1; decoder Linear, ReLU, Dropout, Linear; AdamW with weight
+Training configuration of the attribution chain and of the information controls (Table 2 of the
+article), fixed a priori and, apart from the seeds, identical in every configuration, fold and
+catchment, with no hyperparameter search: LSTM with 2 layers, hidden size 64 and dropout 0.1;
+decoder Linear, ReLU, Dropout, Linear; AdamW with weight
 decay 1e-5 and learning rate 1e-3 for the network and 1e-2 for the physical parameters;
 ReduceLROnPlateau on the validation NSE (factor 0.5, patience 7, minimum 1e-6); up to 150 epochs
 with early stopping on the validation NSE (patience 25); batch 512; gradient clipping at norm 1.0;
@@ -78,7 +81,11 @@ window 240 h; horizon 1 h; FP32, with the cuDNN TF32 setting left at the PyTorch
 seeds and cuDNN deterministic mode; PyTorch default weight initialization. The loss is
 MSE(Q̂, log(1 + Q)) + 0.01 MSE(expm1(ReLU(Q̂)), Q), with Q̂ the log-scale output of the decoder.
 These values are set in `cv/grade_cv_p1/treinar_cv.py` (command-line defaults at l. 534 to 541);
-[cv/MANUSCRIPT_MAP.md](cv/MANUSCRIPT_MAP.md) gives the line of each.
+[cv/MANUSCRIPT_MAP.md](cv/MANUSCRIPT_MAP.md) gives the line of each. The 720 h runs change only the
+window. The ABC sweep has its own trainer, `cv/grade_cv_p1/abc/treinar_abc.py`, and differs in
+several settings, among them batch 1024, fully deterministic algorithms, early stopping that counts
+only gains in validation NSE larger than 1e-5, and two numerical safeguards in the loss and the
+prediction (Supplementary Section S5).
 
 ## Repository layout
 
@@ -177,10 +184,10 @@ import `si_comum.py` from their own folder.
 | Environment | Scripts |
 |---|---|
 | training | in `cv/grade_cv_p1/`: `treinar_cv.py`, `executor.py`, `listas_portateis.py`, `abc/treinar_abc.py`, `i0/rodar_i0_portavel.py`, `gr4h/make_gr4h_input_cv.py`, `gr4h/finaliza_gr4h_cv.py`, `t2b_iuh.py`; in `cv/texto_2026-12/scripts/`: `conta_parametros.py`, `conta_param_abc.py`, `confere_tc_si.py`, `confere_pulsos_si.py`; Figure 3 (`cv/texto_2026-12/figuras_texto/fig_arquitetura_sim_pos_p2.py`) |
-| analysis | in `cv/grade_cv_p1/`: `consolida_cv.py` and the checks of the tests T2 and T4 (`conferir_t2.py`, `teste_t4.py`); in `cv/texto_2026-12/scripts/`: `gera_tabelas_artigo.py`, `descritivos_dados.py`, `confere_gr4h_si.py`, `ficha_numeros_reescrita.py`, `ficha_extra_reescrita.py`, `conta_listas_pos_p2.py`; the scripts of `cv/texto_2026-12/si_reescrita/`; `cv/figuras_resultados/gerar_figuras_cv.py`; `cv/figuras/scripts/fig2_serie_vazao.py` and, with the extra `gis`, `fig1_area_estudo.py`; `cv/si_s7/s7_alinhamento.py`; `cv/compare_outputs.py` |
+| analysis | in `cv/grade_cv_p1/`: `consolida_cv.py` and the check of the test T4 (`teste_t4.py`); in `cv/texto_2026-12/scripts/`: `gera_tabelas_artigo.py`, `descritivos_dados.py`, `confere_gr4h_si.py`, `ficha_numeros_reescrita.py`, `ficha_extra_reescrita.py`, `conta_listas_pos_p2.py`; the scripts of `cv/texto_2026-12/si_reescrita/`; `cv/figuras_resultados/gerar_figuras_cv.py`; `cv/figuras/scripts/fig2_serie_vazao.py` and, with the extra `gis`, `fig1_area_estudo.py`; `cv/si_s7/s7_alinhamento.py`; `cv/compare_outputs.py` |
 | R | `cv/grade_cv_p1/gr4h/run_gr4h_airgr_cv.R` |
 | either Python environment | `cv/grade_cv_p1/gr4h/resumo_gr4h_cv.py` (pandas only) |
-| records only | the provenance code (`cv/preto_dados/codigo/`, `cv/jg_dados/codigo/`, `cv/portao_JG/`, `cv/auditoria_final/`); `cv/texto_2026-12/scripts/estaticos_jg.py`; in `cv/grade_cv_p1/`: the list generators `gerar_listas.py`, `abc/gerar_lista_abc.py` and `i0/gerar_lista_i0.py`, `conferir_testes.py` (checks of the tests T0b and T1) and `_21_train_referencia.py` (the trainer of an earlier study, kept as the reference of test T0) |
+| records only | the provenance code (`cv/preto_dados/codigo/`, `cv/jg_dados/codigo/`, `cv/portao_JG/`, `cv/auditoria_final/`); `cv/texto_2026-12/scripts/estaticos_jg.py`; in `cv/grade_cv_p1/`: the list generators `gerar_listas.py`, `abc/gerar_lista_abc.py` and `i0/gerar_lista_i0.py`, `conferir_testes.py` (checks of the tests T0b and T1), `conferir_t2.py` (check of the test T2, which reads the fold file from the path recorded in the configuration of the T1 run, a path of the original workstation) and `_21_train_referencia.py` (the trainer of an earlier study, kept as the reference of test T0) |
 
 `listas_portateis.py`, `compare_outputs.py`, `gera_tabelas_artigo.py`, the two `ficha_*.py` and
 `conta_listas_pos_p2.py` use only the standard library. The scripts in the last row are kept as they
@@ -315,6 +322,11 @@ The whole grid, with the executor and portable lists, from `cv/grade_cv_p1`:
     python -B executor.py --lista listas/portateis/retreino_preto.json
     python -B executor.py --lista listas/portateis/retreino_jg.json
 
+Run each executor command in its own process, with `CUDA_VISIBLE_DEVICES` set to the card of that
+catchment on your machine (the published runs used the RTX 3000 Ada for the Preto and the RTX 2000
+Ada for the Jacaré-Guaçu): the executor and the trainers it starts inherit that setting, and the
+option `--placa` only names the card whose free memory the executor checks.
+
 The portable lists keep the rows, seeds, configurations and windows of the published lists, point
 `data_path` to the folds of this copy after checking their SHA-256 against `folds.json`, write to
 `runs_retreino/` and run the I0 rows with the portable wrapper on the retrained checkpoints;
@@ -348,7 +360,9 @@ fold file.
 [cv/MANUSCRIPT_MAP.md](cv/MANUSCRIPT_MAP.md) links each table and figure of the article and of its
 Supplementary Information to the script, environment, command and output behind it, and gives the
 source of the values of the typed tables. [cv/NUMBERS_PROVENANCE.tsv](cv/NUMBERS_PROVENANCE.tsv)
-gives, for each number quoted in the text, the file, the key or column and the script behind it. In
+gives, for each number quoted in the text, the file, the key or column and the script behind it; its
+notes also say which numbers come from checks that are not redistributed and where an archived
+calculation gives a different value (rows marked "Divergence"). In
 `numeros_artigo.json` the five contrasts of the main family are labelled C1 to C5; the article calls
 them F1 to F5 and uses C1 to C3 for the information controls (see the map).
 

@@ -62,10 +62,10 @@ MARKDOWN_RULE = re.compile(r"\|(?:\s*:?-+:?\s*\|)+\s*")     # the line under the
 SKIPPED_PARTS = {".venv", "__pycache__"}                    # never listed by --git-status
 TEXT_SUFFIXES = {".md", ".tex", ".txt", ".log", ".sha256", ".py", ".r", ".bib", ".cff", ".toml", ".yml", ".yaml"}
 TABLE_SUFFIXES = {".csv": ",", ".tsv": "\t"}
-ABSOLUTE = re.compile(r"^(?:[A-Za-z]:[\\/]|\\\\|/[^/\s]+/)")
+ABSOLUTE = re.compile(r"^(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9._$-]+\\|/[^/\s]+/)")
 ABSOLUTE_IN_TEXT = re.compile(
     r"(?<![A-Za-z0-9])[A-Za-z]:[\\/][^\s`'\"<>|]*"          # Windows drive
-    r"|\\\\[^\s`'\"<>|]+"                                   # UNC
+    r"|(?<![\\\w])\\\\[A-Za-z0-9._$-]+\\[^\s`'\"<>|]*"      # UNC (\\server\share), not the LaTeX \\
     r"|(?<![\w.:/])/(?:home|Users|mnt|media|tmp|root|opt|srv|scratch|data|work)/[^\s`'\"<>|]*"  # common POSIX roots
 )
 MARKER = "<ABSOLUTE_PATH>"

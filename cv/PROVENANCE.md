@@ -220,7 +220,7 @@ the project; the outputs cited in the manuscript are in `cv/provenance_outputs/a
 | SIBH of SP Águas, `https://cth.daee.sp.gov.br/sibh/api/v1/` | public | station prefixes and historical daily series (`historical_measurements`) | derived series only |
 | INMET, `https://portal.inmet.gov.br/uploads/dadoshistoricos/` | public | automatic stations near the Jacaré-Guaçu (informative) | no |
 | Google Earth Engine | account and cloud project | ERA5-Land hourly 2-m temperature (`ECMWF/ERA5_LAND/HOURLY`), IMERG V07 (`NASA/GPM_L3/IMERG_V07`), CHIRPS (`UCSB-CHG/CHIRPS/DAILY`), ERA5-Land daily (`ECMWF/ERA5_LAND/DAILY_AGGR`), TerraClimate (`IDAHO_EPSCOR/TERRACLIMATE`, check of the PET and actual evapotranspiration for the scale of the water-balance acceptance test), MOD16A2GF version 6.1 (`MODIS/061/MOD16A2GF`, actual evapotranspiration for the same scale), MapBiomas Collection 9 (land use of 2022) | derived series only |
-| MSWEP | hourly files kept by version 1 | acceptance tests from 2021 | no |
+| MSWEP | hourly files kept by version 1 | acceptance tests from 2021 | annual and June-to-September catchment totals only, in the acceptance summaries (see `LICENSE-DATA.md`) |
 | ANA public telemetry service (`telemetriaws1.ana.gov.br`), ANEEL registers (SIGEL, SIGA) and the SNISB dam register | public | pulses study (reservoir levels and upstream plants) | summary tables only (`cv/provenance_outputs/usinas_pulsos/`) |
 | BHAE_CN2022 layer (`D:\Tensor_Hydro`) | earlier project | ottobasins and curve number | derived attributes |
 | ANADEM DEM and CABra-H rasters, polygons and tables (`<CABRA_H_ROOT>`) | earlier project | units, Tc and TWI routing | derived attributes |
