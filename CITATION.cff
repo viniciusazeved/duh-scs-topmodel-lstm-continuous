@@ -48,6 +48,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23404030
     description: "Version 1.1.0"
+  - type: doi
+    value: 10.5281/zenodo.25167940
+    description: "Version 2.0.0"
 license: MIT
 repository-code: "https://github.com/viniciusazeved/duh-scs-topmodel-lstm-continuous"
 keywords:
