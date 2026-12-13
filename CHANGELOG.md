@@ -1,6 +1,6 @@
 # Changelog
 
-## v2.0.0 (2026-12-10): two catchments, calendar-year cross-validation
+## v2.0.0 (2026-12-13): two catchments, calendar-year cross-validation
 
 Version 2.0.0 accompanies the revised article and replaces the experiment of versions 1.x; the
 numbers of the two versions are not comparable. Version 1.1.0 remains citable at
